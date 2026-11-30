@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
-import { blogPosts, getPostBySlug, getAllSlugs } from '../_data/posts';
+import { getPostBySlug, getAllSlugs, getRelatedPosts } from '../_data/posts';
 import { Clock, ArrowRight, MessageCircle, Phone, ChevronLeft, BookOpen } from 'lucide-react';
 import HomestayPromoCard from '../../_components/HomestayPromoCard';
 import SiteFooter from '../../_components/SiteFooter';
@@ -36,6 +36,7 @@ export async function generateMetadata(
       images: [{ url: `https://zenhomestay.in${post.heroImage}`, width: 1200, height: 630, alt: post.heroImageAlt }],
       type: 'article',
       publishedTime: post.publishedDate,
+      modifiedTime: post.updatedDate ?? post.publishedDate,
       authors: ['Abhijith — Zen Homestay'],
     },
     twitter: {
@@ -96,8 +97,24 @@ export default async function BlogPostPage(
     ],
   };
 
-  // Related posts (up to 3, excluding current)
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const faqJsonLd =
+    post.faqs && post.faqs.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: post.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.q,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: faq.a,
+            },
+          })),
+        }
+      : null;
+
+  // Category-prioritized related posts (up to 3, excluding current)
+  const related = getRelatedPosts(post, 3);
 
   const categoryColors: Record<string, string> = {
     'Travel Guide': 'bg-sky-50 text-sky-700 border-sky-200',
@@ -118,6 +135,12 @@ export default async function BlogPostPage(
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
 
       {/* Header */}
       <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm">
@@ -205,6 +228,27 @@ export default async function BlogPostPage(
                 </section>
               ))}
             </div>
+
+            {/* Optional Structured FAQ Section (synced with FAQPage JSON-LD) */}
+            {post.faqs && post.faqs.length > 0 && (
+              <section className="mt-12 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 mb-5">
+                  Frequently Asked Questions
+                </h2>
+                <div className="divide-y divide-slate-100">
+                  {post.faqs.map((faq, idx) => (
+                    <div key={idx} className="py-4 first:pt-0 last:pb-0">
+                      <h3 className="font-bold text-slate-900 text-sm sm:text-base mb-1.5">
+                        {faq.q}
+                      </h3>
+                      <p className="text-slate-700 text-sm leading-relaxed">
+                        {faq.a}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* CTA Card */}
             <div className="mt-12 bg-linear-to-br from-slate-900 via-slate-900 to-sky-950 rounded-3xl p-7 sm:p-8 text-white relative overflow-hidden">
