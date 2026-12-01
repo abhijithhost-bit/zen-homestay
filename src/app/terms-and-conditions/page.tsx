@@ -128,7 +128,7 @@ export default function Terms() {
               <h2>3. Guest Eligibility</h2>
             </div>
             <p className="text-slate-600 ml-2">
-              Zen Homestay welcomes <strong>couples</strong>, <strong>small families</strong>, and <strong>solo travellers</strong>. We are a peaceful family-oriented retreat and do not accommodate bachelor groups or unmarried all-male groups.
+              Zen Homestay welcomes <strong>couples</strong>, <strong>small families</strong>, <strong>solo travellers</strong>, and <strong>female friend groups</strong>. We are a peaceful family-oriented retreat and do not accommodate bachelor groups or unmarried all-male groups.
             </p>
             <div className="flex items-start gap-2.5 bg-amber-50 border border-amber-100 rounded-xl p-3 mt-2">
               <span className="text-amber-500 mt-0.5 shrink-0 text-base">⚠</span>
