@@ -164,7 +164,7 @@ export default function Contact() {
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 mb-6 leading-relaxed font-medium">
-                Chat with Abhijith directly for instant availability, dates, speed boat coordination, and direct ₹3,000/night booking rates.
+                Chat with Abhijith directly for instant availability, speed boat coordination, and direct zero-commission rates for your stay dates.
               </p>
             </div>
 
