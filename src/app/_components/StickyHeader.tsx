@@ -54,7 +54,7 @@ export default function StickyHeader() {
             : { maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', height: '72px', gap: '16px' }
           }
         >
-          {/* Brand Logo & Superhost Badge */}
+          {/* Brand Logo */}
           <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group shrink min-w-0">
             <div className="relative shrink-0">
               <Image
@@ -107,6 +107,7 @@ export default function StickyHeader() {
             {[
               { href: '/#stay', label: 'Rooms' },
               { href: '/#arrival', label: 'Speedboat' },
+              { href: '/about', label: 'About' },
               { href: '/blog', label: 'Blog' },
               { href: '/contact', label: 'Contact' },
               { href: '/#faq', label: 'FAQs' },

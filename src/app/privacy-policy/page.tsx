@@ -10,7 +10,6 @@ import {
   FileText, 
   Phone, 
   MessageCircle,
-  Award,
   CheckCircle2
 } from 'lucide-react';
 
@@ -48,9 +47,6 @@ export default function PrivacyPolicy() {
               <div className="flex items-center gap-1.5 sm:gap-2">
                 <span className="font-extrabold text-sm sm:text-xl tracking-tight text-slate-900 leading-none group-hover:text-sky-600 transition-colors truncate">
                   Zen Homestay
-                </span>
-                <span className="hidden sm:inline-flex items-center gap-1 bg-orange-50 text-orange-700 text-[10px] font-black px-2 py-0.5 rounded-full border border-orange-200/80 shrink-0">
-                  <Award className="w-3.5 h-3.5 text-orange-500" /> Superhost
                 </span>
               </div>
               <span className="text-[9px] sm:text-[11px] font-bold text-sky-600 tracking-wider uppercase mt-0.5 sm:mt-1 flex items-center gap-1 sm:gap-1.5 truncate">

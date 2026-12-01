@@ -114,9 +114,6 @@ export default function Contact() {
                 <span className="font-extrabold text-sm sm:text-xl tracking-tight text-slate-900 leading-none group-hover:text-sky-600 transition-colors truncate">
                   Zen Homestay
                 </span>
-                <span className="hidden sm:inline-flex items-center gap-1 bg-orange-50 text-orange-700 text-[10px] font-black px-2 py-0.5 rounded-full border border-orange-200/80 shrink-0">
-                  <Award className="w-3 h-3 text-orange-500" /> Superhost
-                </span>
               </div>
               <span className="text-[9px] sm:text-[11px] font-bold text-sky-600 tracking-wider uppercase mt-0.5 sm:mt-1 flex items-center gap-1 sm:gap-1.5 truncate">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
@@ -141,7 +138,7 @@ export default function Contact() {
         {/* Header Title */}
         <div className="mb-10 text-center sm:text-left">
           <div className="inline-flex items-center gap-1.5 bg-orange-50 text-orange-700 text-xs font-extrabold px-3 py-1 rounded-full border border-orange-200 shadow-sm mb-3">
-            <Award className="w-3.5 h-3.5 text-orange-500" /> Superhost Response Rate: 100% (under 5 mins)
+            <Award className="w-3.5 h-3.5 text-orange-500" /> Host Response Rate: 100% (under 5 mins)
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             Contact Host directly
@@ -230,15 +227,24 @@ export default function Contact() {
         <div className="rounded-3xl border border-slate-200 p-8 bg-white shadow-sm space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-100">
             <div className="flex items-center gap-4">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-sky-400 to-sky-600 text-white font-black text-2xl flex items-center justify-center shadow-md">
-                ZH
-              </div>
+              <Image
+                src="/abhijith-host.jpg"
+                alt="Abhijith — Host at Zen Homestay"
+                width={64}
+                height={64}
+                className="w-16 h-16 rounded-2xl object-cover object-top shadow-md ring-2 ring-sky-100 shrink-0"
+              />
               <div>
                 <h2 className="font-extrabold text-lg text-slate-900 flex items-center gap-2">
                   Hosted by Abhijith
                   <ShieldCheck className="w-4 h-4 text-orange-500" />
                 </h2>
-                <p className="text-xs text-slate-500 font-semibold">Superhost · 5 Years Hosting on Punnamada Lake</p>
+                <p className="text-xs text-slate-500 font-semibold">
+                  Hosting on Punnamada Lake since Sep 2026 ·{' '}
+                  <Link href="/about" className="text-sky-600 hover:underline font-bold">
+                    About host
+                  </Link>
+                </p>
               </div>
             </div>
 

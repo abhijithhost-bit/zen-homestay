@@ -30,7 +30,7 @@ export default function HomestayPromoCard() {
               Zen Homestay
             </span>
             <span className="inline-flex items-center gap-1 bg-orange-50 text-orange-700 text-[10px] font-black px-2 py-0.5 rounded-full border border-orange-200">
-              <Award className="w-3 h-3 text-orange-500" /> Superhost · 4.9★
+              <Award className="w-3 h-3 text-orange-500" /> Direct Host · 4.9★
             </span>
           </div>
           <p className="text-sm text-slate-600 font-medium leading-relaxed">

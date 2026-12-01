@@ -81,6 +81,7 @@ export default function SiteFooter() {
             <ul className="space-y-2.5 font-medium">
               {[
                 { href: '/', label: 'Home Overview' },
+                { href: '/about', label: 'About Us' },
                 { href: '/#stay', label: 'Lake View Rooms' },
                 { href: '/#arrival', label: 'Speedboat Arrival' },
                 { href: '/#amenities', label: 'Amenities' },

@@ -69,7 +69,7 @@ export default async function BlogPostPage(
     author: {
       '@type': 'Person',
       name: 'Abhijith',
-      url: 'https://zenhomestay.in',
+      url: 'https://zenhomestay.in/about#host',
     },
     publisher: {
       '@type': 'Organization',
