@@ -3271,6 +3271,124 @@ export const blogPosts: BlogPost[] = [
         "Hi Abhijith, I read your Best Backwaters in Kerala guide and would like to check room availability at Zen Homestay.",
     },
   },
+
+  // ─── Post 36: Alleppey Beach & Lighthouse Guide ─────────────────────────────
+  {
+    slug: 'alleppey-beach-and-lighthouse-travel-guide',
+    title: 'Alleppey Beach & Lighthouse Guide — Timings, Sunset, Pier & Nearby Beaches (2026)',
+    metaTitle: 'Alleppey Beach & Lighthouse Guide: Timings & Tips (2026)',
+    description:
+      'Plan your visit to Alleppey (Alappuzha) Beach—lighthouse timings, entry fees, the 150-year-old pier, best sunset spots, nearby beaches, and where to stay.',
+    publishedDate: '2026-12-05',
+    readTime: '8 min read',
+    category: 'Travel Guide',
+    keywords: [
+      'alleppey beach',
+      'alappuzha beach',
+      'alleppey lighthouse timings',
+      'alappuzha lighthouse entry fee',
+      'alleppey beach sunset',
+      'beaches near alleppey',
+      'alleppey beach pier',
+      'thumpoly beach alleppey',
+    ],
+    excerpt:
+      'Everything you need to plan an evening at Alleppey (Alappuzha) Beach—from climbing the 1862 Alappuzha Lighthouse and photographing the historic sea pier to nearby quiet beaches and pairing the coast with a Punnamada Lake stay.',
+    heroImage: '/alleppey_beach_lighthouse_sunset_hero.jpg',
+    heroImageAlt:
+      'Golden-hour sunset at Alleppey Beach in Kerala showing the weathered historic sea pier, Arabian Sea waves, coconut palms, and the red-and-white Alappuzha Lighthouse',
+    sections: [
+      {
+        heading: 'Why Alleppey Beach Belongs on Every Kerala Backwater Itinerary',
+        body: [
+          'Most travellers arrive in Alappuzha for its emerald canals and backwater lakes—only to discover that less than four kilometres west of Punnamada Lake sits one of Kerala\'s most atmospheric Arabian Sea coastlines. <strong>Alleppey Beach</strong> (officially Alappuzha Beach) pairs wide golden sand and cooling sea breezes with a 150-year-old port pier and an iconic 19th-century lighthouse.',
+          'Unlike commercialized resort strips, Alleppey Beach still feels deeply local. Families gather on the sand before dusk, traditional wooden fishing boats rest near the palm line, and street vendors serve hot roasted peanuts, spiced mango slices, and crispy banana fritters as the sun drops straight into the sea.',
+          'Best of all, you do not need to stay in a noisy town hotel to enjoy it. Because Alleppey is compact, you can spend your mornings paddling quiet canals from a <a href="/#stay" class="text-sky-600 font-bold hover:underline">lakefront homestay on Punnamada Lake</a> and take a 12-minute auto-rickshaw ride to the coast for golden hour.',
+        ],
+      },
+      {
+        heading: 'The 150-Year-Old Alleppey Beach Pier — History & Photography Tips',
+        body: [
+          'The unmistakable silhouette of Alleppey Beach is its weathered concrete-and-iron pier stretching out into the Arabian Sea. Built in the mid-1860s when Alleppey was a thriving spice and coir trading port under the Travancore kingdom, the pier once carried cargo from ocean-going ships to shore warehouses.',
+          'Today, the sea has reclaimed parts of the structure, leaving dramatic rows of barnacle-clad pillars standing in the surf. While walking onto the damaged outer sections is restricted for safety, the shoreline around the pier base is the single best sunset photography spot in Alappuzha.',
+          '<strong>Photography tip:</strong> Arrive by <strong>5:15 PM</strong> (especially between November and February—check our <a href="/blog/best-time-to-visit-alleppey-backwaters" class="text-sky-600 font-bold hover:underline">Alleppey season guide</a> for exact sunset windows). Position yourself slightly south of the pier so the warm amber light reflects across the wet sand while the dark pillars frame the horizon.',
+        ],
+      },
+      {
+        heading: 'Alappuzha Lighthouse — Timings, Entry Fee & Panoramic Views',
+        body: [
+          'Just a five-minute walk inland from the beach promenade stands the <strong>Alappuzha Lighthouse</strong>, its bold red-and-white horizontal bands rising nearly 30 metres above the coconut canopy. Commissioned in 1862, it is one of the oldest lighthouses on the Kerala coast and remains open to visitors.',
+          '<strong>Visitor Timings:</strong> Open Tuesday to Sunday from <strong>9:00 AM to 5:00 PM</strong> (with a brief midday break typically around 1:00 PM–2:00 PM; closed on Mondays and national holidays). Entry closes around 4:30 PM, so climb early if you want to pair the lighthouse view with beach sunset afterwards.',
+          '<strong>Entry Fee:</strong> Nominal Indian-rupee ticketing—roughly ₹20 for Indian adults, ₹10 for children, and ₹50 for foreign nationals, plus a small camera fee if carrying a DSLR. Expect a spiral staircase climb to the viewing gallery, rewarded by 360-degree views over the Arabian Sea, the town\'s red-tiled roofs, and distant backwater greenery.',
+        ],
+      },
+      {
+        heading: 'Can You Swim at Alleppey Beach? Safety & Best Hours',
+        body: [
+          'This is one of the most common questions first-time visitors ask: <strong>Alleppey Beach is primarily a walking, sunset, and wading beach rather than a swimming beach.</strong> The Arabian Sea shelf drops relatively steeply here, and strong undercurrents and shore-break waves make deep swimming unsafe—especially during the June-to-September monsoon.',
+          'Wading ankle-deep along the wet sand is popular and refreshing, particularly on the calmer mornings between October and March. Always pay attention to red warning flags and coastal lifeguard whistles along the main stretch.',
+          '<strong>Best time of day to visit:</strong> Go at <strong>6:30 AM–8:00 AM</strong> if you want near-empty sand, fishermen hauling morning nets, and cool air for a jog—or <strong>5:00 PM–7:00 PM</strong> for the lively local evening atmosphere, street snacks, and sunset.',
+        ],
+      },
+      {
+        heading: 'Best Beaches Near Alleppey (When You Want Quieter Sand)',
+        body: [
+          'If you love coastal scenery and want to explore beyond the main town promenade, three quieter beaches lie within a short drive north of Alleppey:',
+          '<strong>1. Thumpoly Beach (5 km north):</strong> A peaceful fishing-village coastline with fewer crowds, small coastal canals meeting the sea, and rustic boats lined up under the palms. Ideal for a quiet morning walk or unhurried sunset.',
+          '<strong>2. Marari Beach (13 km north):</strong> Famous for its wide, clean palm-fringed shoreline and boutique coastal vibe. If you are deciding between staying at the beach or on the backwaters, read our detailed <a href="/blog/marari-beach-vs-alleppey-backwaters" class="text-sky-600 font-bold hover:underline">Marari Beach vs Alleppey Backwaters comparison</a>.',
+          '<strong>3. Arthunkal Beach (22 km north):</strong> Known for the historic St. Andrew\'s Basilica nearby and long, uncrowded stretches of sand where you can watch traditional shore-seine fishing.',
+        ],
+      },
+      {
+        heading: 'What to Eat & Do Around Alleppey Beach Promenade',
+        body: [
+          'The beach road and adjoining park area come alive in the late afternoon. Grab a cup of spiced <em>kattan chaya</em> (black tea) or chilled tender coconut water, and sample local evening snacks like <em>pazham pori</em> (ripe banana fritters), crispy <em>parippu vada</em>, and spicy beachside pineapple or raw mango tossed in chilli and salt.',
+          'For a proper coastal dinner afterward, head five minutes inland toward Mullakkal or the canal-side eateries for Kerala-style <em>karimeen pollichathu</em> (pearl spot fish roasted in banana leaf), prawn roast, and flaky Malabar parotta. (See our full <a href="/blog/what-to-eat-in-alleppey-kerala-food-guide" class="text-sky-600 font-bold hover:underline">What to Eat in Alleppey guide</a> for local favourites.)',
+        ],
+      },
+      {
+        heading: 'How to Combine Alleppey Beach with the Backwaters in One Day',
+        body: [
+          'You do not have to choose between the coast and the canals—they complement each other naturally:',
+          '<strong>Morning (6:30 AM–11:30 AM):</strong> Wake up on Punnamada Lake, take a sunrise kayak or 2-hour shikara ride through Kuttanad\'s narrow palm-lined canals, and enjoy a home-cooked Kerala breakfast on your lakefront balcony.',
+          '<strong>Afternoon (3:30 PM–6:45 PM):</strong> Take a quick boat transfer to the Nehru Trophy Finishing Point, hop in an auto-rickshaw (10–15 minutes, roughly ₹120–₹150), climb the Alappuzha Lighthouse before 4:30 PM, and walk straight onto Alleppey Beach for sunset by the pier.',
+          '<strong>Evening (7:30 PM onwards):</strong> Return to the quiet, breeze-cooled waters of Punnamada Lake for a peaceful night—far from town traffic noise. Planning a tight schedule? Follow our <a href="/blog/one-day-in-alleppey-trip-guide" class="text-sky-600 font-bold hover:underline">One Day in Alleppey itinerary</a> or <a href="/blog/places-to-visit-in-alleppey-sightseeing-guide" class="text-sky-600 font-bold hover:underline">12 Best Places to Visit in Alleppey</a>.',
+        ],
+      },
+      {
+        heading: 'How to Reach Alleppey Beach (Distances & Auto Fares)',
+        body: [
+          '<strong>From Alleppey Railway Station:</strong> Just <strong>2.5 km</strong> (about 5–8 minutes by auto-rickshaw, roughly ₹60–₹80).',
+          '<strong>From Alleppey KSRTC Bus Stand / Boat Jetty:</strong> Approximately <strong>3.5 km</strong> (10 minutes by auto, roughly ₹100–₹120).',
+          '<strong>From Punnamada Lake / Zen Homestay:</strong> A complimentary 5-minute speedboat ride brings you to the Nehru Trophy Finishing Point, followed by a 10–12 minute auto ride straight to the beach promenade.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What are the Alleppey Lighthouse timings and closed days?',
+        a: 'Alappuzha Lighthouse is generally open Tuesday to Sunday from 9:00 AM to 5:00 PM (with a midday break around 1:00 PM–2:00 PM), and is closed on Mondays. Arrive before 4:30 PM to climb to the viewing gallery before sunset.',
+      },
+      {
+        q: 'Is Alleppey Beach safe for swimming?',
+        a: 'Deep swimming is not recommended at Alleppey Beach due to strong Arabian Sea currents and sudden drops in the seabed. Ankle-deep wading along the shoreline is fine during calm winter months, and the beach is best enjoyed for sunrise walks, photography by the pier, and sunset views.',
+      },
+      {
+        q: 'How far is Alleppey Beach from the backwaters and Punnamada Lake?',
+        a: 'Alleppey Beach is only about 3.5 to 4 kilometres west of Punnamada Lake and the main backwater boat jetty—roughly a 10-to-15-minute auto-rickshaw ride, making it easy to enjoy both the backwaters and the coast on the same day.',
+      },
+      {
+        q: 'Which is better: Alleppey Beach or Marari Beach?',
+        a: 'Alleppey Beach is closer to town, lively at sunset, and famous for its 150-year-old sea pier and climbable lighthouse. Marari Beach (about 13 km north) is wider, quieter, and better if you want long uncrowded walks away from town.',
+      },
+    ],
+    cta: {
+      heading: 'Pair Alleppey Beach Sunsets with a Quiet Punnamada Lake Stay',
+      body: 'Enjoy the best of both worlds—spend golden hour at Alleppey Beach and wake up directly on calm Punnamada Lake. Book direct at Zen Homestay (₹3,000/night 1-BR lake-view room or ₹6,000/night private 2-BR floor) with complimentary speedboat transfers and home-cooked Kerala breakfast.',
+      whatsappText:
+        "Hi Abhijith, I read your Alleppey Beach & Lighthouse guide and would like to check room availability at Zen Homestay.",
+    },
+  },
 ];
 
 // Helper — get post by slug
