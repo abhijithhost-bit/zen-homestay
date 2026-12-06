@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Kerala Backwater Homestay | Zen Homestay Alleppey",
     description: "The most secluded Kerala backwater homestay on Punnamada Lake. Speedboat access, authentic Kerala cuisine & 4.9★ rating. Book direct.",
     url: "https://zenhomestay.in/kerala-backwater-homestay",
-    images: [{ url: "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg", width: 1200, height: 630, alt: "Zen Homestay – Kerala Backwater Homestay on Punnamada Lake, Alleppey" }],
+    images: [{ url: "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp", width: 1200, height: 630, alt: "Zen Homestay – Kerala Backwater Homestay on Punnamada Lake, Alleppey" }],
   },
 };
 
@@ -92,7 +92,7 @@ export default function KeralaBackwaterHomestayPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5 group">
             <Image
-              src="/zen-homestay-logo.jpg"
+              src="/zen-homestay-logo.webp"
               alt="Zen Homestay Logo"
               width={36}
               height={36}
@@ -122,7 +122,7 @@ export default function KeralaBackwaterHomestayPage() {
           {/* Hero background — uses Next.js Image for WebP/AVIF optimization + LCP priority */}
           <div className="absolute inset-0 opacity-25">
             <Image
-              src="/kerala_backwaters_hero_1786702183985.jpg"
+              src="/kerala_backwaters_hero_1786702183985.webp"
               alt="Kerala backwater homestay on Punnamada Lake Alleppey"
               fill
               priority

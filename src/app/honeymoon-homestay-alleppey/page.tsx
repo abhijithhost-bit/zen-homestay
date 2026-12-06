@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "Honeymoon Homestay Alleppey | Zen Homestay on Punnamada Lake",
     description: "Kerala's most romantic lakefront honeymoon stay — directly on Punnamada Lake. Speedboat arrival, sunrise views & authentic Kerala breakfast. Book direct.",
     url: "https://zenhomestay.in/honeymoon-homestay-alleppey",
-    images: [{ url: "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg", width: 1200, height: 630, alt: "Zen Homestay – Romantic Honeymoon Homestay on Punnamada Lake, Alleppey" }],
+    images: [{ url: "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp", width: 1200, height: 630, alt: "Zen Homestay – Romantic Honeymoon Homestay on Punnamada Lake, Alleppey" }],
   },
 };
 
@@ -82,7 +82,7 @@ export default function HoneymoonHomestayPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5 group">
             <Image
-              src="/zen-homestay-logo.jpg"
+              src="/zen-homestay-logo.webp"
               alt="Zen Homestay Logo"
               width={36}
               height={36}
@@ -111,7 +111,7 @@ export default function HoneymoonHomestayPage() {
         <section className="relative bg-slate-900 text-white py-24 sm:py-32 px-4 text-center overflow-hidden">
           <div className="absolute inset-0 opacity-30">
             <Image
-              src="/kerala_backwaters_hero_1786702183985.jpg"
+              src="/kerala_backwaters_hero_1786702183985.webp"
               alt="Romantic honeymoon homestay on Punnamada Lake Alleppey"
               fill
               priority
@@ -185,10 +185,10 @@ export default function HoneymoonHomestayPage() {
         <section className="max-w-5xl mx-auto px-4 pb-10">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 rounded-3xl overflow-hidden">
             <div className="relative aspect-4/3">
-              <Image src="/kerala_heritage_room_1786702263227.jpg" alt="Romantic lake-view bedroom at Zen Homestay Alleppey honeymoon" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+              <Image src="/kerala_heritage_room_1786702263227.webp" alt="Romantic lake-view bedroom at Zen Homestay Alleppey honeymoon" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
             </div>
             <div className="relative aspect-4/3">
-              <Image src="/kerala_balcony_view_1786702364116.jpg" alt="Lakefront balcony view sunset Punnamada Lake honeymoon" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+              <Image src="/kerala_balcony_view_1786702364116.webp" alt="Lakefront balcony view sunset Punnamada Lake honeymoon" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
             </div>
           </div>
         </section>

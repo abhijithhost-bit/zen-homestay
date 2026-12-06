@@ -58,7 +58,7 @@ export default function StickyHeader() {
           <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group shrink min-w-0">
             <div className="relative shrink-0">
               <Image
-                src="/zen-homestay-logo.jpg"
+                src="/zen-homestay-logo.webp"
                 alt="Zen Homestay Logo"
                 width={44}
                 height={44}

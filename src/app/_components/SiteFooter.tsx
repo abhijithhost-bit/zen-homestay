@@ -20,7 +20,7 @@ export default function SiteFooter() {
           <div className="lg:col-span-4 space-y-5">
             <Link href="/" className="inline-flex items-center gap-3 group">
               <Image
-                src="/zen-homestay-logo.jpg"
+                src="/zen-homestay-logo.webp"
                 alt="Zen Homestay Logo"
                 width={56}
                 height={56}

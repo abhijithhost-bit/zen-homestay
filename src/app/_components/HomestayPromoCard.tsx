@@ -14,7 +14,7 @@ export default function HomestayPromoCard() {
         {/* Logo */}
         <div className="shrink-0">
           <Image
-            src="/zen-homestay-logo.jpg"
+            src="/zen-homestay-logo.webp"
             alt="Zen Homestay Logo"
             width={64}
             height={64}

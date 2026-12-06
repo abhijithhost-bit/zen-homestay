@@ -46,7 +46,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Travel Guide',
     keywords: ['best time to visit alleppey backwaters', 'alleppey weather', 'when to visit alleppey', 'alleppey backwater season', 'alleppey travel guide'],
     excerpt: 'Wondering when to visit Alleppey? From the misty monsoon to golden winter mornings — here is your complete month-by-month guide to the backwaters.',
-    heroImage: '/kerala_backwaters_hero_1786702183985.jpg',
+    heroImage: '/kerala_backwaters_hero_1786702183985.webp',
     heroImageAlt: 'Punnamada Lake Alleppey backwaters at sunrise',
     sections: [
       {
@@ -113,7 +113,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Travel Guide',
     keywords: ['alleppey vs kumarakom', 'alleppey or kumarakom', 'which kerala backwater to visit', 'kumarakom vs alleppey comparison', 'alleppey backwater guide'],
     excerpt: 'Alleppey or Kumarakom? Both are beautiful Kerala backwater destinations — but they are very different experiences. Here\'s an honest breakdown to help you decide.',
-    heroImage: '/kerala_balcony_view_1786702364116.jpg',
+    heroImage: '/kerala_balcony_view_1786702364116.webp',
     heroImageAlt: 'Lake view balcony overlooking Punnamada Lake Alleppey',
     sections: [
       {
@@ -176,7 +176,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Things To Do',
     keywords: ['things to do in alleppey', 'alleppey activities', 'alleppey beyond houseboat', 'alleppey travel tips', 'what to do in alleppey'],
     excerpt: 'Alleppey is much more than houseboats. From dawn shikara rides and speedboat crossings to local markets and boat race views — here are 10 experiences that make Alleppey special.',
-    heroImage: '/kerala_boat_arrival_1786708991444.jpg',
+    heroImage: '/kerala_boat_arrival_1786708991444.webp',
     heroImageAlt: 'Speedboat arriving on Punnamada Lake Alleppey',
     sections: [
       {
@@ -268,7 +268,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Travel Guide',
     keywords: ['how to reach alleppey from kochi', 'alleppey from kochi', 'alleppey from bangalore', 'how to get to alleppey', 'alleppey transport guide', 'alleppey train'],
     excerpt: 'Flying into Kochi or Thiruvananthapuram? Or arriving from Bangalore or Mumbai? Here\'s the complete guide to reaching Alleppey by every transport option available.',
-    heroImage: '/kerala_lake_dining_1786708655762.jpg',
+    heroImage: '/kerala_lake_dining_1786708655762.webp',
     heroImageAlt: 'Kerala breakfast by Punnamada Lake Alleppey',
     sections: [
       {
@@ -335,7 +335,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Honeymoon',
     keywords: ['alleppey honeymoon guide', 'alleppey honeymoon tips', 'best time for honeymoon in alleppey', 'romantic things to do in alleppey', 'alleppey honeymoon vs houseboat', 'kerala honeymoon backwaters guide'],
     excerpt: 'Alleppey is one of India\'s most romantic destinations — and the backwaters at their finest are genuinely magical for honeymooners. Here\'s how to plan it perfectly.',
-    heroImage: '/kerala_heritage_room_1786702263227.jpg',
+    heroImage: '/kerala_heritage_room_1786702263227.webp',
     heroImageAlt: 'Romantic lake-view bedroom at Zen Homestay Alleppey',
     sections: [
       {
@@ -397,7 +397,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Events',
     keywords: ['nehru trophy boat race alleppey', 'nehru trophy boat race', 'snake boat race alleppey', 'alleppey boat race', 'nehru trophy race date 2026'],
     excerpt: 'The Nehru Trophy Boat Race is one of the most spectacular sporting events in Asia — and it all happens on Punnamada Lake, Alleppey. Here\'s everything you need to know to plan your trip.',
-    heroImage: '/kerala_backwaters_hero_1786702183985.jpg',
+    heroImage: '/kerala_backwaters_hero_1786702183985.webp',
     heroImageAlt: 'Punnamada Lake Alleppey — home of the Nehru Trophy Boat Race',
     sections: [
       {
@@ -470,7 +470,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey water activities',
     ],
     excerpt: 'Skip the crowded houseboats — kayaking the Alleppey backwaters is one of the most peaceful, immersive, and affordable ways to explore Kerala\'s waterways. Here\'s everything you need to know.',
-    heroImage: '/kerala_backwaters_hero_1786702183985.jpg',
+    heroImage: '/kerala_backwaters_hero_1786702183985.webp',
     heroImageAlt: 'Kayaking on the calm backwaters of Alleppey, Kerala',
     sections: [
       {
@@ -562,7 +562,7 @@ export const blogPosts: BlogPost[] = [
       'things to do in alleppey backwaters',
     ],
     excerpt: 'From a thrilling 10-minute lakeside loop to a 1-hour 30km village safari — here is everything you need to know about speedboat rides in Alleppey, including real prices and routes.',
-    heroImage: '/kerala_boat_arrival_1786708991444.jpg',
+    heroImage: '/kerala_boat_arrival_1786708991444.webp',
     heroImageAlt: 'Private speedboat on Punnamada Lake Alleppey at sunset',
     sections: [
       {
@@ -651,7 +651,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey homestay booking tips',
     ],
     excerpt: 'There are hundreds of homestays in Alleppey — so how do you tell the genuinely great ones from the marketing-heavy average ones? Here\'s what to look for, what to avoid, and why location on the water changes everything.',
-    heroImage: '/kerala_balcony_view_1786702364116.jpg',
+    heroImage: '/kerala_balcony_view_1786702364116.webp',
     heroImageAlt: 'Direct lake view veranda at Zen Homestay, Punnamada Lake Alleppey',
     sections: [
       {
@@ -749,7 +749,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey homestay with activities',
     ],
     excerpt: 'Want to experience everything Alleppey has to offer without the hassle of booking through five different platforms? Here\'s how to plan the perfect Alleppey stay — with real prices and a full itinerary.',
-    heroImage: '/kerala_lake_dining_1786708655762.jpg',
+    heroImage: '/kerala_lake_dining_1786708655762.webp',
     heroImageAlt: 'Breakfast by the lake at Zen Homestay Alleppey — the perfect start to an Alleppey backwater day',
     sections: [
       {
@@ -838,7 +838,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey local food',
     ],
     excerpt: 'Alleppey is not just a backwater destination — it is one of Kerala\'s great food destinations. From karimeen pollichathu in a roadside toddy shop to appam with coconut stew at a lakefront homestay, here\'s your complete guide to eating in Alleppey.',
-    heroImage: '/kerala_lake_dining_1786708655762.jpg',
+    heroImage: '/kerala_lake_dining_1786708655762.webp',
     heroImageAlt: 'Authentic Kerala breakfast served lakeside at Zen Homestay, Alleppey',
     sections: [
       {
@@ -948,7 +948,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey backwater itinerary',
     ],
     excerpt: 'Plan the perfect 2-day or 3-day Alleppey trip — from your speedboat arrival on Punnamada Lake to shikara rides, Kuttanad paddy fields, Pathiramanal Island, and the best local food. Day-by-day, hour-by-hour.',
-    heroImage: '/alleppey_itinerary_backwaters.jpg',
+    heroImage: '/alleppey_itinerary_backwaters.webp',
     heroImageAlt: 'Shikara boat gliding through Alleppey backwaters at golden hour — Punnamada Lake itinerary',
     sections: [
       {
@@ -1038,7 +1038,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Travel Guide',
     keywords: ['alleppey houseboat vs homestay', 'houseboat or homestay in alleppey', 'alleppey homestay vs houseboat', 'is alleppey houseboat worth it', 'kerala backwaters houseboat vs homestay'],
     excerpt: 'The classic Alleppey dilemma: should you book a houseboat or stay at a lakefront homestay? We break down the costs, the freedom, and the reality of both options.',
-    heroImage: '/kerala_wooden_veranda.jpg',
+    heroImage: '/kerala_wooden_veranda.webp',
     heroImageAlt: 'Wooden veranda overlooking the Alleppey backwaters',
     sections: [
       {
@@ -1094,7 +1094,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Travel Guide',
     keywords: ['alleppey workation', 'workation in kerala', 'remote work alleppey', 'digital nomad kerala', 'long stay homestay alleppey', 'alleppey wifi homestay'],
     excerpt: 'Swap your office for the Kerala backwaters. Here is everything you need to know about planning the perfect workation in Alleppey, from Wi-Fi speeds to long-stay costs.',
-    heroImage: '/kerala_balcony_view_1786702364116.jpg',
+    heroImage: '/kerala_balcony_view_1786702364116.webp',
     heroImageAlt: 'Laptop on a balcony overlooking the Alleppey backwaters',
     sections: [
       {
@@ -1165,7 +1165,7 @@ export const blogPosts: BlogPost[] = [
       'kerala shikara boat booking',
     ],
     excerpt: 'Gliding mere inches above glassy waters through tranquil village canals that large houseboats cannot reach — here is your ultimate guide to experiencing a traditional shikara boat ride in Alleppey.',
-    heroImage: '/kerala_shikara_backwaters.jpg',
+    heroImage: '/kerala_shikara_backwaters.webp',
     heroImageAlt: 'Traditional wooden shikara boat gliding through the narrow backwater canals of Alleppey',
     sections: [
       {
@@ -1256,7 +1256,7 @@ export const blogPosts: BlogPost[] = [
       'swtd ferry alleppey',
     ],
     excerpt: 'Think experiencing the Alleppey backwaters requires a luxury budget? From ₹20 government water buses and ₹600 private shikaras to lakefront homestays — here is how to explore Alleppey without overspending.',
-    heroImage: '/kerala_sunset_panorama.jpg',
+    heroImage: '/kerala_sunset_panorama.webp',
     heroImageAlt: 'Golden sunset over tranquil backwaters and coconut groves in Alleppey Kerala',
     sections: [
       {
@@ -1353,7 +1353,7 @@ export const blogPosts: BlogPost[] = [
       'punnamada lake family trip',
     ],
     excerpt: 'Wondering if the Alleppey backwaters are right for a family trip with kids? From gentle shikara rides to sandy beaches and a thrilling speedboat crossing — here is everything your family needs to know.',
-    heroImage: '/kerala_shikara_backwaters.jpg',
+    heroImage: '/kerala_shikara_backwaters.webp',
     heroImageAlt: 'Family on a shikara boat ride through Kerala backwater canals in Alleppey',
     sections: [
       {
@@ -1464,7 +1464,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Alleppey is one of the most welcoming destinations in India for solo female travellers. Here is an honest, practical guide — safety realities, best areas to stay, solo-friendly activities, and everything no one else tells you.',
-    heroImage: '/solo_female_alleppey_hero_1792849576653.jpg',
+    heroImage: '/solo_female_alleppey_hero_1792849576653.webp',
     heroImageAlt: 'Solo female traveller on a lakefront veranda overlooking Alleppey backwaters at golden hour',
     sections: [
       {
@@ -1553,7 +1553,7 @@ export const blogPosts: BlogPost[] = [
       'marari beach resorts vs homestay',
     ],
     excerpt: 'Torn between the golden sands of Marari Beach and the tranquil waters of Alleppey? Here is why staying at a serene lakefront homestay gives you the best of both worlds — without the ₹20,000 resort price tag.',
-    heroImage: '/marari_vs_backwaters_lakefront_veranda.jpg',
+    heroImage: '/marari_vs_backwaters_lakefront_veranda.webp',
     heroImageAlt: 'View from teakwood veranda at Zen Homestay with chai and tender coconut overlooking Punnamada Lake Alleppey at sunset',
     sections: [
       {
@@ -1643,7 +1643,7 @@ export const blogPosts: BlogPost[] = [
       'cost of resort vs homestay alleppey',
     ],
     excerpt: 'Planning your Kerala holiday and torn between a commercial luxury resort and an authentic lakefront homestay? Discover why paying ₹15,000+ for a resort often isolates you from the backwaters, while an intimate homestay on Punnamada Lake delivers unmatched tranquility, direct boat access, and genuine Kerala hospitality at a fraction of the cost.',
-    heroImage: '/kerala_homestay_evening.jpg',
+    heroImage: '/kerala_homestay_evening.webp',
     heroImageAlt: 'Lakeside view of an authentic Alleppey homestay at twilight compared to a commercial resort',
     sections: [
       {
@@ -1751,7 +1751,7 @@ export const blogPosts: BlogPost[] = [
       'kerala 5 days trip plan for couples',
     ],
     excerpt: 'The definitive 5 to 7 day Kerala circuit: colonial Fort Kochi, the misty tea plantations of Munnar, and the ultimate relaxing finale on the backwaters of Punnamada Lake. Full route, drive times, costs, and local tips.',
-    heroImage: '/kochi_munnar_alleppey_hero.jpg',
+    heroImage: '/kochi_munnar_alleppey_hero.webp',
     heroImageAlt: 'Misty emerald tea hills of Munnar blending into tranquil golden backwaters of Alleppey — Kerala Golden Triangle route',
     sections: [
       {
@@ -1863,7 +1863,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey lakefront homestay best price guarantee',
     ],
     excerpt: 'Online booking portals promise convenience, but in Alleppey they often mean hidden 20% markups, confusing directions, and zero host communication. Here is why booking directly with a verified local homestay changes everything.',
-    heroImage: '/direct_booking_alleppey_homestay_hero.jpg',
+    heroImage: '/direct_booking_alleppey_homestay_hero.webp',
     heroImageAlt: 'Host greeting guests arriving by private speedboat on Punnamada Lake Alleppey dock',
     sections: [
       {
@@ -1950,7 +1950,7 @@ export const blogPosts: BlogPost[] = [
       'night in alleppey backwaters',
     ],
     excerpt: 'When daytime tour boats shut their engines at 5:30 PM, Punnamada Lake transforms into a sanctuary of stillness, golden reflections, and cool breezes. Here is your ultimate guide to Alleppey’s finest hours.',
-    heroImage: '/punnamada_lake_evening_twilight.jpg',
+    heroImage: '/punnamada_lake_evening_twilight.webp',
     heroImageAlt: 'Punnamada Lake Alleppey at twilight blue hour with tranquil backwater reflections and lakeside veranda lantern glow',
     sections: [
       {
@@ -2034,7 +2034,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey 24 hour itinerary',
     ],
     excerpt: 'Only have 24 hours in Alleppey? Skip the slow, overcrowded tourist traps. Here is an hour-by-hour masterplan to experience narrow village canals, authentic meals, and tranquil sunsets in one perfect day.',
-    heroImage: '/alleppey_one_day_panoramic_landscape.jpg',
+    heroImage: '/alleppey_one_day_panoramic_landscape.webp',
     heroImageAlt: 'Panoramic view of Kerala backwaters in Alleppey with winding canals, lush paddy fields, and traditional boats',
     sections: [
       {
@@ -2124,7 +2124,7 @@ export const blogPosts: BlogPost[] = [
       'best lake view stay alleppey',
     ],
     excerpt: 'Waking up to Punnamada Lake from your private balcony: why modern uPVC glass doors, white handrails, and a front-row seat to houseboats, shikaras, and speedboats beat dark heritage rooms.',
-    heroImage: '/lake_view_balcony_boat_watching.jpg',
+    heroImage: '/lake_view_balcony_boat_watching.webp',
     heroImageAlt: 'Modern lake view balcony at Zen Homestay Alleppey with white handrails and open uPVC sliding glass door overlooking houseboats and shikaras on Punnamada Lake',
     sections: [
       {
@@ -2220,7 +2220,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey private home with lake view',
     ],
     excerpt: 'Tired of noisy roads and crowded houseboat jams? Here is why escaping to a private modern lakefront home on Punnamada Lake — accessible only by water — is the ultimate backwater sanctuary.',
-    heroImage: '/punnamada_lake_modern_home.jpg',
+    heroImage: '/punnamada_lake_modern_home.webp',
     heroImageAlt: 'Modern lakefront home on Punnamada Lake Alleppey in bright tropical daylight with private wooden jetty and serene backwaters',
     sections: [
       {
@@ -2301,7 +2301,7 @@ export const blogPosts: BlogPost[] = [
       'stay near punnamada lake alleppey',
     ],
     excerpt: 'Backwaters, beach, or town centre? Here is a local’s honest breakdown of Alleppey’s 4 main areas — pros, cons, costs, and why staying directly on the backwaters wins every time.',
-    heroImage: '/where_to_stay_in_alleppey_hero.jpg',
+    heroImage: '/where_to_stay_in_alleppey_hero.webp',
     heroImageAlt: 'Aerial panoramic view of Alleppey backwaters and Punnamada Lake with lush coconut groves and traditional boats',
     sections: [
       {
@@ -2391,7 +2391,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       "Alleppey's Kerala backwaters are made for a girls trip — serene lake mornings, private veranda evenings, kayaking, fresh Karimeen, and a host who welcomes female friend groups with open arms. Here is your complete group travel guide.",
-    heroImage: '/alleppey_girls_trip_friends_group_homestay.jpg',
+    heroImage: '/alleppey_girls_trip_friends_group_homestay.webp',
     heroImageAlt:
       'Group of women friends enjoying morning chai on a lakefront veranda overlooking Punnamada Lake Alleppey backwaters',
     sections: [
@@ -2504,7 +2504,7 @@ export const blogPosts: BlogPost[] = [
       'places to see in alleppey',
     ],
     excerpt: 'Planning your Alleppey sightseeing trip? From serene backwater lakes and secluded islands to historic lighthouses and 18th-century royal palaces — here are the 12 best places to visit in Alleppey.',
-    heroImage: '/places_to_visit_in_alleppey_hero.jpg',
+    heroImage: '/places_to_visit_in_alleppey_hero.webp',
     heroImageAlt: 'Traveler taking in a panoramic view of Punnamada Lake and Alleppey backwaters at golden hour',
     sections: [
       {
@@ -2592,7 +2592,7 @@ export const blogPosts: BlogPost[] = [
       'alleppey boat house day rate',
     ],
     excerpt: 'Want the iconic Kerala houseboat cruise and banana-leaf lunch without paying overnight rates or docking at 5:30 PM? Here is your complete 2026 guide to Alleppey houseboat day cruises.',
-    heroImage: '/alleppey_houseboat_day_cruise_hero.jpg',
+    heroImage: '/alleppey_houseboat_day_cruise_hero.webp',
     heroImageAlt: 'View from the shaded wooden front deck of an Alleppey houseboat with tender coconuts and Kerala banana-leaf lunch overlooking Punnamada Lake',
     sections: [
       {
@@ -2696,7 +2696,7 @@ export const blogPosts: BlogPost[] = [
       'munroturuttu backwaters kerala',
     ],
     excerpt: 'Torn between Alleppey and Munroe Island for your Kerala backwaters trip? Here is an honest comparison of canal scenery, canoe and shikara costs, travel times from Kochi, and how to pick—or combine—both.',
-    heroImage: '/alleppey_vs_munroe_island_backwaters.jpg',
+    heroImage: '/alleppey_vs_munroe_island_backwaters.webp',
     heroImageAlt: 'Wooden country canoe gliding along a palm-canopied backwater canal opening toward a sunlit lake in Kerala',
     sections: [
       {
@@ -2815,7 +2815,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Searching for a genuinely female-friendly stay in Alleppey? Learn the 8 safety, architectural, and host-vetting criteria that separate a private family-run lakefront homestay from noisy hotels and overnight houseboats.',
-    heroImage: '/female_friendly_stay_alleppey_homestay.jpg',
+    heroImage: '/female_friendly_stay_alleppey_homestay.webp',
     heroImageAlt:
       'Indian mother and daughter enjoying morning chai on a bright, secure modern lake-view balcony with white railings and uPVC glass doors overlooking Punnamada Lake at Zen Homestay Alleppey',
     sections: [
@@ -2948,7 +2948,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Backwater canals and glassy lakes in Alleppey, or red laterite sea cliffs and sunset cafes in Varkala? Here is an honest side-by-side comparison, ALLP-to-VAK train logistics, real stay costs, and how to combine both seamlessly.',
-    heroImage: '/alleppey_vs_varkala_kerala_guide.jpg',
+    heroImage: '/alleppey_vs_varkala_kerala_guide.webp',
     heroImageAlt:
       'Split view of calm palm-lined Alleppey backwaters with a traditional wooden shikara boat alongside Varkala red laterite cliffs overlooking the Arabian Sea in Kerala',
     sections: [
@@ -3070,7 +3070,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Planning a family holiday to the Kerala backwaters? Discover why a private 2-bedroom lakefront homestay floor beats cramped houseboats and pricey resorts for families of 4 to 6—with real safety checks, custom Kerala breakfasts, and transparent direct rates.',
-    heroImage: '/family_friendly_stay_alleppey_homestay.jpg',
+    heroImage: '/family_friendly_stay_alleppey_homestay.webp',
     heroImageAlt:
       'Indian family enjoying morning Kerala breakfast on a bright modern lake-view balcony with white safety railings overlooking Punnamada Lake at Zen Homestay Alleppey',
     sections: [
@@ -3180,7 +3180,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Not sure which Kerala backwater destination to pick? Compare all 6 major backwater regions—Alleppey, Kumarakom, Munroe Island, Ashtamudi, Poovar, and Kavvayi—plus boat types, seasonal windows, and realistic trip budgets.',
-    heroImage: '/kerala_backwaters_best_places_guide.jpg',
+    heroImage: '/kerala_backwaters_best_places_guide.webp',
     heroImageAlt:
       'Traditional wooden Kerala shikara boat gliding across calm golden-hour Kerala backwaters lined with coconut palms and a distant houseboat',
     sections: [
@@ -3294,7 +3294,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Everything you need to plan an evening at Alleppey (Alappuzha) Beach—from climbing the 1862 Alappuzha Lighthouse and photographing the historic sea pier to nearby quiet beaches and pairing the coast with a Punnamada Lake stay.',
-    heroImage: '/alleppey_beach_lighthouse_sunset_hero.jpg',
+    heroImage: '/alleppey_beach_lighthouse_sunset_hero.webp',
     heroImageAlt:
       'Golden-hour sunset at Alleppey Beach in Kerala showing the weathered historic sea pier, Arabian Sea waves, coconut palms, and the red-and-white Alappuzha Lighthouse',
     sections: [
@@ -3412,7 +3412,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Step-by-step directions to Punnamada Lake and the Nehru Trophy Boat Race Finishing Point—with exact distances, auto-rickshaw fares, KSWTD ferry options, parking tips, and last-mile boat transfers.',
-    heroImage: '/how_to_reach_punnamada_lake_hero.jpg',
+    heroImage: '/how_to_reach_punnamada_lake_hero.webp',
     heroImageAlt:
       'Golden morning view of Punnamada Lake in Alleppey with coconut palm-lined banks, wooden boat jetty, and traditional Kerala shikara and motorboat cruising on calm backwaters',
     sections: [

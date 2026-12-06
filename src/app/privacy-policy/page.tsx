@@ -36,7 +36,7 @@ export default function PrivacyPolicy() {
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
           <Link href="/" className="flex items-center gap-2 sm:gap-3 group shrink min-w-0">
             <Image
-              src="/zen-homestay-logo.jpg"
+              src="/zen-homestay-logo.webp"
               alt="Zen Homestay Logo"
               width={44}
               height={44}

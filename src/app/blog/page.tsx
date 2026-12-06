@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: 'Alleppey Travel Blog | Zen Homestay',
     description: 'Backwater tips, seasonal guides, honeymoon advice, and local insights from a homestay directly on Punnamada Lake.',
     url: 'https://zenhomestay.in/blog',
-    images: [{ url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp', width: 1200, height: 630 }],
   },
 };
 
@@ -60,7 +60,7 @@ export default function BlogPage() {
       <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5 group">
-            <Image src="/zen-homestay-logo.jpg" alt="Zen Homestay Logo" width={36} height={36}
+            <Image src="/zen-homestay-logo.webp" alt="Zen Homestay Logo" width={36} height={36}
               className="object-contain rounded-xl shadow-md" style={{ width: '36px', height: '36px' }} />
             <div>
               <span className="font-extrabold text-slate-900 text-sm block leading-none group-hover:text-sky-600 transition-colors">Zen Homestay</span>

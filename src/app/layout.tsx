@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "Zen Homestay Alleppey",
     images: [
       {
-        url: "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg",
+        url: "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp",
         width: 1200,
         height: 630,
         alt: "Zen Homestay – Homestay in Alleppey on Punnamada Lake",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Homestay in Alleppey | Zen Homestay on Punnamada Lake",
     description: "Top-rated homestay in Alleppey — direct Punnamada Lake views, speedboat pickup & authentic Kerala breakfast. Zero commission booking with host Abhijith.",
-    images: ["/kerala_backwaters_hero_1786702183985.jpg"],
+    images: ["/kerala_backwaters_hero_1786702183985.webp"],
   },
   alternates: {
     canonical: "https://zenhomestay.in",
@@ -66,10 +66,10 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: '/favicon.ico' },
-      { url: '/zen-homestay-logo.jpg' },
+      { url: '/zen-homestay-logo.webp' },
     ],
     shortcut: '/favicon.ico',
-    apple: '/zen-homestay-logo.jpg',
+    apple: '/zen-homestay-logo.webp',
   },
   verification: {
     google: "WujqYXq12BW06BfB0dpJMO2R1KppwB3JzYDMKk4FXEA",

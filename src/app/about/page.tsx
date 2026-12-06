@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg',
+        url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp',
         width: 1200,
         height: 630,
         alt: 'Zen Homestay on Punnamada Lake, Alleppey — Hosted by Abhijith',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: 'About Zen Homestay Alleppey | Meet Host Abhijith',
     description:
       'Family-run waterfront homestay on Punnamada Lake, Alleppey. Complimentary speedboat pickup, Kerala breakfast & direct host rates.',
-    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg'],
+    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp'],
   },
 };
 
@@ -91,7 +91,7 @@ const aboutJsonLd = {
       url: 'https://zenhomestay.in/about#host',
       image: {
         '@type': 'ImageObject',
-        url: 'https://zenhomestay.in/abhijith-host.jpg',
+        url: 'https://zenhomestay.in/abhijith-host.webp',
         width: 795,
         height: 1024,
       },
@@ -143,22 +143,22 @@ const highlights = [
 
 const propertyGallery = [
   {
-    src: '/kerala_homestay_evening.jpg',
+    src: '/kerala_homestay_evening.webp',
     alt: 'Zen Homestay waterfront exterior at dusk along Punnamada Lake, Alleppey',
     caption: 'Our lakeside home across from the Nehru Trophy Finishing Point',
   },
   {
-    src: '/kerala_speedboat_transfer.jpg',
+    src: '/kerala_speedboat_transfer.webp',
     alt: 'Private speedboat crossing Punnamada Lake for guest pickup and drop-off',
     caption: 'Complimentary 5-minute speedboat pickup & drop-off',
   },
   {
-    src: '/kerala_lakeview_bedroom.jpg',
+    src: '/kerala_lakeview_bedroom.webp',
     alt: 'Lake View Premium Room with king bed and direct Punnamada Lake view',
     caption: 'Private 2nd-floor AC lake-view bedrooms',
   },
   {
-    src: '/kerala_authentic_breakfast.jpg',
+    src: '/kerala_authentic_breakfast.webp',
     alt: 'Fresh Kerala breakfast served lakeside at Zen Homestay Alleppey',
     caption: 'Fresh home-cooked Kerala breakfast included',
   },
@@ -177,7 +177,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
           <Link href="/" className="flex items-center gap-2 sm:gap-3 group shrink min-w-0">
             <Image
-              src="/zen-homestay-logo.jpg"
+              src="/zen-homestay-logo.webp"
               alt="Zen Homestay Logo"
               width={44}
               height={44}
@@ -239,7 +239,7 @@ export default function AboutPage() {
             <div className="w-40 sm:w-48 shrink-0">
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-100">
                 <Image
-                  src="/abhijith-host.jpg"
+                  src="/abhijith-host.webp"
                   alt="Abhijith — Host and Owner of Zen Homestay on Punnamada Lake, Alleppey"
                   fill
                   priority

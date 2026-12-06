@@ -77,7 +77,7 @@ export default async function BlogPostPage(
       url: 'https://zenhomestay.in',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://zenhomestay.in/zen-homestay-logo.jpg',
+        url: 'https://zenhomestay.in/zen-homestay-logo.webp',
       },
     },
     mainEntityOfPage: {
@@ -146,7 +146,7 @@ export default async function BlogPostPage(
       <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5 group">
-            <Image src="/zen-homestay-logo.jpg" alt="Zen Homestay Logo" width={36} height={36}
+            <Image src="/zen-homestay-logo.webp" alt="Zen Homestay Logo" width={36} height={36}
               className="object-contain rounded-xl shadow-md" style={{ width: '36px', height: '36px' }} />
             <div>
               <span className="font-extrabold text-slate-900 text-sm block leading-none group-hover:text-sky-600 transition-colors">Zen Homestay</span>

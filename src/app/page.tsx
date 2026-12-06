@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     type: 'website',
     images: [{
-      url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg',
+      url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp',
       width: 1200, height: 630,
       alt: 'Zen Homestay – Waterfront Homestay on Punnamada Lake, Alleppey, Kerala',
     }],
@@ -42,22 +42,22 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Homestay in Alleppey | Zen Homestay on Punnamada Lake',
     description: 'Top-rated homestay in Alleppey — direct lake views, speedboat pickup & Kerala breakfast. Book direct with host Abhijith.',
-    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg'],
+    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp'],
   },
 };
 
 // ─── Static Data ─────────────────────────────────────────────────────────────
 
 const images = [
-  { src: '/kerala_sunset_panorama.jpg', alt: 'Aerial sunset view of Punnamada Lake Kerala backwaters - Zen Homestay Alleppey', title: 'Panoramic Punnamada Lake at Golden Hour', tag: 'Sunset Views' },
-  { src: '/kerala_speedboat_transfer.jpg', alt: 'Private speedboat transfer across Punnamada Lake - Zen Homestay Alleppey', title: 'Complimentary Private Speedboat Arrival', tag: 'Boat Transfer' },
-  { src: '/kerala_lakeview_bedroom.jpg', alt: 'Heritage lake view bedroom with direct Punnamada Lake view - Zen Homestay', title: 'Lake View Premium Heritage Bedroom', tag: 'Bedroom & Suite' },
-  { src: '/kerala_authentic_breakfast.jpg', alt: 'Authentic Kerala breakfast with Appam, Puttu and filter coffee by the lake', title: 'Fresh Authentic Kerala Lakeside Breakfast', tag: 'Dining & Food' },
-  { src: '/kerala_wooden_veranda.jpg', alt: 'Wooden veranda balcony overlooking Punnamada Lake - Zen Homestay Alleppey', title: 'Private Wooden Veranda Over the Lake', tag: 'Veranda & Patio' },
-  { src: '/kerala_shikara_backwaters.jpg', alt: 'Shikara boat ride through Kerala backwater canals at sunrise Alleppey', title: 'Serene Shikara Ride Through the Backwaters', tag: 'Shikara Ride' },
-  { src: '/kerala_homestay_evening.jpg', alt: 'Zen Homestay Kerala waterfront at dusk with lake reflections Alleppey', title: 'Romantic Evening at the Lakefront Homestay', tag: 'Lakefront Home' },
-  { src: '/kerala_couple_lakeside.jpg', alt: 'Couple enjoying sunset on wooden dock over Kerala backwaters Alleppey', title: 'Romantic Sunset Moments by the Lake', tag: 'Couples & Romance' },
-  { src: '/kerala_homestay_collage.jpg', alt: 'Zen Homestay Alleppey – waterfront exterior, floor plan and lake view bedrooms collage', title: 'Zen Homestay — Waterfront Overview & Floor Plan', tag: 'Property Overview' },
+  { src: '/kerala_sunset_panorama.webp', alt: 'Aerial sunset view of Punnamada Lake Kerala backwaters - Zen Homestay Alleppey', title: 'Panoramic Punnamada Lake at Golden Hour', tag: 'Sunset Views' },
+  { src: '/kerala_speedboat_transfer.webp', alt: 'Private speedboat transfer across Punnamada Lake - Zen Homestay Alleppey', title: 'Complimentary Private Speedboat Arrival', tag: 'Boat Transfer' },
+  { src: '/kerala_lakeview_bedroom.webp', alt: 'Heritage lake view bedroom with direct Punnamada Lake view - Zen Homestay', title: 'Lake View Premium Heritage Bedroom', tag: 'Bedroom & Suite' },
+  { src: '/kerala_authentic_breakfast.webp', alt: 'Authentic Kerala breakfast with Appam, Puttu and filter coffee by the lake', title: 'Fresh Authentic Kerala Lakeside Breakfast', tag: 'Dining & Food' },
+  { src: '/kerala_wooden_veranda.webp', alt: 'Wooden veranda balcony overlooking Punnamada Lake - Zen Homestay Alleppey', title: 'Private Wooden Veranda Over the Lake', tag: 'Veranda & Patio' },
+  { src: '/kerala_shikara_backwaters.webp', alt: 'Shikara boat ride through Kerala backwater canals at sunrise Alleppey', title: 'Serene Shikara Ride Through the Backwaters', tag: 'Shikara Ride' },
+  { src: '/kerala_homestay_evening.webp', alt: 'Zen Homestay Kerala waterfront at dusk with lake reflections Alleppey', title: 'Romantic Evening at the Lakefront Homestay', tag: 'Lakefront Home' },
+  { src: '/kerala_couple_lakeside.webp', alt: 'Couple enjoying sunset on wooden dock over Kerala backwaters Alleppey', title: 'Romantic Sunset Moments by the Lake', tag: 'Couples & Romance' },
+  { src: '/kerala_homestay_collage.webp', alt: 'Zen Homestay Alleppey – waterfront exterior, floor plan and lake view bedrooms collage', title: 'Zen Homestay — Waterfront Overview & Floor Plan', tag: 'Property Overview' },
 ];
 
 const faqs = [
@@ -120,11 +120,11 @@ export default function Home() {
                 "headline": "Best Alleppey Homestay on Punnamada Lake",
                 "description": "Zen Homestay is the best Alleppey homestay \u2014 a modern lakefront retreat on Punnamada Lake, situated directly across the water from the famous Nehru Trophy Boat Race Finishing Point. Complimentary speedboat pickup AND drop-off, stunning sunset views, and authentic Kerala home cooking.",
                 "image": [
-                  "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg",
-                  "https://zenhomestay.in/kerala_heritage_room_1786702263227.jpg",
-                  "https://zenhomestay.in/kerala_boat_arrival_1786708991444.jpg",
-                  "https://zenhomestay.in/kerala_lake_dining_1786708655762.jpg",
-                  "https://zenhomestay.in/kerala_balcony_view_1786702364116.jpg"
+                  "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp",
+                  "https://zenhomestay.in/kerala_heritage_room_1786702263227.webp",
+                  "https://zenhomestay.in/kerala_boat_arrival_1786708991444.webp",
+                  "https://zenhomestay.in/kerala_lake_dining_1786708655762.webp",
+                  "https://zenhomestay.in/kerala_balcony_view_1786702364116.webp"
                 ],
                 "telephone": "+91-7012-761-588",
                 "email": "hello@zenhomestay.in",

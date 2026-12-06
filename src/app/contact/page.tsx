@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     type: 'website',
     images: [{
-      url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg',
+      url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp',
       width: 1200, height: 630,
       alt: 'Zen Homestay Alleppey — Contact Host Abhijith on Punnamada Lake',
     }],
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Contact Zen Homestay Alleppey | Book Direct',
     description: 'Call or WhatsApp host Abhijith at +91 7012 761 588. Lake-view homestay on Punnamada Lake, Alleppey. Zero commission.',
-    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.jpg'],
+    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp'],
   },
 };
 
@@ -102,7 +102,7 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
           <Link href="/" className="flex items-center gap-2 sm:gap-3 group shrink min-w-0">
             <Image
-              src="/zen-homestay-logo.jpg"
+              src="/zen-homestay-logo.webp"
               alt="Zen Homestay Logo"
               width={44}
               height={44}
@@ -228,7 +228,7 @@ export default function Contact() {
           <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-100">
             <div className="flex items-center gap-4">
               <Image
-                src="/abhijith-host.jpg"
+                src="/abhijith-host.webp"
                 alt="Abhijith — Host at Zen Homestay"
                 width={64}
                 height={64}

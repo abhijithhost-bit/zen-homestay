@@ -11,7 +11,7 @@ export const TIERS_CONFIG: Record<BookingTierKey, TierConfig> = {
     maxGuests: 3,
     rooms: 1,
     basePrice: 3000,
-    image: '/kerala_lakeview_bedroom.jpg',
+    image: '/kerala_lakeview_bedroom.webp',
   },
   'whole-floor': {
     id: 'whole-floor',
@@ -22,7 +22,7 @@ export const TIERS_CONFIG: Record<BookingTierKey, TierConfig> = {
     maxGuests: 6,
     rooms: 2,
     basePrice: 6000,
-    image: '/kerala_heritage_room_1786702263227.jpg',
+    image: '/kerala_heritage_room_1786702263227.webp',
   },
 };
 
