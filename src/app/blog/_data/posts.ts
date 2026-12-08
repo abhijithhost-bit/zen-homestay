@@ -3519,7 +3519,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Should you pay extra for a lake view homestay in Alleppey, or save money with a regular inland homestay? Here is an honest breakdown of true costs, commute times, noise, and backwater access.',
-    heroImage: '/lake_view_vs_regular_homestay_hero.webp',
+    heroImage: '/lake view vs regular homestay-012.webp',
     heroImageAlt:
       'Modern lake view homestay balcony in Alleppey with white handrails, wicker seating, and uPVC glass doors overlooking a speedboat on Punnamada Lake',
     sections: [
