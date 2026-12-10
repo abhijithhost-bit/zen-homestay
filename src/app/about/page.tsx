@@ -92,11 +92,11 @@ const aboutJsonLd = {
       image: {
         '@type': 'ImageObject',
         url: 'https://zenhomestay.in/abhijith-host.webp',
-        width: 795,
+        width: 819,
         height: 1024,
       },
       worksFor: { '@id': 'https://zenhomestay.in/#lodging' },
-      knowsLanguage: ['English', 'Malayalam', 'Hindi'],
+      knowsLanguage: ['English', 'Malayalam', 'Tamil', 'Hindi'],
       telephone: '+91-7012-761-588',
     },
     {
@@ -276,7 +276,7 @@ export default function AboutPage() {
               </p>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                From personally meeting you at the Nehru Trophy Finishing Point in our speedboat to helping arrange peaceful sunrise Shikara rides, kayaking, or local Alleppey recommendations, I handle every stay myself — in English, Malayalam, or Hindi.
+                From personally meeting you at the Nehru Trophy Finishing Point in our speedboat to helping arrange peaceful sunrise Shikara rides, kayaking, or local Alleppey recommendations, I handle every stay myself — in English and Malayalam (plus basic Tamil and Hindi).
               </p>
 
               <div className="grid grid-cols-3 gap-3 pt-2">

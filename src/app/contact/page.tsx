@@ -86,7 +86,7 @@ const contactJsonLd = {
         { '@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], 'opens': '07:00', 'closes': '22:00' },
       ],
       'contactPoint': [
-        { '@type': 'ContactPoint', 'telephone': '+91-7012-761-588', 'contactType': 'reservations', 'availableLanguage': ['English','Malayalam','Hindi'] },
+        { '@type': 'ContactPoint', 'telephone': '+91-7012-761-588', 'contactType': 'reservations', 'availableLanguage': ['English','Malayalam','Tamil','Hindi'] },
       ],
     },
   ],
