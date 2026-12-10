@@ -12,6 +12,7 @@ import FaqAccordion from './_components/FaqAccordion';
 import PhotoCarousel from './_components/PhotoCarousel';
 import SiteFooter from './_components/SiteFooter';
 import GoogleIcon from './_components/GoogleIcon';
+import ReviewsCarousel from './_components/ReviewsCarousel';
 
 export const metadata: Metadata = {
   title: 'Homestay in Alleppey | Zen Homestay – Punnamada Lake',
@@ -485,21 +486,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  {reviews.map((r, i) => (
-                    <div key={i} className="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow">
-                      <div className="flex items-start justify-between mb-3">
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded-full text-white font-bold flex items-center justify-center text-sm shrink-0" style={{ background: r.color }}>{r.initials}</div>
-                          <div><p className="font-bold text-sm text-slate-900 leading-tight">{r.name}</p><p className="text-[11px] text-slate-600 font-medium">{r.time}</p></div>
-                        </div>
-                        <GoogleIcon />
-                      </div>
-                      <div className="flex items-center gap-0.5 mb-2.5"><StarRow cls="w-3.5 h-3.5" /></div>
-                      <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">{r.text}</p>
-                    </div>
-                  ))}
-                </div>
+                <ReviewsCarousel reviews={reviews} />
                 <div className="mt-4 flex items-center justify-center gap-1.5 text-xs text-slate-400 font-medium">
                   <GoogleIcon /><span>Reviews styled after Google Reviews · 48 verified guests</span>
                 </div>
