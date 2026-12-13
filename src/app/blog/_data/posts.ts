@@ -3879,7 +3879,7 @@ export const blogPosts: BlogPost[] = [
         heading: 'Top Places to Visit Around Vembanad Lake',
         body: [
           'Because Vembanad Lake connects multiple districts, focusing on the Alleppey–Kumarakom stretch gives you the richest mix of nature, culture, and quiet water views:',
-          '• <strong>Pathiramanal Island ("Sands of Night"):</strong> A lush, uninhabited 10-acre island sitting right in the middle of Vembanad Lake between Alleppey and Muhamma. Accessible only by boat, it is a sanctuary for hundreds of resident and migratory birds, shaded walking trails, and unspoiled lake panoramas.',
+          '• <strong><a href="/blog/pathiramanal-island-alleppey-complete-guide" class="text-sky-600 font-bold hover:underline">Pathiramanal Island</a> ("Sands of Night"):</strong> A lush, uninhabited 10-acre island sitting right in the middle of Vembanad Lake between Alleppey and Muhamma. Accessible only by boat, it is a sanctuary for hundreds of resident and migratory birds, shaded walking trails, and unspoiled lake panoramas.',
           '• <strong>Punnamada Lake (Southern Alleppey Arm):</strong> The iconic Alleppey waterfront famous for the Nehru Trophy Snake Boat Race every August and the starting point for most houseboat, shikara, and speedboat excursions.',
           '• <strong>Thanneermukkom Bund:</strong> The largest mud regulator in India, built across the narrowest neck of Vembanad Lake to keep saltwater out of Kuttanad\'s rice fields. Driving or boating past it reveals two distinct ecosystems—brackish northern waters and freshwater southern backwaters.',
           '• <strong>Kumarakom Shore (Eastern Bank):</strong> Known for the Kumarakom Bird Sanctuary and larger resort boardwalks. If you are deciding which bank to base yourself on, read our <a href="/blog/alleppey-vs-kumarakom-kerala-backwaters" class="text-sky-600 font-bold hover:underline">Alleppey vs Kumarakom comparison</a>.',
@@ -3946,6 +3946,107 @@ export const blogPosts: BlogPost[] = [
       body: 'Skip crowded town hotels and experience India\'s longest lake from a private lakefront balcony. Enjoy a complimentary 5-minute speedboat check-in, homemade Kerala breakfast, and easy boat trips to Pathiramanal Island from ₹3,000/night.',
       whatsappText:
         "Hi Abhijith, I read your Vembanad Lake guide and I'd like to check lakefront room availability at Zen Homestay.",
+    },
+  },
+  // ─── Post 42 ───────────────────────────────────────────────────────────────
+  {
+    slug: 'pathiramanal-island-alleppey-complete-guide',
+    title: 'Pathiramanal Island, Alleppey: Boat Timings, Entry Fee & Birdwatching Guide (2026)',
+    metaTitle: 'Pathiramanal Island Alleppey — Boat Timings, Entry Fee & Bird Guide (2026)',
+    description:
+      'Plan your trip to Pathiramanal Island in Alleppey. Complete 2026 guide covering how to reach by boat, shikara & speedboat fares, entry fee, timings, and migratory birds.',
+    publishedDate: '2026-12-13',
+    readTime: '7 min read',
+    category: 'Things To Do',
+    keywords: [
+      'pathiramanal island alleppey',
+      'how to reach pathiramanal island',
+      'pathiramanal island boat timings',
+      'pathiramanal bird sanctuary',
+      'pathiramanal island entry fee',
+      'pathiramanal island vembanad',
+    ],
+    excerpt:
+      'Accessible only by boat in the heart of Vembanad Lake, Pathiramanal Island is Alleppey’s quietest birdwatching sanctuary. Here is how to reach it, current boat fares, best timings, and what to pack.',
+    heroImage: '/pathiramanal_island_alleppey_hero.jpg',
+    heroImageAlt: 'Lush green Pathiramanal Island surrounded by calm Vembanad Lake backwaters and a traditional Kerala shikara boat at sunrise',
+    sections: [
+      {
+        heading: 'What Is Pathiramanal Island? ("Sands of Midnight")',
+        body: [
+          'Sitting right in the middle of <a href="/blog/vembanad-lake-alleppey-guide" class="text-sky-600 font-bold hover:underline">Vembanad Lake</a> between Alleppey and Kumarakom, <strong>Pathiramanal Island</strong> is a peaceful, uninhabited 10-acre emerald island accessible exclusively by water. In Malayalam, <em>Pathiramanal</em> translates to "Sands of Midnight"—a poetic nod to local folklore that a young Brahmin scholar once dived into the lake at night, causing land to rise beneath his feet.',
+          'Unlike bustling houseboat corridors, Pathiramanal has no roads, no shops, and no permanent residents. Instead, shaded cobblestone walking trails wind beneath canopies of wild bamboo, mangroves, and tropical trees, making it one of the most rewarding half-day nature excursions from Alleppey.',
+        ],
+      },
+      {
+        heading: 'How to Reach Pathiramanal Island (All 3 Boat Routes)',
+        body: [
+          'Because there are no bridges to the island, every visit begins on the water. Your best departure point depends on where you are staying:',
+          '• <strong>From Punnamada Lake / Alleppey Finishing Point (30–45 mins):</strong> The most scenic route if you are staying in Alleppey. A private <a href="/blog/shikara-boat-ride-alleppey-guide" class="text-sky-600 font-bold hover:underline">shikara boat</a> takes roughly 45–60 minutes one way across open water and quiet palm-lined fringes, while a <a href="/blog/speedboat-rides-alleppey-punnamada-lake-guide" class="text-sky-600 font-bold hover:underline">speedboat</a> covers the ~14 km stretch in just 20–25 minutes.',
+          '• <strong>From Muhamma Boat Jetty (10–15 mins):</strong> Located about 15 km north of Alleppey town on the Cherthala road, Muhamma is the closest mainland jetty to Pathiramanal. Local motorboats and Kerala State Water Transport Department (KSWTD) ferries cross to the island in under 15 minutes.',
+          '• <strong>From Kumarakom (30–40 mins):</strong> Visitors on the eastern shore of Vembanad Lake can hire a motorboat or shikara from Kumarakom jetty straight across the wide central lake.',
+        ],
+      },
+      {
+        heading: 'Pathiramanal Island Entry Fee, Timings & Boat Fares',
+        body: [
+          'Before setting off, keep these practical 2026 numbers in mind so there are no surprises at the jetty:',
+          '• <strong>Entry Fee:</strong> Entry to Pathiramanal Island itself is <strong>free</strong> (no separate ticket counter on the island).',
+          '• <strong>Visiting Hours:</strong> The island is open daily from <strong>6:00 AM to 6:00 PM</strong>. Overnight camping or staying on the island is not permitted.',
+          '• <strong>Boat Fares (Round Trip with 45–60 Min Island Wait):</strong> Private shikara boats from Punnamada typically cost <strong>₹800–₹1,200 per hour</strong> (expect 3–4 hours total for a relaxed round trip). Speedboats from Punnamada range from <strong>₹1,500–₹2,500</strong> for the trip, while short shuttle boats from Muhamma Jetty cost roughly <strong>₹400–₹700</strong> for a small private boat or nominal per-person fares on public ferries.',
+        ],
+      },
+      {
+        heading: 'Birdwatching & Biodiversity: What You Will See',
+        body: [
+          'Pathiramanal is a designated hotspot within the Vembanad–Kol Ramsar wetland, sheltering over <strong>90 species of local birds and around 50 migratory species</strong>. Between November and March, birds arrive from as far as Siberia and Europe to feed along the island’s quiet reed beds and shallow shores.',
+          'Keep your binoculars ready for <strong>oriental darters (snakebirds), little cormorants, painted storks, purple herons, pied kingfishers, whistling ducks, bronze-winged jacanas, and cotton pygmy geese</strong>. Even outside migratory season, the island’s biodiversity park—featuring labeled medicinal plants, wild orchids, and native butterflies—makes the 1.5 km loop walk deeply relaxing.',
+        ],
+      },
+      {
+        heading: 'Best Time to Visit & Essential Visitor Tips',
+        body: [
+          'Timing your crossing makes a huge difference to both wildlife sightings and comfort:',
+          '• <strong>Best Time of Day:</strong> Aim to arrive between <strong>6:30 AM and 9:30 AM</strong> or after <strong>4:00 PM</strong>. Morning light over Vembanad Lake is glassy and cool, and birds are most active along the shoreline before midday heat sets in.',
+          '• <strong>Best Months:</strong> <strong>November to February</strong> brings the coolest weather (22°C–30°C) and peak migratory bird activity. For a full seasonal breakdown, see our <a href="/blog/best-time-to-visit-alleppey-backwaters" class="text-sky-600 font-bold hover:underline">best time to visit Alleppey guide</a>.',
+          '• <strong>Pack Your Own Supplies:</strong> There are <strong>no cafés, bottled-water stalls, or ATMs</strong> on Pathiramanal Island. Carry drinking water, light snacks, sunscreen, mosquito repellent, and a dry bag for your camera—and please bring all waste back to the boat.',
+        ],
+      },
+      {
+        heading: 'Stay on Punnamada Lake for Effortless Island Trips',
+        body: [
+          'If Pathiramanal Island is on your Alleppey wishlist, staying directly on the lakefront saves you a long town commute and lets you catch the calmest morning water. At <a href="/#stay" class="text-sky-600 font-bold hover:underline">Zen Homestay</a> on Punnamada Lake, you wake up steps from the water after a complimentary 5-minute speedboat check-in.',
+          'Host Abhijith can arrange a trusted local shikara or speedboat directly from our waterfront dock right after your home-cooked Kerala breakfast—so you can explore Pathiramanal Island in the cool morning hours and return to your private lake-view balcony by afternoon.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is there any entry fee for Pathiramanal Island?',
+        a: 'No, there is no entry fee to walk around Pathiramanal Island. You only pay for the boat ride (shikara, speedboat, or Muhamma ferry) to reach the island and return.',
+      },
+      {
+        q: 'How much time is needed to explore Pathiramanal Island?',
+        a: 'Plan 45 to 60 minutes on the island itself to walk the shaded trails and spot birds, plus 30 to 90 minutes each way depending on whether you depart from Muhamma Jetty or Punnamada Lake.',
+      },
+      {
+        q: 'What are the timings for Pathiramanal Island?',
+        a: 'Pathiramanal Island is open to visitors every day from 6:00 AM to 6:00 PM. Early morning (6:30 AM–9:30 AM) is the best window for birdwatching and photography.',
+      },
+      {
+        q: 'Can you reach Pathiramanal Island by road?',
+        a: 'No. Pathiramanal is a true island in the middle of Vembanad Lake with no bridge or road access. You must take a boat from Punnamada Lake (Alleppey), Muhamma Jetty, or Kumarakom.',
+      },
+      {
+        q: 'Are there food stalls or washrooms on Pathiramanal Island?',
+        a: 'There are no restaurants or shops on the island, though basic eco-park signage and resting benches are available. Carry your own drinking water and snacks before boarding your boat.',
+      },
+    ],
+    cta: {
+      heading: 'Explore Pathiramanal Island Straight From Our Lakefront Dock',
+      body: 'Stay directly on Punnamada Lake at Zen Homestay with private AC lake-view balconies, complimentary 5-minute speedboat check-in, homemade Kerala breakfast, and easy morning boat trips to Pathiramanal Island.',
+      whatsappText:
+        "Hi Abhijith, I read your Pathiramanal Island guide and I'd like to check lakefront room availability and boat trip options at Zen Homestay.",
     },
   },
 ];
