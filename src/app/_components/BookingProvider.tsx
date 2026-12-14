@@ -89,6 +89,7 @@ export interface BookingContextType {
   kids: number;
   checkIn: string;
   checkOut: string;
+  hasSelectedDates: boolean;
   nights: number;
   totalPrice: number;
   nightlyRate: number;
@@ -109,7 +110,7 @@ export interface BookingContextType {
   handleGuestChange: (delta: number) => void;
   handleKidsChange: (delta: number) => void;
   handleDateCellClick: (year: number, month: number, day: number) => void;
-  applyPreset: (presetNights: number, offsetDays?: number) => void;
+  applyPreset: (presetNights: number, offsetDays?: number, forceFromOffset?: boolean) => void;
   setActiveDateStep: (step: 'checkIn' | 'checkOut') => void;
   setShowCalendar: (show: boolean) => void;
   prevMonth: () => void;
@@ -131,12 +132,6 @@ export function useBooking(): BookingContextType {
 
 // --- Date Math Helpers -------------------------------------------------------
 
-function getInitialDate(offsetDays = 0): string {
-  const d = new Date();
-  d.setDate(d.getDate() + offsetDays);
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-}
-
 // Stable lookup tables — avoids toLocaleDateString() which can differ between
 // Node.js ICU data (SSR) and Chrome, causing React hydration mismatches.
 const WEEKDAY_SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] as const;
@@ -154,12 +149,12 @@ function formatDisplayDate(dateStr: string): string {
 
 function calculateNights(inDateStr: string, outDateStr: string): number {
   try {
-    if (!inDateStr || !outDateStr) return 1;
+    if (!inDateStr || !outDateStr) return 0;
     const [y1, m1, d1] = inDateStr.split('-').map(Number);
     const [y2, m2, d2] = outDateStr.split('-').map(Number);
     const diff = Math.round((new Date(y2, m2 - 1, d2).getTime() - new Date(y1, m1 - 1, d1).getTime()) / 86400000);
     return diff > 0 ? diff : 1;
-  } catch { return 1; }
+  } catch { return 0; }
 }
 
 function padDate(n: number) { return String(n).padStart(2, '0'); }
@@ -168,7 +163,7 @@ function padDate(n: number) { return String(n).padStart(2, '0'); }
 
 function MobileBottomBar() {
   // Use currentTier from context — it carries the live dashboard maxGuests override
-  const { totalPrice, nights, currentTier, guests, setShowCalendar, isCurrentSelectionAvailable } = useBooking();
+  const { totalPrice, nights, hasSelectedDates, currentTier, guests, setShowCalendar, isCurrentSelectionAvailable } = useBooking();
 
   // Hide for 5 seconds on mobile, then slide up into view
   const [initialDelayPassed, setInitialDelayPassed] = useState(false);
@@ -212,11 +207,19 @@ function MobileBottomBar() {
         className="text-left cursor-pointer active:scale-95 transition-transform"
       >
         <div className="flex items-baseline gap-1">
-          <span suppressHydrationWarning className="text-lg font-black text-slate-900">
-            {isCurrentSelectionAvailable ? `₹${totalPrice.toLocaleString('en-IN')}` : 'Sold Out'}
-          </span>
-          {isCurrentSelectionAvailable && (
-            <span suppressHydrationWarning className="text-xs text-orange-600 font-bold underline">/ {nights} {nights === 1 ? 'night' : 'nights'}</span>
+          {!hasSelectedDates ? (
+            <span className="text-base font-black text-slate-900">
+              Check Availability
+            </span>
+          ) : (
+            <>
+              <span suppressHydrationWarning className="text-lg font-black text-slate-900">
+                {isCurrentSelectionAvailable ? `₹${totalPrice.toLocaleString('en-IN')}` : 'Sold Out'}
+              </span>
+              {isCurrentSelectionAvailable && (
+                <span suppressHydrationWarning className="text-xs text-orange-600 font-bold underline">/ {nights} {nights === 1 ? 'night' : 'nights'}</span>
+              )}
+            </>
           )}
         </div>
         <div className="flex items-center gap-1.5 text-[11px] text-slate-700 font-bold mt-0.5">
@@ -251,8 +254,8 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   const [tier, setTier] = useState<BookingTier>('1-room');
   const [guests, setGuests] = useState(2);
   const [kids, setKids] = useState(0); // children under 5 years old
-  const [checkIn, setCheckIn] = useState(() => getInitialDate(1));
-  const [checkOut, setCheckOut] = useState(() => getInitialDate(2));
+  const [checkIn, setCheckIn] = useState('');
+  const [checkOut, setCheckOut] = useState('');
   const [showCalendar, setShowCalendar] = useState(false);
   const [activeDateStep, setActiveDateStep] = useState<'checkIn' | 'checkOut'>('checkIn');
   const [calendarMonth, setCalendarMonth] = useState(() => {
@@ -277,7 +280,8 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   }, [tier, roomMaxGuests, wholeFloorMaxGuests]);
 
   // Derived values
-  const nights = calculateNights(checkIn, checkOut);
+  const hasSelectedDates = Boolean(checkIn && checkOut);
+  const nights = hasSelectedDates ? calculateNights(checkIn, checkOut) : 0;
   const formattedCheckIn = formatDisplayDate(checkIn);
   const formattedCheckOut = formatDisplayDate(checkOut);
   const rooms = (TIERS[tier] || TIERS['1-room']).rooms;
@@ -463,6 +467,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
 
   // 5. Dynamic Pricing Calculation from RPC rates
   const totalPrice = useMemo(() => {
+    if (!hasSelectedDates) return 0;
     // Extra person charge: ₹1,000 per night per adult above the base (2 per room)
     const extraGuests = Math.max(0, guests - rooms * BASE_ADULTS_PER_ROOM);
     const extraFeePerNight = extraGuests * EXTRA_PERSON_CHARGE;
@@ -497,7 +502,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
       total = (TIERS[tier] || TIERS['1-room']).basePrice * nights;
     }
     return total;
-  }, [checkIn, nights, tier, assignedRoom, availability, guests, rooms]);
+  }, [hasSelectedDates, checkIn, nights, tier, assignedRoom, availability, guests, rooms]);
 
   const nightlyRate = Math.round(totalPrice / Math.max(1, nights));
 
@@ -511,7 +516,15 @@ export function BookingProvider({ children }: { children: ReactNode }) {
     const optionName = isRoom ? '1 Bedroom (Lake View)' : '2 Bedrooms (Entire Floor)';
 
     let text = '';
-    if (isCurrentSelectionAvailable) {
+    if (!hasSelectedDates) {
+      text =
+`Hi Abhijith, I would like to inquire about booking ${isRoom ? '1 Bedroom (Lake View)' : '2 Bedrooms (Entire Floor)'} at Zen Homestay:
+
+• Option: ${optionName}
+• Guests: ${guests} ${guests === 1 ? 'Guest' : 'Guests'}${kids > 0 ? ` + ${kids} ${kids === 1 ? 'Child' : 'Children'} (below 5 yrs)` : ''}
+
+Please let me know your availability and rates!`;
+    } else if (isCurrentSelectionAvailable) {
       text = 
 `Hi Abhijith, I would like to book ${isRoom ? '1 Bedroom (Lake View)' : '2 Bedrooms (Entire Floor)'} at Zen Homestay:
 
@@ -534,7 +547,7 @@ These dates appear unavailable online. Please let me know if there are any openi
     }
 
     return `https://wa.me/917012761588?text=${encodeURIComponent(text)}`;
-  }, [tier, isCurrentSelectionAvailable, formattedCheckIn, formattedCheckOut, nights, guests, kids, totalPrice, extraPersonFeeTotal]);
+  }, [tier, hasSelectedDates, isCurrentSelectionAvailable, formattedCheckIn, formattedCheckOut, nights, guests, kids, totalPrice, extraPersonFeeTotal]);
 
   // Calendar Month Navigation — bounded between current month and 6 months ahead
   const prevMonth = useCallback(() => {
@@ -594,7 +607,7 @@ These dates appear unavailable online. Please let me know if there are any openi
     const dateStr = `${year}-${padDate(month + 1)}-${padDate(day)}`;
     const selected = new Date(year, month, day);
 
-    if (activeDateStep === 'checkIn') {
+    if (activeDateStep === 'checkIn' || !checkIn) {
       if (isDateBlocked(dateStr, tier)) return;
 
       setCheckIn(dateStr);
@@ -639,7 +652,23 @@ These dates appear unavailable online. Please let me know if there are any openi
   }, [activeDateStep, checkIn, checkOut, tier, isDateBlocked, isRangeAvailable, setShowCalendar]);
 
   // Quick preset apply
-  const applyPreset = useCallback((presetNights: number, offsetDays = 1) => {
+  const applyPreset = useCallback((presetNights: number, offsetDays = 1, forceFromOffset = false) => {
+    if (!forceFromOffset) {
+      if (!checkIn) {
+        setActiveDateStep('checkIn');
+        setShowCalendar(true);
+        return;
+      }
+
+      const [iy, im, id] = checkIn.split('-').map(Number);
+      const outD = new Date(iy, im - 1, id);
+      outD.setDate(outD.getDate() + presetNights);
+      const outStr = `${outD.getFullYear()}-${padDate(outD.getMonth() + 1)}-${padDate(outD.getDate())}`;
+      setCheckOut(outStr);
+      setShowCalendar(false);
+      return;
+    }
+
     const inD = new Date();
     inD.setDate(inD.getDate() + offsetDays);
 
@@ -668,7 +697,7 @@ These dates appear unavailable online. Please let me know if there are any openi
     setCheckIn(`${fallbackIn.getFullYear()}-${padDate(fallbackIn.getMonth() + 1)}-${padDate(fallbackIn.getDate())}`);
     setCheckOut(`${fallbackOut.getFullYear()}-${padDate(fallbackOut.getMonth() + 1)}-${padDate(fallbackOut.getDate())}`);
     setShowCalendar(false);
-  }, [isRangeAvailable, tier, setShowCalendar]);
+  }, [checkIn, isRangeAvailable, tier, setShowCalendar]);
 
   // Clamp kids when the number of rooms decreases (tier switch)
   useEffect(() => {
@@ -705,6 +734,7 @@ These dates appear unavailable online. Please let me know if there are any openi
     kids,
     checkIn,
     checkOut,
+    hasSelectedDates,
     nights,
     totalPrice,
     nightlyRate,
@@ -736,7 +766,7 @@ These dates appear unavailable online. Please let me know if there are any openi
   }), [
     tier, currentTier, assignedRoom, isCurrentSelectionAvailable,
     is1RoomAvailable, isWholeFloorAvailable, rooms, guests, kids,
-    checkIn, checkOut, nights, totalPrice, nightlyRate,
+    checkIn, checkOut, hasSelectedDates, nights, totalPrice, nightlyRate,
     extraPersonFeePerNight, extraPersonFeeTotal,
     formattedCheckIn, formattedCheckOut, whatsappBookingUrl,
     showCalendar, activeDateStep, calendarMonth, availability,

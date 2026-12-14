@@ -7,7 +7,7 @@ export default function BookingWidget() {
   const {
     tier, setTier,
     currentTier,
-    guests, kids, nights, totalPrice, nightlyRate,
+    guests, kids, nights, hasSelectedDates, totalPrice, nightlyRate,
     extraPersonFeePerNight, extraPersonFeeTotal,
     formattedCheckIn, formattedCheckOut, whatsappBookingUrl,
     handleGuestChange, handleKidsChange, applyPreset,
@@ -31,17 +31,25 @@ export default function BookingWidget() {
       {/* Price & Rating Header */}
       <div className="flex items-baseline justify-between pt-0.5">
         <div>
-          <div className="flex items-baseline gap-1.5">
-            <span suppressHydrationWarning className="text-2xl sm:text-3xl font-black text-slate-900">₹{totalPrice.toLocaleString('en-IN')}</span>
-            <span suppressHydrationWarning className="text-slate-500 font-bold text-xs sm:text-sm">
-              / {nights} {nights === 1 ? 'night' : 'nights'}
-            </span>
-          </div>
-          {/* OTA price comparison anchor */}
-          <div className="flex items-center gap-1.5 mt-0.5">
-            <span suppressHydrationWarning className="text-[11px] text-slate-600 line-through">₹{otaEstimatedPrice.toLocaleString('en-IN')} on OTAs</span>
-            <span className="text-[11px] font-extrabold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-md">Save ~25%</span>
-          </div>
+          {!hasSelectedDates ? (
+            <div className="text-base sm:text-lg font-black text-slate-900">
+              Select dates for pricing
+            </div>
+          ) : (
+            <>
+              <div className="flex items-baseline gap-1.5">
+                <span suppressHydrationWarning className="text-2xl sm:text-3xl font-black text-slate-900">₹{totalPrice.toLocaleString('en-IN')}</span>
+                <span suppressHydrationWarning className="text-slate-500 font-bold text-xs sm:text-sm">
+                  / {nights} {nights === 1 ? 'night' : 'nights'}
+                </span>
+              </div>
+              {/* OTA price comparison anchor */}
+              <div className="flex items-center gap-1.5 mt-0.5">
+                <span suppressHydrationWarning className="text-[11px] text-slate-600 line-through">₹{otaEstimatedPrice.toLocaleString('en-IN')} on OTAs</span>
+                <span className="text-[11px] font-extrabold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-md">Save ~25%</span>
+              </div>
+            </>
+          )}
         </div>
         <div className="flex items-center gap-1 text-xs font-bold text-slate-900">
           <Star className="w-4 h-4 fill-orange-500 text-orange-500" />
@@ -76,7 +84,7 @@ export default function BookingWidget() {
                 <div className="flex items-center gap-1.5 flex-wrap">
                   <span className="font-extrabold text-xs text-slate-900">1 Bedroom</span>
                   <span className="text-[9px] font-extrabold text-sky-700 bg-sky-50 px-1.5 py-0.5 rounded border border-sky-100">King Bed</span>
-                  {!is1RoomAvailable && (
+                  {hasSelectedDates && !is1RoomAvailable && (
                     <span className="text-[9px] font-bold text-rose-700 bg-rose-50 px-1.5 py-0.5 rounded border border-rose-200">Sold Out</span>
                   )}
                 </div>
@@ -105,7 +113,7 @@ export default function BookingWidget() {
                 <div className="flex items-center gap-1.5 flex-wrap">
                   <span className="font-extrabold text-xs text-slate-900">2 Bedrooms</span>
                   <span className="text-[9px] font-black text-orange-700 bg-orange-100 px-1.5 py-0.5 rounded">Entire Floor</span>
-                  {!isWholeFloorAvailable && (
+                  {hasSelectedDates && !isWholeFloorAvailable && (
                     <span className="text-[9px] font-bold text-rose-700 bg-rose-50 px-1.5 py-0.5 rounded border border-rose-200">Sold Out</span>
                   )}
                 </div>
@@ -141,9 +149,11 @@ export default function BookingWidget() {
           >
             <div className="flex items-center justify-between mb-1 pointer-events-none">
               <span className="font-extrabold uppercase text-[10px] text-slate-500 tracking-wider">Checkout</span>
-              <span suppressHydrationWarning className="text-[10px] font-black text-orange-600 bg-orange-50 px-1.5 py-0.5 rounded border border-orange-200">
-                {nights} {nights === 1 ? 'night' : 'nights'}
-              </span>
+              {hasSelectedDates && (
+                <span suppressHydrationWarning className="text-[10px] font-black text-orange-600 bg-orange-50 px-1.5 py-0.5 rounded border border-orange-200">
+                  {nights} {nights === 1 ? 'night' : 'nights'}
+                </span>
+              )}
             </div>
             <div suppressHydrationWarning className="text-slate-900 font-black text-xs sm:text-sm truncate pointer-events-none">{formattedCheckOut || 'Select Date'}</div>
             <span className="text-[10px] text-slate-400 font-semibold block mt-0.5 pointer-events-none">11:00 AM Checkout</span>
@@ -244,31 +254,40 @@ export default function BookingWidget() {
 
         {/* Live Breakdown */}
         <div className={`font-bold text-xs ${
-          isCurrentSelectionAvailable 
+          !hasSelectedDates || isCurrentSelectionAvailable
             ? 'bg-sky-50 text-sky-900' 
             : 'bg-rose-50 text-rose-900'
         }`}>
           {/* Room rate line */}
           <div className="p-2.5 sm:p-3 flex items-center justify-between">
-            <div className="flex items-center gap-1.5 truncate pr-2">
-              {isCurrentSelectionAvailable ? (
-                <CheckCircle2 className="w-4 h-4 text-sky-600 shrink-0" />
-              ) : (
-                <span className="text-rose-600 font-black text-xs shrink-0">✕</span>
-              )}
-              <span className="truncate">
-                {isCurrentSelectionAvailable 
-                  ? `${currentTier.shortName} · ${nights} ${nights === 1 ? 'night' : 'nights'} · ₹${(nightlyRate - extraPersonFeePerNight).toLocaleString('en-IN')}/night`
-                  : `Sold out for selected dates (${nights} ${nights === 1 ? 'night' : 'nights'})`
-                }
-              </span>
-            </div>
-            <span className={`font-black shrink-0 ${isCurrentSelectionAvailable ? 'text-orange-600' : 'text-rose-600'}`}>
-              {availabilityLoading ? '...' : isCurrentSelectionAvailable ? `₹${(totalPrice - extraPersonFeeTotal).toLocaleString('en-IN')}` : 'Sold Out'}
-            </span>
+            {!hasSelectedDates ? (
+              <div className="flex items-center gap-1.5 text-sky-800">
+                <Calendar className="w-4 h-4 text-sky-600 shrink-0" />
+                <span>Select dates to see total</span>
+              </div>
+            ) : (
+              <>
+                <div className="flex items-center gap-1.5 truncate pr-2">
+                  {isCurrentSelectionAvailable ? (
+                    <CheckCircle2 className="w-4 h-4 text-sky-600 shrink-0" />
+                  ) : (
+                    <span className="text-rose-600 font-black text-xs shrink-0">✕</span>
+                  )}
+                  <span className="truncate">
+                    {isCurrentSelectionAvailable 
+                      ? `${currentTier.shortName} · ${nights} ${nights === 1 ? 'night' : 'nights'} · ₹${(nightlyRate - extraPersonFeePerNight).toLocaleString('en-IN')}/night`
+                      : `Sold out for selected dates (${nights} ${nights === 1 ? 'night' : 'nights'})`
+                    }
+                  </span>
+                </div>
+                <span className={`font-black shrink-0 ${isCurrentSelectionAvailable ? 'text-orange-600' : 'text-rose-600'}`}>
+                  {availabilityLoading ? '...' : isCurrentSelectionAvailable ? `₹${(totalPrice - extraPersonFeeTotal).toLocaleString('en-IN')}` : 'Sold Out'}
+                </span>
+              </>
+            )}
           </div>
           {/* Extra person fee line — only shown when an extra adult is present */}
-          {extraPersonFeeTotal > 0 && isCurrentSelectionAvailable && (
+          {hasSelectedDates && extraPersonFeeTotal > 0 && isCurrentSelectionAvailable && (
             <div className="px-2.5 sm:px-3 pb-2.5 flex items-center justify-between border-t border-sky-200/60 pt-2">
               <span className="text-sky-700 font-semibold">
                 Extra guest · ₹500/night <span className="text-[10px] font-normal text-sky-500">(above 5 yrs)</span>
@@ -286,13 +305,13 @@ export default function BookingWidget() {
           target="_blank"
           rel="noreferrer"
           className={`w-full flex items-center justify-center gap-2.5 py-3.5 sm:py-4 rounded-2xl font-black text-sm sm:text-base tracking-wide transition-all shadow-lg active:scale-[0.98] ${
-            isCurrentSelectionAvailable
+            !hasSelectedDates || isCurrentSelectionAvailable
               ? 'bg-orange-500 hover:bg-orange-600 text-white shadow-orange-500/25 hover:shadow-orange-500/40'
               : 'bg-amber-600 hover:bg-amber-700 text-white shadow-amber-600/25'
           }`}
         >
           <MessageCircle className="w-5 h-5 fill-current" />
-          {isCurrentSelectionAvailable ? 'Reserve via WhatsApp' : 'Inquire on WhatsApp (Sold Out)'}
+          {!hasSelectedDates || isCurrentSelectionAvailable ? 'Reserve via WhatsApp' : 'Inquire on WhatsApp (Sold Out)'}
         </a>
 
         <a

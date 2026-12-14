@@ -16,7 +16,7 @@ export default function CalendarModal() {
     currentTier,
     checkIn, checkOut,
     formattedCheckIn, formattedCheckOut,
-    nights, guests, totalPrice,
+    nights, hasSelectedDates, guests, totalPrice,
     calendarMonth, prevMonth, nextMonth,
     getDaysInMonth, getFirstDayOfMonth,
     handleDateCellClick, applyPreset,
@@ -80,7 +80,7 @@ export default function CalendarModal() {
           <div>
             <h3 className="font-extrabold text-base sm:text-lg text-slate-900">Select Dates &amp; Option</h3>
             <p className="text-xs text-slate-500 font-medium">
-              {currentTier.shortName} · {nights} {nights === 1 ? 'Night' : 'Nights'} · {guests} {guests === 1 ? 'Guest' : 'Guests'}{kids > 0 ? ` · ${kids} ${kids === 1 ? 'Child' : 'Children'}` : ''}
+              {currentTier.shortName}{hasSelectedDates ? ` · ${nights} ${nights === 1 ? 'Night' : 'Nights'}` : ''} · {guests} {guests === 1 ? 'Guest' : 'Guests'}{kids > 0 ? ` · ${kids} ${kids === 1 ? 'Child' : 'Children'}` : ''}
             </p>
           </div>
           <button
@@ -136,7 +136,7 @@ export default function CalendarModal() {
             }`}
           >
             <span className="font-bold text-[10px] uppercase text-slate-500 block">Check-in</span>
-            <span className="font-extrabold text-slate-900 text-xs sm:text-sm">{formattedCheckIn}</span>
+            <span className="font-extrabold text-slate-900 text-xs sm:text-sm">{formattedCheckIn || 'Select Date'}</span>
           </button>
           <button
             type="button"
@@ -148,7 +148,7 @@ export default function CalendarModal() {
             }`}
           >
             <span className="font-bold text-[10px] uppercase text-slate-500 block">Checkout</span>
-            <span className="font-extrabold text-slate-900 text-xs sm:text-sm">{formattedCheckOut}</span>
+            <span className="font-extrabold text-slate-900 text-xs sm:text-sm">{formattedCheckOut || 'Select Date'}</span>
           </button>
         </div>
 
@@ -200,10 +200,8 @@ export default function CalendarModal() {
             {(() => {
               const today = new Date();
               today.setHours(0, 0, 0, 0);
-              const [iy, im, id_] = checkIn.split('-').map(Number);
-              const [oy, om, od_] = checkOut.split('-').map(Number);
-              const inDate = new Date(iy, im - 1, id_);
-              const outDate = new Date(oy, om - 1, od_);
+              const inDate = checkIn ? (() => { const [y, m, d] = checkIn.split('-').map(Number); return new Date(y, m - 1, d); })() : null;
+              const outDate = checkOut ? (() => { const [y, m, d] = checkOut.split('-').map(Number); return new Date(y, m - 1, d); })() : null;
               return (
                 <>
             {Array.from({ length: getFirstDayOfMonth(year, month) }).map((_, i) => (
@@ -218,7 +216,7 @@ export default function CalendarModal() {
               const isBlocked = isDateBlocked(cellStr, tier);
               const isCheckIn = cellStr === checkIn;
               const isCheckOut = cellStr === checkOut;
-              const isInRange = cellDate > inDate && cellDate < outDate;
+              const isInRange = Boolean(inDate && outDate && cellDate > inDate && cellDate < outDate);
 
               // Disabling logic
               const isDisabled = isPast || (activeDateStep === 'checkIn' && isBlocked);
@@ -312,7 +310,7 @@ export default function CalendarModal() {
             <div className="flex flex-wrap gap-2">
               <button 
                 type="button" 
-                onClick={() => applyPreset(1, 1)} 
+                onClick={() => applyPreset(1, 1, true)} 
                 className="px-2.5 py-1 rounded-lg border border-slate-200 text-[11px] font-bold text-slate-700 hover:bg-orange-50 hover:text-orange-600 hover:border-orange-200 transition-colors cursor-pointer touch-manipulation"
               >
                 Tomorrow (1N)
@@ -422,16 +420,24 @@ export default function CalendarModal() {
         {/* Footer */}
         <div className="p-4 border-t border-slate-100 bg-slate-50 flex items-center justify-between gap-3">
           <div>
-            <span className="text-[11px] text-slate-500 font-semibold block">
-              Total ({nights}N · {currentTier.shortName})
-            </span>
-            <span className="text-base font-black text-slate-900">
-              ₹{totalPrice.toLocaleString('en-IN')}
-            </span>
-            {extraPersonFeeTotal > 0 && (
-              <span className="text-[10px] text-amber-600 font-semibold block mt-0.5">
-                incl. ₹{extraPersonFeeTotal.toLocaleString('en-IN')} extra guest fee
+            {!hasSelectedDates ? (
+              <span className="text-xs text-slate-600 font-bold block">
+                Select check-in &amp; checkout
               </span>
+            ) : (
+              <>
+                <span className="text-[11px] text-slate-500 font-semibold block">
+                  Total ({nights}N · {currentTier.shortName})
+                </span>
+                <span className="text-base font-black text-slate-900">
+                  ₹{totalPrice.toLocaleString('en-IN')}
+                </span>
+                {extraPersonFeeTotal > 0 && (
+                  <span className="text-[10px] text-amber-600 font-semibold block mt-0.5">
+                    incl. ₹{extraPersonFeeTotal.toLocaleString('en-IN')} extra guest fee
+                  </span>
+                )}
+              </>
             )}
           </div>
           <button
