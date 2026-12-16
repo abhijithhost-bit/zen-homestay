@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { MessageCircle, Phone, Waves, Anchor, Coffee, Star, MapPin, CheckCircle2, Award } from "lucide-react";
+import { MessageCircle, Phone, Waves, Anchor, Star, MapPin, CheckCircle2, Award } from "lucide-react";
 import HomestayPromoCard from "../_components/HomestayPromoCard";
 
 export const metadata: Metadata = {

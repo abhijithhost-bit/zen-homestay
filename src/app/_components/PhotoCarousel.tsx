@@ -50,7 +50,10 @@ export default function PhotoCarousel({ images }: Props) {
   const onTouchEnd   = (e: React.TouchEvent) => {
     if (touchStartX.current === null) return;
     const delta = touchStartX.current - e.changedTouches[0].clientX;
-    if (Math.abs(delta) > 48) delta > 0 ? next() : prev();
+    if (Math.abs(delta) > 48) {
+      if (delta > 0) next();
+      else prev();
+    }
     touchStartX.current = null;
   };
 

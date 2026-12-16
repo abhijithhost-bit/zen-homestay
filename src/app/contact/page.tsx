@@ -4,14 +4,12 @@ import Image from 'next/image';
 import HomestayPromoCard from '../_components/HomestayPromoCard';
 import SiteFooter from '../_components/SiteFooter';
 import { 
-  Sparkles, 
   MessageCircle, 
   Phone, 
   Mail, 
   MapPin, 
   ShieldCheck, 
-  Award,
-  CheckCircle2
+  Award
 } from 'lucide-react';
 
 export const metadata: Metadata = {

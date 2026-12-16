@@ -1,7 +1,7 @@
 'use client';
 
 import { Star, MessageCircle, Phone, CheckCircle2, Calendar, Minus, Plus, Home, BedDouble } from 'lucide-react';
-import { useBooking, TIERS, BookingTier } from './BookingProvider';
+import { useBooking } from './BookingProvider';
 
 export default function BookingWidget() {
   const {

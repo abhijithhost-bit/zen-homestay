@@ -23,7 +23,6 @@ export default function StayAddonsStep({
   onChange,
 }: StayAddonsStepProps) {
   const partyGuests = Math.min(7, Math.max(1, maxPartySize || 1));
-  const maxPersons = Math.max(1, maxPartySize);
 
   // Speedboat handlers
   const activePackage: SpeedboatPackageKey | null =

@@ -1623,7 +1623,8 @@ export const blogPosts: BlogPost[] = [
       heading: 'Book Your Lakefront Base & Enjoy the Best of Both Worlds',
       body: 'Stay directly on the shores of Punnamada Lake at Zen Homestay for just ₹3,000/night with complimentary speedboat check-in and fresh Kerala breakfasts. Mention this blog post when booking direct with host Abhijith to receive exclusive direct-booking discounts and personalized local transport assistance for your Marari Beach day trip!',
       whatsappText: "Hi Abhijith, I read your Marari Beach vs Alleppey Backwaters guide. I'd love to check availability at Zen Homestay and get your direct booking perk for my dates!",
-    },  },
+    },
+  },
   // ─── Post 20 ────────────────────────────────────────────────────────────────
   {
     slug: 'alleppey-homestay-vs-resort',
@@ -4050,7 +4051,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 38: Solo Female Travel in Kerala — Safe Stays & Route Guide ──────
+  // ─── Post 43: Solo Female Travel in Kerala — Safe Stays & Route Guide ──────
   {
     slug: 'solo-female-travel-kerala-safe-stays-guide',
     title: 'Solo Female Travel in Kerala — Safe Destinations, Stays & Backwater Route Guide (2026)',
@@ -4158,7 +4159,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 39: Safe Weekend Getaways for Women in Kerala ────────────────────
+  // ─── Post 44: Safe Weekend Getaways for Women in Kerala ────────────────────
   {
     slug: 'safe-weekend-getaways-for-women-kerala-alleppey',
     title: 'Safe Weekend Getaways for Women in Kerala — Why Alleppey Backwaters Top the List (2026)',
@@ -4265,7 +4266,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 40: Alleppey Boat Ride Price & Comparison Guide ──────────────────
+  // ─── Post 45: Alleppey Boat Ride Price & Comparison Guide ──────────────────
   {
     slug: 'alleppey-boat-ride-price-comparison-guide',
     title: 'Alleppey Boat Ride Price & Comparison Guide (2026): Houseboat, Shikara, Speedboat & Ferry',

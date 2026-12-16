@@ -39,7 +39,7 @@ function getTomorrowStr(): string {
 export default function AdminPage() {
   const [sessionUser, setSessionUser] = useState<string | null>(null);
   const [isAdmin, setIsAdmin] = useState<boolean>(false);
-  const [authLoading, setAuthLoading] = useState<boolean>(true);
+  const [authLoading, setAuthLoading] = useState<boolean>(isSupabaseConfigured);
   const [dataLoading, setDataLoading] = useState<boolean>(false);
   
   // Login form state
@@ -113,6 +113,11 @@ export default function AdminPage() {
       if (!user) {
         setSessionUser(null);
         setIsAdmin(false);
+        setRooms([]);
+        setSettings(null);
+        setDateBlocks([]);
+        setPricingRules([]);
+        setLastFetched(null);
         setAuthLoading(false);
         return;
       }
@@ -128,6 +133,13 @@ export default function AdminPage() {
 
       const hasAdmin = Boolean(adminRecord?.role === 'admin' || user.app_metadata?.role === 'admin');
       setIsAdmin(hasAdmin);
+      if (!hasAdmin) {
+        setRooms([]);
+        setSettings(null);
+        setDateBlocks([]);
+        setPricingRules([]);
+        setLastFetched(null);
+      }
     } catch (err: unknown) {
       console.error('Session check failed:', err);
       setIsAdmin(false);
@@ -198,21 +210,20 @@ export default function AdminPage() {
 
   // Initial auth verification on mount
   useEffect(() => {
-    checkAuth();
+    if (!isSupabaseConfigured) return;
+    const timer = setTimeout(() => {
+      void checkAuth();
+    }, 0);
+    return () => clearTimeout(timer);
   }, [checkAuth]);
 
   // Guarded data fetching: ONLY trigger loadDashboardData when isAdmin is strictly true
   useEffect(() => {
-    if (isAdmin) {
-      loadDashboardData();
-    } else {
-      // Clear data state when not admin
-      setRooms([]);
-      setSettings(null);
-      setDateBlocks([]);
-      setPricingRules([]);
-      setLastFetched(null);
-    }
+    if (!isAdmin) return;
+    const timer = setTimeout(() => {
+      void loadDashboardData();
+    }, 0);
+    return () => clearTimeout(timer);
   }, [isAdmin, loadDashboardData]);
 
   // Handle Login

@@ -3,11 +3,9 @@ import Link from 'next/link';
 import SiteFooter from '../_components/SiteFooter';
 import Image from 'next/image';
 import { 
-  Sparkles, 
   ShieldCheck, 
   Lock, 
   Eye, 
-  FileText, 
   Phone, 
   MessageCircle,
   CheckCircle2

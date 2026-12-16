@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useState, useEffect, useCallback, useMemo, type ReactNode } from 'react';
+import { createContext, useContext, useState, useEffect, useCallback, useMemo, useRef, type ReactNode } from 'react';
 import { Star } from 'lucide-react';
 import CalendarModal from './CalendarModal';
 import { supabase, isSupabaseConfigured, DayAvailability } from '@/lib/supabase';
@@ -286,6 +286,8 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   const formattedCheckOut = formatDisplayDate(checkOut);
   const rooms = (TIERS[tier] || TIERS['1-room']).rooms;
 
+  const fetchAvailabilityRef = useRef<(() => Promise<void>) | null>(null);
+
   // 1. Fetch Availability from Supabase via get_calendar_availability RPC
   const fetchAvailability = useCallback(async () => {
     if (!isSupabaseConfigured) return;
@@ -294,7 +296,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
     if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && !navigator.onLine) {
       const handleOnline = () => {
         window.removeEventListener('online', handleOnline);
-        fetchAvailability();
+        fetchAvailabilityRef.current?.();
       };
       window.addEventListener('online', handleOnline);
       return;
@@ -366,7 +368,11 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   }, []);
 
   useEffect(() => {
-    fetchAvailability();
+    fetchAvailabilityRef.current = fetchAvailability;
+    const timer = setTimeout(() => {
+      void fetchAvailability();
+    }, 0);
+    return () => clearTimeout(timer);
   }, [fetchAvailability]);
 
   // 2. Check if a single date is blocked for a specific tier
@@ -405,17 +411,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   }, [availability, tier]);
 
   // 3. Check if all nights in a range are open
-  const isRangeAvailable = useCallback((inDateStr: string, outDateStr: string, tierToCheck?: string): boolean => {
-    if (!inDateStr || !outDateStr) return true;
-    const targetTier = tierToCheck || tier;
-
-    // For 1-room, guest needs either room 1 or room 2 continuously available for the entire duration
-    if (targetTier === '1-room') {
-      const room1Ok = isRangeAvailable(inDateStr, outDateStr, 'lakefront-room-1');
-      const room2Ok = isRangeAvailable(inDateStr, outDateStr, 'lakefront-room-2');
-      return room1Ok || room2Ok;
-    }
-
+  const isSingleTierRangeAvailable = useCallback((inDateStr: string, outDateStr: string, targetTier: string): boolean => {
     try {
       const [y1, m1, d1] = inDateStr.split('-').map(Number);
       const [y2, m2, d2] = outDateStr.split('-').map(Number);
@@ -431,7 +427,21 @@ export function BookingProvider({ children }: { children: ReactNode }) {
       }
       return true;
     } catch { return true; }
-  }, [isDateBlocked, tier]);
+  }, [isDateBlocked]);
+
+  const isRangeAvailable = useCallback((inDateStr: string, outDateStr: string, tierToCheck?: string): boolean => {
+    if (!inDateStr || !outDateStr) return true;
+    const targetTier = tierToCheck || tier;
+
+    // For 1-room, guest needs either room 1 or room 2 continuously available for the entire duration
+    if (targetTier === '1-room') {
+      const room1Ok = isSingleTierRangeAvailable(inDateStr, outDateStr, 'lakefront-room-1');
+      const room2Ok = isSingleTierRangeAvailable(inDateStr, outDateStr, 'lakefront-room-2');
+      return room1Ok || room2Ok;
+    }
+
+    return isSingleTierRangeAvailable(inDateStr, outDateStr, targetTier);
+  }, [isSingleTierRangeAvailable, tier]);
 
   // 4. Smart Auto-Assignment Logic:
   // If user selects "1 Premium Room":
@@ -596,11 +606,23 @@ These dates appear unavailable online. Please let me know if there are any openi
     setKids(prev => Math.min(maxKids, Math.max(0, prev + delta)));
   }, [rooms, guests]);
 
+  // Clamp kids and guests when switching tier so capacity limits are always respected
+  const handleSetTier = useCallback((nextTier: BookingTier) => {
+    setTier(nextTier);
+    const nextRooms = (TIERS[nextTier] || TIERS['1-room']).rooms;
+    const nextMaxGuestsLimit = nextTier === 'whole-floor' ? wholeFloorMaxGuests : roomMaxGuests;
+    const nextMaxKids = nextRooms * MAX_KIDS_PER_ROOM;
+    const nextTotalCap = nextRooms * TOTAL_CAP_PER_ROOM;
+    const clampedKids = Math.min(nextMaxKids, Math.max(0, kids));
+    setKids(clampedKids);
+    setGuests(prev => Math.min(Math.min(nextMaxGuestsLimit, nextTotalCap - clampedKids), Math.max(1, prev)));
+  }, [kids, wholeFloorMaxGuests, roomMaxGuests]);
+
   // Compatibility room toggler
   const handleRoomChange = useCallback((delta: number) => {
-    if (delta > 0) setTier('whole-floor');
-    else setTier('1-room');
-  }, []);
+    if (delta > 0) handleSetTier('whole-floor');
+    else handleSetTier('1-room');
+  }, [handleSetTier]);
 
   // Date cell click state machine — useCallback: deps are stable memoised fns + primitive state
   const handleDateCellClick = useCallback((year: number, month: number, day: number) => {
@@ -699,20 +721,6 @@ These dates appear unavailable online. Please let me know if there are any openi
     setShowCalendar(false);
   }, [checkIn, isRangeAvailable, tier, setShowCalendar]);
 
-  // Clamp kids when the number of rooms decreases (tier switch)
-  useEffect(() => {
-    const maxKids = rooms * MAX_KIDS_PER_ROOM;
-    setKids(prev => Math.min(maxKids, Math.max(0, prev)));
-  }, [rooms]);
-
-  // Clamp guests when tier capacity or kids count changes.
-  // Splitting this into its own effect avoids calling setState inside a setState
-  // updater (which is a React anti-pattern that double-fires in StrictMode).
-  useEffect(() => {
-    const totalCap = rooms * TOTAL_CAP_PER_ROOM;
-    setGuests(prev => Math.min(Math.min(currentTier.maxGuests, totalCap - kids), Math.max(1, prev)));
-  }, [currentTier.maxGuests, rooms, kids]);
-
   // Lock body scroll when calendar modal is open
   useEffect(() => {
     document.body.style.overflow = showCalendar ? 'hidden' : 'unset';
@@ -723,7 +731,7 @@ These dates appear unavailable online. Please let me know if there are any openi
   // slice of state actually changes — not on every provider render
   const value: BookingContextType = useMemo((): BookingContextType => ({
     tier,
-    setTier,
+    setTier: handleSetTier,
     currentTier,
     assignedRoom,
     isCurrentSelectionAvailable,
@@ -764,7 +772,7 @@ These dates appear unavailable online. Please let me know if there are any openi
     getFirstDayOfMonth,
     refetchAvailability: fetchAvailability,
   }), [
-    tier, currentTier, assignedRoom, isCurrentSelectionAvailable,
+    tier, handleSetTier, currentTier, assignedRoom, isCurrentSelectionAvailable,
     is1RoomAvailable, isWholeFloorAvailable, rooms, guests, kids,
     checkIn, checkOut, hasSelectedDates, nights, totalPrice, nightlyRate,
     extraPersonFeePerNight, extraPersonFeeTotal,
