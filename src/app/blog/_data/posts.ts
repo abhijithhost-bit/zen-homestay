@@ -3630,7 +3630,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Curious what life is actually like at a roadless backwater stay? From luggage transfers and mainland parking to meals, Wi-Fi, and morning silence—here is the honest guide.',
-    heroImage: '/boat_access_homestay_alleppey_hero.jpg',
+    heroImage: '/boat_access_homestay_alleppey_hero.webp',
     heroImageAlt:
       'Private motor speedboat arriving at a wooden jetty in front of a modern Kerala lakefront homestay surrounded by coconut palms on Punnamada Lake at golden hour',
     sections: [
@@ -3751,7 +3751,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Known as the Rice Bowl of Kerala, Kuttanad is one of the few places on Earth where farmers cultivate paddy 1 to 2 metres below sea level. Here is how to explore its emerald canals, historic villages, and lakeside food.',
-    heroImage: '/kuttanad_backwaters_alleppey_hero.jpg',
+    heroImage: '/kuttanad_backwaters_alleppey_hero.webp',
     heroImageAlt:
       'Emerald green below-sea-level rice paddy fields in Kuttanad backwaters Alleppey separated by coconut-palm bunds and a traditional wooden shikara boat at golden hour',
     sections: [
@@ -3864,7 +3864,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Stretching 96.5 km across Kerala, Vembanad Lake is the longest lake in India and the beating heart of Alleppey\'s backwaters. Here is your complete guide to its islands, boating routes, birdlife, and best waterfront stays.',
-    heroImage: '/vembanad_lake_alleppey_hero.jpg',
+    heroImage: '/vembanad_lake_alleppey_hero.webp',
     heroImageAlt:
       'Golden hour view across Vembanad Lake in Alleppey showing a traditional wooden shikara boat gliding over warm sunset reflections framed by coconut palm shores',
     sections: [
@@ -3969,7 +3969,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Accessible only by boat in the heart of Vembanad Lake, Pathiramanal Island is Alleppey’s quietest birdwatching sanctuary. Here is how to reach it, current boat fares, best timings, and what to pack.',
-    heroImage: '/pathiramanal_island_alleppey_hero.jpg',
+    heroImage: '/pathiramanal_island_alleppey_hero.webp',
     heroImageAlt: 'Lush green Pathiramanal Island surrounded by calm Vembanad Lake backwaters and a traditional Kerala shikara boat at sunrise',
     sections: [
       {
@@ -4072,7 +4072,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Kerala is one of India’s most welcoming states for women travelling alone—provided you choose the right route and vetted stays. Here is your 2026 guide to safe destinations, female-friendly homestays, and effortless backwater travel.',
-    heroImage: '/solo_female_travel_kerala_safe_stay_hero.jpg',
+    heroImage: '/solo_female_travel_kerala_safe_stay_hero.webp',
     heroImageAlt:
       'Solo Indian woman traveller relaxing with morning chai and a travel journal on a bright, secure lakefront balcony overlooking calm Kerala backwaters at sunrise',
     sections: [
@@ -4180,7 +4180,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Short on leave but craving a peaceful, safe reset? Here is why Alleppey’s Punnamada Lakefront beats long mountain drives for a 48-hour women’s weekend getaway from Kochi, Bangalore, or Chennai.',
-    heroImage: '/women_friendly_weekend_getaway_alleppey_hero.jpg',
+    heroImage: '/women_friendly_weekend_getaway_alleppey_hero.webp',
     heroImageAlt:
       'Two Indian women relaxing with morning coffee on a sunlit wooden lakefront balcony at a boutique Kerala homestay overlooking calm Punnamada Lake in Alleppey',
     sections: [
@@ -4287,7 +4287,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'Houseboat, shikara, private speedboat, kayak, or ₹20 government ferry? Here is the honest 2026 breakdown of Alleppey boat ride prices, routes, and how to book directly without jetty touts.',
-    heroImage: '/alleppey_boat_ride_price_comparison_hero.jpg',
+    heroImage: '/alleppey_boat_ride_price_comparison_hero.webp',
     heroImageAlt:
       'Golden-hour view of Punnamada Lake in Alleppey with a private speedboat, wooden shikara boat, and traditional Kerala houseboat cruising palm-lined backwaters',
     sections: [
@@ -4388,7 +4388,7 @@ export const blogPosts: BlogPost[] = [
     ],
     excerpt:
       'From Abhyanga and Shirodhara to multi-day Karkidakam monsoon therapies, here is how to choose a genuine Kerala Ayurveda centre in Alleppey, what treatments cost in 2026, and why a quiet lakefront homestay beats noisy resort spas.',
-    heroImage: '/alleppey_ayurveda_wellness_hero.jpg',
+    heroImage: '/alleppey_ayurveda_wellness_hero.webp',
     heroImageAlt:
       'Traditional Kerala wooden veranda overlooking palm-fringed Alleppey backwaters with brass uruli bowl, herbal Ayurvedic oil bottles, neem leaves, and rolled cotton towels',
     sections: [
@@ -4462,6 +4462,130 @@ export const blogPosts: BlogPost[] = [
       body: 'Recover from your Ayurvedic therapy on a private AC balcony overlooking Punnamada Lake. Book direct at Zen Homestay for a complimentary 5-minute speedboat check-in and trusted local Ayurveda clinic recommendations.',
       whatsappText:
         "Hi Abhijith, I read your Ayurvedic Massage & Wellness in Alleppey guide and I'd like to check room availability at Zen Homestay.",
+    },
+  },
+  // ─── Post 47 ───────────────────────────────────────────────────────────────
+  {
+    slug: 'famous-temples-in-alleppey-pilgrim-heritage-guide',
+    title: 'Famous Temples in Alleppey — Complete Guide to Timings, Dress Code & Palpayasam (2026)',
+    metaTitle: 'Famous Temples in Alleppey: Timings & Guide (2026)',
+    description:
+      'Explore the 5 most famous temples in Alleppey—Ambalapuzha, Mannarasala, Mullakkal, Chengannur & Ochira. Darshan timings, dress codes & Palpayasam tips.',
+    publishedDate: '2026-12-19',
+    readTime: '8 min read',
+    category: 'Travel Guide',
+    keywords: [
+      'temples in alleppey',
+      'famous temples in alleppey',
+      'ambalapuzha sree krishna temple',
+      'mannarasala nagaraja temple',
+      'mullakkal rajarajeswari temple',
+      'chengannur mahadeva temple',
+      'ochira parabrahma temple',
+      'alleppey temple timings',
+      'alleppey temple dress code',
+      'ambalapuzha palpayasam timings',
+    ],
+    excerpt:
+      'Planning a spiritual or cultural trip to Alappuzha? Here is your local guide to the 5 most revered temples in Alleppey—exact darshan timings, Ambalapuzha Palpayasam tips, dress codes, entry rules, and a smooth 1-day circuit from Punnamada Lake.',
+    heroImage: '/alleppey_famous_temples_heritage_hero.webp',
+    heroImageAlt:
+      'Traditional Kerala temple architecture in Alleppey with tiered terracotta tiled roofs, lit brass nilavilakku oil lamps, and coconut palms at golden hour',
+    sections: [
+      {
+        heading: 'Why Alappuzha’s Temple Heritage Is Unlike Anywhere Else in Kerala',
+        body: [
+          'Most travellers associate Alleppey with emerald canals and lazy sunsets, yet Alappuzha district preserves some of Kerala’s most distinctive Hindu shrines—spanning a 15th-century Krishna temple famed for its slow-simmered milk pudding, a 16-acre forested serpent grove tended by a priestess, an open-roofed town sanctuary welcoming every faith, and an idol-less banyan grove dedicated to universal consciousness.',
+          'Because these landmarks sit along the historic NH 66 coastal corridor and inland Kuttanad edge, they make an easy half-day or full-day cultural companion to staying by <a href="/#stay" class="text-sky-600 font-bold hover:underline">Punnamada Lake</a>. Here is a quick comparison before you plan your route:',
+          '• <strong>Mullakkal Rajarajeswari Temple:</strong> ~2 km from Alappuzha town centre · Open-roofed Devi shrine · Welcomes all faiths.<br/>• <strong>Ambalapuzha Sree Krishna Temple:</strong> ~15 km south · Famous for noon Palpayasam &amp; Chempakassery history.<br/>• <strong>Mannarasala Sree Nagaraja Temple (Haripad):</strong> ~32 km south · Sacred serpent grove with 30,000+ stone idols.<br/>• <strong>Chengannur Mahadeva Temple:</strong> ~45 km east · Ancient east/west-facing Shiva-Parvathy dual sanctum.<br/>• <strong>Ochira Parabrahma Temple:</strong> ~52 km south · Open sacred grove with no roofed sanctum or idol; open 24 hours.',
+        ],
+      },
+      {
+        heading: '1. Ambalapuzha Sree Krishna Swamy Temple (Home of Sacred Palpayasam)',
+        body: [
+          'Built in the 15th century under the rulers of the Chempakassery kingdom, <strong>Ambalapuzha Sree Krishna Swamy Temple</strong> is Alappuzha’s most celebrated Vaishnava shrine and an architectural showcase of classic Travancore style—sloping copper-and-terracotta roofs, intricate wooden brackets, and a quiet stepped courtyard. The presiding deity is Parthasarathy (Lord Krishna holding a whip in one hand and a conch in the other). It is also the historic birthplace of <em>Ottamthullal</em>, the witty classical performance art created by poet Kunjan Nambiar.',
+          '<strong>Daily Darshan Timings:</strong> Typically open in the morning from <strong>4:00 AM to 12:30 PM</strong> (with early <em>Nirmalya Darshan</em> around 4:00 AM) and in the evening from <strong>5:00 PM to 8:00 PM</strong>. Sanctum doors close completely during the afternoon break.',
+          '<strong>How to Get Ambalapuzha Palpayasam:</strong> The temple’s iconic sweet, pinkish milk-and-raw-rice porridge is offered at noon and distributed on a first-come, first-served basis—usually between <strong>12:00 PM and 1:00 PM</strong>. Rates set by the Travancore Devaswom Board are approximately <strong>₹80 for 500 ml</strong> and <strong>₹160 for 1 litre</strong> (subject to periodic board revisions). Because daily stock is limited and queues build quickly on weekends and holidays, arrive at the counter before 11:15 AM or ask a local driver to check advance token availability if you are visiting during peak season.',
+          '<strong>Entry Note:</strong> Inner courtyard (<em>nalambalam</em>) entry follows traditional Travancore Devaswom rules and is restricted to Hindus. Non-Hindu visitors may observe the outer architecture respectfully from permitted outer walkways.',
+        ],
+      },
+      {
+        heading: '2. Mannarasala Sree Nagaraja Temple (Haripad’s Sacred Serpent Grove)',
+        body: [
+          'Roughly 32 km south of Alleppey town near Haripad lies Kerala’s foremost centre for serpent worship. Set inside a cool, shaded <strong>16-acre forested sacred grove (<em>kaavu</em>)</strong>, Mannarasala feels remarkably tranquil—winding granite paths are lined with more than 30,000 weathered stone images of serpent deities left by grateful devotees over centuries.',
+          'What makes Mannarasala unique across India is its lineage: the shrine is administered by a traditional Brahmin household whose senior matriarch serves as the chief priestess, revered as <em>Mannarasala Amma</em>. Couples praying for children traditionally visit the shrine and return with a small metal or stone offering (<em>uruli</em>) once their prayers are answered.',
+          '<strong>Daily Timings &amp; Best Season:</strong> Monday to Saturday hours generally run around <strong>5:00 AM–11:00 AM</strong> and <strong>5:30 PM–7:30 PM</strong> (Sundays extend slightly later until about 12:00 PM). Confirm schedules directly if travelling specifically for rituals, as timings shift during the grand <strong>Mannarasala Ayilyam</strong> festival celebrated in the Malayalam months of Kanni and Thulam (September–November).',
+          '<strong>How to Reach:</strong> Take a direct NH 66 bus or cab from Alleppey (45–60 minutes), or ride a southbound train to Haripad Railway Station, just 2–3 km from the temple gate.',
+        ],
+      },
+      {
+        heading: '3. Mullakkal Rajarajeswari Temple (Heart of Alleppey Town)',
+        body: [
+          'If you only have an hour to spare between backwater cruises, <strong>Mullakkal Rajarajeswari Temple</strong> sits right along bustling Mullakkal Street in central Alappuzha. Dedicated to Goddess Rajarajeswari, it is celebrated for its serene <strong>open-roofed sanctum</strong>—allowing rain, sunlight, and twilight skies to touch the inner shrine directly—and for its inclusive tradition welcoming visitors of all faiths and communities.',
+          '<strong>Daily Timings:</strong> Open roughly <strong>5:00 AM to 12:00 PM</strong> and <strong>5:00 PM to 8:30 PM/9:00 PM</strong>. The evening oil-lamp lighting (<em>Deeparadhana</em> around 6:30 PM) is especially atmospheric.',
+          '<strong>Festival Highlight:</strong> Visit in late November or December to witness <strong>Mullakkal Chirappu</strong>, a vivid 41-day festival culminating in illuminated streets, traditional percussion ensembles, and grand ceremonial elephant processions—making it an unforgettable evening detour during <a href="/blog/best-time-to-visit-alleppey-backwaters" class="text-sky-600 font-bold hover:underline">Alleppey’s winter peak season</a>.',
+        ],
+      },
+      {
+        heading: '4. Chengannur Mahadeva Temple (Ancient Shiva-Parvathy Shrine)',
+        body: [
+          'Located roughly 45 km east of Alleppey town in the verdant eastern flank of Alappuzha district, <strong>Chengannur Mahadeva Temple</strong> is one of Kerala’s oldest and most architecturally impressive Shiva temples. Inside a single circular sanctum, Lord Shiva faces east while Goddess Parvathy faces west—a rare sacred layout framed by finely carved rosewood columns, granite pillars, and sweeping Dravidian-Kerala gables.',
+          'The temple is widely known across South India for its centuries-old <strong>Thripootha (Triputharattu)</strong> observance celebrating the Divine Feminine, drawing devotees from across Kerala and neighbouring states for a ceremonial bath festival at the Pamba River.',
+          '<strong>Daily Timings:</strong> Generally open <strong>4:30 AM to 11:00 AM</strong> in the morning and <strong>5:00 PM to 8:00 PM</strong> in the evening. Allow 45–60 minutes by car from Alleppey (or combine it with a rail connection via Chengannur Railway Station, a major stop on the Ernakulam–Trivandrum inland line).',
+        ],
+      },
+      {
+        heading: '5. Ochira Parabrahma Temple (The Temple Without Roof or Idol)',
+        body: [
+          'Straddling the southern border of Alappuzha and Kollam districts along NH 66 (~52 km south of Alleppey), <strong>Ochira Parabrahma Temple</strong> breaks every conventional rule of temple architecture. There is <strong>no sanctum, no roof, and no carved idol</strong>. Instead, devotees worship <em>Parabrahma</em>—the formless universal consciousness—beneath sprawling ancient banyan groves on an open 36-acre sacred ground where ceremonial bulls roam freely.',
+          'Because it is an open natural complex, the grounds remain <strong>accessible 24 hours a day</strong> and are open to visitors of every background. The shrine comes alive every June during <strong>Ochira Kali</strong>, a dramatic monsoon mock-combat ritual staged in knee-deep rainwater to commemorate historic battles.',
+          '<em>Pairing Tip:</em> If you are curious about Alleppey’s historic Christian heritage as well, pair your southern temple morning with our <a href="/blog/kuttanad-backwaters-alleppey-guide" class="text-sky-600 font-bold hover:underline">Kuttanad backwaters guide</a> covering centuries-old Champakulam church and below-sea-level village canals.',
+        ],
+      },
+      {
+        heading: 'Practical Dress Code, Photography Rules & Darshan Etiquette',
+        body: [
+          'Kerala temples maintain stricter traditional customs than many shrines in North or Central India. Packing the right clothing ahead of time saves you from being turned away at the gate:',
+          '• <strong>Men:</strong> Traditional Kerala <em>mundu</em> (dhoti) worn neatly around the waist. At most traditional Travancore temples—including Ambalapuzha, Mannarasala, and Chengannur—shirts, vests, and T-shirts must be removed before entering the inner courtyard (<em>nalambalam</em>). Keep a light unstitched upper shawl (<em>melmundu</em>) if preferred.<br/>• <strong>Women:</strong> Modest traditional attire such as a saree, salwar kameez/churidar, or ankle-length skirt and blouse. Shorts, sleeveless tops, and tight Western wear are not permitted inside sanctum precincts.<br/>• <strong>Footwear &amp; Electronics:</strong> Remove shoes at designated outdoor counters (carry thin cotton socks only for hot granite walkways outside, never inside the inner shrine). Photography and mobile phone use inside the inner sanctum and <em>nalambalam</em> are strictly prohibited—keep phones silent and tucked away.<br/>• <strong>Midday Closure Rule:</strong> Almost every major temple closes from roughly <strong>12:00 PM/12:30 PM until 5:00 PM</strong>. Plan temple visits strictly for crisp early mornings (5:30–10:30 AM) or lamp-lit evenings (5:30–8:00 PM), and enjoy a relaxed Kerala lunch or backwater siesta in between.',
+        ],
+      },
+      {
+        heading: 'How to Plan a 1-Day or 2-Day Alleppey Temple Circuit from Punnamada Lake',
+        body: [
+          'Because these temples line up neatly along NH 66 south of town, you can cover the core circuit without backtracking—especially when starting from a calm lakeside base near the boat jetty:',
+          '<strong>1-Day Southern Temple Circuit (Early Start Recommended):</strong><br/>• <strong>6:30 AM:</strong> Cross from <a href="/alleppey-homestay" class="text-sky-600 font-bold hover:underline">Zen Homestay on Punnamada Lake</a> by complimentary 5-minute speedboat to the jetty, where your pre-booked cab meets you.<br/>• <strong>7:15 AM:</strong> Morning darshan at <strong>Ambalapuzha Sree Krishna Temple</strong> (15 km south).<br/>• <strong>9:00 AM:</strong> Drive 20 minutes further south to <strong>Mannarasala Sree Nagaraja Temple</strong> inside its shaded serpent grove before peak midday heat.<br/>• <strong>10:45 AM:</strong> Continue 20 minutes south to open-air <strong>Ochira Parabrahma Temple</strong> for a quiet banyan-grove walk.<br/>• <strong>12:30 PM:</strong> Return north for a traditional vegetarian banana-leaf sadya (see our <a href="/blog/what-to-eat-in-alleppey-kerala-food-guide" class="text-sky-600 font-bold hover:underline">Alleppey local food guide</a>)—or time your return to Ambalapuzha around noon if you pre-planned Palpayasam collection.<br/>• <strong>6:00 PM:</strong> Catch evening <em>Deeparadhana</em> oil lamps at <strong>Mullakkal Rajarajeswari Temple</strong> in town before heading back across the twilight lake.',
+          '<strong>2-Day Relaxed Pace (With Families &amp; Seniors):</strong> Dedicate Day 1 morning to the coastal NH 66 cluster (Ambalapuzha + Mannarasala + Ochira), spend your afternoon resting on your private lake-view balcony, and visit <strong>Chengannur Mahadeva Temple</strong> on Day 2 morning—leaving plenty of breathing room for backwater kayaking or sightseeing from our <a href="/blog/places-to-visit-in-alleppey-sightseeing-guide" class="text-sky-600 font-bold hover:underline">12 best places to visit in Alleppey guide</a>.',
+          'Whether you are travelling with parents, planning a festive Chirappu trip, or simply craving peaceful mornings between temple bells and glassy water, <a href="/book" class="text-sky-600 font-bold hover:underline">booking your stay direct on Punnamada Lake</a> keeps you close to Alleppey town while completely insulated from traffic noise.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Which is the most famous temple in Alleppey?',
+        a: 'Ambalapuzha Sree Krishna Swamy Temple (about 15 km south of town) is the most famous temple in Alleppey, revered for its 15th-century Travancore architecture and iconic Palpayasam milk pudding offering. Inside town limits, Mullakkal Rajarajeswari Temple is the most popular shrine.',
+      },
+      {
+        q: 'What are the timings and price of Ambalapuzha Palpayasam?',
+        a: 'Palpayasam is offered to the deity at noon and typically distributed at the temple counter between 12:00 PM and 1:00 PM on a first-come, first-served basis. Travancore Devaswom Board prices are roughly ₹80 for 500 ml and ₹160 for 1 litre (subject to revision), so arriving early is recommended on weekends.',
+      },
+      {
+        q: 'Is there a strict dress code at temples in Alleppey?',
+        a: 'Yes. At traditional shrines like Ambalapuzha, Mannarasala, and Chengannur, men must wear a mundu (dhoti) and remove shirts before entering the inner courtyard. Women are expected to wear modest traditional attire such as a saree, salwar kameez, or long skirt and blouse.',
+      },
+      {
+        q: 'Can non-Hindus visit temples in Alleppey?',
+        a: 'Policies vary by shrine. Mullakkal Rajarajeswari Temple welcomes visitors of all faiths, and Ochira Parabrahma Temple is an open sacred grove accessible to everyone 24 hours a day. Traditional Travancore shrines like Ambalapuzha and Mannarasala restrict inner sanctum entry to Hindus, though outer grounds can be viewed respectfully.',
+      },
+      {
+        q: 'How can I cover Ambalapuzha, Mannarasala, and Mullakkal temples in one day?',
+        a: 'Start by 6:30–7:00 AM from Alleppey town or Punnamada Lake, visit Ambalapuzha first (~30 min south), continue to Mannarasala in Haripad (~20 min further), pause during the 12:30–5:00 PM temple closure for lunch and rest, and finish with evening Deeparadhana lamps at Mullakkal Temple around 6:00 PM.',
+      },
+    ],
+    cta: {
+      heading: 'Stay Peaceful on Punnamada Lake Between Temple Visits',
+      body: 'Ideal for families and cultural travellers—wake up to lake breezes, hop across in our complimentary 5-minute speedboat, and head south to Ambalapuzha or Mannarasala with trusted local cab guidance from host Abhijith.',
+      whatsappText:
+        "Hi Abhijith, I read your Famous Temples in Alleppey guide and I'd like to check room availability at Zen Homestay.",
     },
   },
 ];
