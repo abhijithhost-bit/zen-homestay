@@ -1284,6 +1284,7 @@ export const blogPosts: BlogPost[] = [
           '<strong>3. Food & Dining (3 Days):</strong><br/>• Agency/Resort Package: ₹6,000 – ₹9,000 (Hotel buffet dining and tourist cafes)<br/>• Smart Budget Strategy: ₹1,500 – ₹2,200 (Complimentary home-cooked breakfast + banana leaf sadya lunches and fresh local fish curry meals)',
           '<strong>4. Local Transfers:</strong><br/>• Agency/Resort Package: ₹3,500 – ₹5,000 (Dedicated tourist cabs)<br/>• Smart Budget Strategy: ₹300 – ₹600 (Train from Kochi, local autorickshaws, and free speedboat check-in transfer from host)',
           '<strong>Estimated Total for 2 People (3 Days):</strong><br/>• Traditional Tourist Package: <em>₹43,500 – ₹67,000</em><br/>• Smart Local Strategy: <em>₹9,800 – ₹10,800</em> (Over 75% savings without sacrificing water views or comfort!)',
+          'Planning a multi-stop route beyond Alleppey? Check our state-wide <a href="/blog/kerala-trip-cost-budget-breakdown-guide" class="text-sky-600 font-bold hover:underline">2027 Kerala trip cost breakdown</a> for realistic budgets across Kochi, Munnar, Thekkady, Varkala, and Alleppey.',
         ],
       },
       {
@@ -1814,7 +1815,7 @@ export const blogPosts: BlogPost[] = [
           'To help you budget realistically for this holiday, here is an honest side-by-side comparison of total estimated costs for two people over a 5-day / 4-night trip, comparing a commercial agency package against smart local booking:',
           '<strong>1. Travel Agency / Luxury Resort Package:</strong><br/>• Fort Kochi Heritage Hotel (1 Night): ₹6,000 – ₹10,000<br/>• Munnar Luxury Hill Resort (2 Nights): ₹18,000 – ₹30,000<br/>• Alleppey Private Houseboat (1 Night): ₹14,000 – ₹22,000<br/>• Cab with Agency Markups: ₹20,000 – ₹26,000<br/>• Resort Meals & Entrance Tickets: ₹10,000 – ₹14,000<br/>• <strong>Total Estimated Spend: ₹68,000 – ₹1,02,000</strong>',
           '<strong>2. Smart Local Strategy with Zen Homestay:</strong><br/>• Fort Kochi Boutique Guesthouse (1 Night): ₹2,500 – ₹4,000<br/>• Scenic Munnar Homestay / Hillside Cottage (2 Nights): ₹6,000 – ₹9,000<br/>• Lakeview Room at Zen Homestay (1 Night): ₹3,000 (Includes free speedboat transfer & Kerala breakfast)<br/>• Private Shikara Cruise on Lake (2 Hours): ₹1,500 – ₹2,000<br/>• Direct Private Chauffeur Cab (5 Days): ₹15,000 – ₹17,000<br/>• Authentic Kerala Dinners, Sadyas & Fresh Seafood: ₹4,000 – ₹6,000<br/>• Sightseeing Entrance Fees (Eravikulam, Tea Museum, etc.): ₹1,500<br/>• <strong>Total Estimated Spend: ₹33,500 – ₹42,500</strong> (Over 50% savings while enjoying direct water views, superior home-cooked food, and personal host care!)',
-          'For more money-saving tips, read our comprehensive <a href="/blog/alleppey-budget-trip-guide-backwaters" class="text-sky-600 font-bold hover:underline">Alleppey budget trip guide</a>.',
+          'For more money-saving tips, read our comprehensive <a href="/blog/alleppey-budget-trip-guide-backwaters" class="text-sky-600 font-bold hover:underline">Alleppey budget trip guide</a>, or explore our full state-wide <a href="/blog/kerala-trip-cost-budget-breakdown-guide" class="text-sky-600 font-bold hover:underline">Kerala trip cost breakdown (2027)</a> covering solo, couple, and family budgets including flights.',
         ],
       },
       {
@@ -4836,6 +4837,140 @@ export const blogPosts: BlogPost[] = [
       body: 'Use Zen Homestay on Punnamada Lake as your calm sanctuary between day trips—complimentary 5-minute speedboat pickup, AC lake-view rooms, homemade Kerala breakfast, and honest driver tips straight from host Abhijith.',
       whatsappText:
         "Hi Abhijith, I read your guide to places to visit near Alleppey and I'd like to check room availability at Zen Homestay.",
+    },
+  },
+
+  // ─── Post 50 — Kerala Trip Cost Guide (2027) ───────────────────────────────
+  {
+    slug: 'kerala-trip-cost-budget-breakdown-guide',
+    title: 'Kerala Trip Cost (2027): Real Budget Breakdown for Solo, Couples & Families',
+    metaTitle: 'Kerala Trip Cost Guide (2027): Real Budget Breakdown',
+    description:
+      'How much does a Kerala trip cost in 2027? Real budgets for solo travellers, couples & families (3–7 days): flights, cabs, stays, food & money-saving tips.',
+    publishedDate: '2026-12-24',
+    readTime: '10 min read',
+    category: 'Travel Guide',
+    keywords: [
+      'kerala trip cost',
+      'kerala trip budget',
+      'how much does a kerala trip cost',
+      'kerala trip cost for couple',
+      'kerala trip cost for family',
+      '5 days kerala trip cost',
+      '7 days kerala trip cost',
+      'kerala trip cost from bangalore',
+      'kerala trip cost from mumbai',
+      'kerala trip cost from delhi',
+    ],
+    excerpt:
+      'Wondering how much a Kerala trip really costs in 2027? Here is an honest, line-by-line budget breakdown across Kochi, Munnar, Thekkady, Alleppey, and Varkala—covering flights, trains, cabs, stays, food, activities, and the traps that inflate tourist bills.',
+    heroImage: '/kerala_trip_cost_budget_guide_hero.webp',
+    heroImageAlt:
+      'Scenic panoramic view of Kerala backwaters in Alleppey with coconut palms, calm lagoon water, traditional wooden shikara boat, and distant misty green hills at golden morning light',
+    sections: [
+      {
+        heading: 'Quick Answer: How Much Does a Kerala Trip Cost in 2027?',
+        body: [
+          'For most travellers in 2027, a <strong>Kerala trip costs between ₹2,000 and ₹7,000 per person per day on the ground</strong> (excluding flights or trains to Kerala), depending on whether you ride public buses and stay in homestays or hire a private chauffeur cab with boutique hotels and an overnight houseboat.',
+          'Here is your quick land-cost snapshot before you start locking dates:',
+          '• <strong>Solo Traveller (Backpacker / Public Transit):</strong> ₹2,000–₹3,500/day → <em>3 Days:</em> ₹6,000–₹10,500 · <em>5 Days:</em> ₹10,000–₹17,500 · <em>7 Days:</em> ₹14,000–₹24,500.<br/>• <strong>Couple (Comfortable Mid-Range, Private Sedan):</strong> ₹4,500–₹7,000/person/day → <em>3 Days:</em> ₹24,000–₹36,000 total · <em>5 Days:</em> ₹42,000–₹68,000 total · <em>7 Days:</em> ₹60,000–₹96,000 total.<br/>• <strong>Family of 4 (3–4 Star Hotels / Homestays + Innova):</strong> ₹14,000–₹22,000/day total → <em>3 Days:</em> ₹42,000–₹66,000 · <em>5 Days:</em> ₹70,000–₹1,10,000 · <em>7 Days:</em> ₹98,000–₹1,54,000.<br/>• <strong>Luxury Resort &amp; Private Villa Tier:</strong> ₹18,000–₹35,000+/day per couple (5-star hill resorts, private pool villas, and premium houseboats).',
+          'Smart direct booking can trim <strong>30% to 45%</strong> off standard agency quotes—without giving up comfort, views, or great food. Read on for every individual cost block so you can build your exact number.',
+        ],
+      },
+      {
+        heading: 'Round-Trip Flights & Train Costs from Major Indian Cities',
+        body: [
+          'Most Kerala itineraries fly or train into <strong>Kochi (COK / Ernakulam)</strong> in central Kerala or <strong>Thiruvananthapuram (TRV)</strong> in the south. Booking domestic flights 4 to 6 weeks ahead keeps fares predictable outside school vacations and late December:',
+          '• <strong>Bengaluru → Kochi / Trivandrum:</strong> Flights ₹3,200–₹6,500 round trip (non-stop ~1 hr 10 min) · Overnight train (Sleeper / 3AC) ₹850–₹2,800 round trip · KSRTC/private Volvo sleeper bus ₹1,600–₹3,200 round trip.<br/>• <strong>Chennai → Kochi / Trivandrum:</strong> Flights ₹3,500–₹7,000 round trip · Train (Sleeper / 3AC) ₹950–₹3,000 round trip.<br/>• <strong>Hyderabad → Kochi:</strong> Flights ₹4,500–₹9,000 round trip · Train (Sleeper / 3AC) ₹1,300–₹3,800 round trip.<br/>• <strong>Mumbai → Kochi / Trivandrum:</strong> Flights ₹6,000–₹12,500 round trip · Train (Sleeper / 3AC) ₹1,500–₹4,400 round trip.<br/>• <strong>Delhi NCR → Kochi / Trivandrum:</strong> Flights ₹8,000–₹15,500 round trip · Long-distance train (3AC) ₹4,000–₹5,600 round trip.',
+          '<strong>Practical Routing Tip:</strong> If your trip includes both hills (Munnar) and southern cliffs (Varkala or Kovalam), book an <em>open-jaw ticket</em>—fly into Kochi (COK) and out of Thiruvananthapuram (TRV). You skip a tiring 4-hour backtrack and save ₹2,500–₹4,000 in taxi fuel.',
+        ],
+      },
+      {
+        heading: 'Accommodation Costs Across Kerala (By Destination & Stay Style)',
+        body: [
+          'Your lodging choice swings a Kerala budget more than any other line item. Below are realistic per-night rates for a double room during normal shoulder/winter months (add 30%–60% during Dec 20–Jan 5):',
+          '• <strong>Fort Kochi:</strong> Budget guesthouse ₹1,500–₹2,500 · Boutique heritage stay ₹3,000–₹5,500 · Luxury colonial hotel ₹8,500–₹18,000+.<br/>• <strong>Munnar (Tea Hills):</strong> Homestay / hillside cottage ₹2,200–₹4,500 · 3-star valley resort ₹4,500–₹7,500 · 5-star mountain resort ₹9,500–₹22,000+.<br/>• <strong>Thekkady (Periyar Wildlife):</strong> Budget homestay ₹1,800–₹3,200 · Mid-range plantation hotel ₹3,800–₹6,500 · Forest/luxury resort ₹8,000–₹16,000+.<br/>• <strong>Varkala (Cliffs &amp; Beach):</strong> Hostel / basic room ₹1,200–₹2,400 · Cliff-edge boutique stay ₹3,500–₹7,000 · Premium beach resort ₹8,000–₹15,000+.<br/>• <strong>Alleppey Backwaters:</strong> Inland town hotel ₹1,600–₹3,000 (road noise, no water view) · <strong>Direct lakefront homestay</strong> ₹3,000–₹5,000 (breakfast + water views) · <strong>Overnight 1-BR Houseboat</strong> ₹8,000–₹11,000 (deluxe) or ₹12,500–₹22,000+ (premium/luxury, all meals included).',
+          'Not sure whether to spend ₹12,000+ on an overnight boat or book a calmer waterfront room with daytime boat rides? Read our honest side-by-side <a href="/blog/alleppey-houseboat-vs-homestay" class="text-sky-600 font-bold hover:underline">Alleppey houseboat vs homestay comparison</a> before locking your backwater nights.',
+        ],
+      },
+      {
+        heading: 'Getting Around Kerala: Private Cab vs Self-Drive vs Public Transit',
+        body: [
+          'Because Kerala’s highlights connect hills, spice towns, lagoons, and beaches across 130–180 km legs, transport is usually your second-largest cost after rooms:',
+          '• <strong>Private AC Sedan (Dzire / Etios — 2 to 3 pax):</strong> ₹2,800–₹3,500/day including fuel, tolls, parking, and driver allowance (minimum billing usually 80–100 km/day). A 5-day loop typically totals <strong>₹14,000–₹18,000</strong>; a 7-day loop totals <strong>₹19,500–₹25,000</strong>.<br/>• <strong>Private AC SUV (Ertiga / Innova Crysta — 4 to 6 pax):</strong> ₹4,200–₹5,500/day. Split across a family of 4 or two couples, that works out to roughly ₹1,100–₹1,400 per person per day for door-to-door comfort.<br/>• <strong>Self-Drive Rental Car:</strong> ₹1,500–₹2,600/day plus fuel and refundable security deposit. Cheaper for solo/couple road trippers, though steep hairpin bends to Munnar and Thekkady plus narrow town lanes can tire drivers unfamiliar with Western Ghats traffic.<br/>• <strong>KSRTC Buses + Indian Railways:</strong> State buses cost ₹140–₹320 per intercity leg and coastal trains between Kochi, Alleppey, Kollam, and Varkala run ₹50–₹180 in second/chair class. Total 7-day public transit cost for a solo traveller often stays under <strong>₹1,800–₹2,500</strong>.',
+          'Arriving directly into Alleppey from Kochi? Compare train, bus, and cab fares in our <a href="/blog/how-to-reach-alleppey-from-kochi" class="text-sky-600 font-bold hover:underline">Kochi to Alleppey transport guide</a>.',
+        ],
+      },
+      {
+        heading: 'Food, Sightseeing Tickets & Signature Experiences',
+        body: [
+          'Kerala is remarkably friendly on food budgets—eating where locals eat delivers fresher seafood and spices than hotel buffets at one-third the price:',
+          '• <strong>Local Breakfast &amp; Meals (Mess / Thattukada / Toddy Shops):</strong> ₹120–₹280 per person per meal (appam, puttu, banana-leaf sadya, fish curry rice, tapioca &amp; karimeen). Daily budget: <strong>₹450–₹750/person</strong>.<br/>• <strong>Mid-Range Cafés &amp; Waterfront Dining:</strong> ₹500–₹1,100 per person per meal (Fort Kochi cafés, Varkala cliff restaurants, specialty seafood). Daily budget: <strong>₹1,200–₹2,200/person</strong>.<br/>• <strong>Typical Entry &amp; Activity Fees (Per Person unless noted):</strong> Eravikulam National Park ₹200 (Indian) / ₹500 (foreign) · Munnar Tea Museum ~₹150 · Periyar Lake Boating ~₹255–₹450 (ticket + entry) · Gavi / Jeep Safari ₹1,500–₹2,800 per jeep · Kathakali / Kalaripayattu show ₹350–₹600 · Authentic Ayurvedic massage ₹1,500–₹3,500/session.<br/>• <strong>Alleppey Boating Options:</strong> SWTD public ferry ₹15–₹40/person · Sunrise kayaking ₹500/person · Private shikara ₹600–₹900/hour (for the whole boat, seating 2–6). Compare every option in our <a href="/blog/alleppey-boat-ride-price-comparison-guide" class="text-sky-600 font-bold hover:underline">Alleppey boat ride price &amp; comparison guide</a>.',
+        ],
+      },
+      {
+        heading: '3 Sample Kerala Trip Budgets (3-Day, 5-Day & 7-Day)',
+        body: [
+          'Below are realistic <strong>land-only totals</strong> (excluding flights/trains to Kerala) showing how duration and group size shape your final spend:',
+          '<strong>1. Short 3-Day / 2-Night Escape (Kochi + Alleppey OR Alleppey + Varkala):</strong><br/>• <em>Solo Budget:</em> ₹6,500–₹9,500 (hostel/homestay, trains/KSRTC, public ferry + kayak, local meals).<br/>• <em>Couple Smart Mid-Range:</em> ₹15,500–₹23,000 total (lakefront homestay in Alleppey + Fort Kochi/Varkala boutique stay, private shikara, train/cab hops, great local dining).<br/>• <em>Agency / Resort Splurge (Couple):</em> ₹34,000–₹52,000 total (luxury houseboat + heritage hotel + private cab).<br/>Still deciding between cliffs and tea hills to pair with the backwaters? See <a href="/blog/alleppey-vs-munnar-kerala-guide" class="text-sky-600 font-bold hover:underline">Alleppey vs Munnar</a> or <a href="/blog/alleppey-vs-varkala-which-kerala-destination-guide" class="text-sky-600 font-bold hover:underline">Alleppey vs Varkala</a>.',
+          '<strong>2. Classic 5-Day / 4-Night Loop (Kochi → Munnar → Alleppey):</strong><br/>• <em>Couple Smart Direct Strategy:</em> <strong>₹33,500–₹42,500 total</strong> (boutique guesthouses/homestays, direct Punnamada Lake room, private shikara, direct chauffeur sedan, food &amp; tickets).<br/>• <em>Family of 4 (Comfortable Mid-Range):</em> <strong>₹68,000–₹95,000 total</strong> (2 rooms or family suite, Innova Crysta for 5 days, meals &amp; sightseeing).<br/>• <em>Luxury Agency Package (Couple):</em> <strong>₹68,000–₹1,02,000+ total</strong>.<br/>For the stop-by-stop route timing, jump to our <a href="/blog/kochi-munnar-alleppey-itinerary-5-to-7-days" class="text-sky-600 font-bold hover:underline">5 to 7 day Kochi–Munnar–Alleppey itinerary</a>.',
+          '<strong>3. Grand 7-Day / 6-Night Circuit (Kochi → Munnar → Thekkady → Alleppey → Varkala):</strong><br/>• <em>Solo Budget:</em> ₹15,000–₹23,000 (KSRTC + coastal trains, hostels/homestays, local eateries, shared boats).<br/>• <em>Couple Smart Mid-Range:</em> <strong>₹54,000–₹74,000 total</strong> (mix of hillside/lakefront homestays, private sedan for 7 days, Periyar boating, shikara cruise, meals &amp; entry fees).<br/>• <em>Family of 4 (Mid-Range + 1N Houseboat or Villa):</em> <strong>₹1,05,000–₹1,48,000 total</strong>.',
+          'Just focusing on the backwaters leg? Our dedicated <a href="/blog/alleppey-budget-trip-guide-backwaters" class="text-sky-600 font-bold hover:underline">Alleppey budget trip guide</a> breaks down how two people can enjoy 3 days on the lake for under ₹11,000.',
+        ],
+      },
+      {
+        heading: 'How Seasonality Shifts Your Kerala Trip Budget',
+        body: [
+          'The exact same 5-day Kerala itinerary can vary by <strong>40% to 70%</strong> depending on your travel month:',
+          '• <strong>Peak Holiday Surge (Dec 20 – Jan 5):</strong> Highest hotel, resort, flight, and houseboat prices of the year—often 50%–100% above base rates, with mandatory gala-dinner fees at large resorts on Christmas Eve and New Year’s Eve. Book 2–3 months early.<br/>• <strong>Main Peak Season (Nov – Feb, outside late Dec):</strong> Crisp skies, cool Munnar evenings, and ideal backwater cruising. Standard published tariffs apply; expect full occupancy on weekends.<br/>• <strong>Shoulder &amp; Summer (Mar – May):</strong> Warm on the coast, pleasant in Munnar and Wayanad. Coastal homestays and houseboats frequently discount rates by 15%–30% while hill stations stay brisk.<br/>• <strong>Monsoon Season (Jun – Sep):</strong> Lush waterfalls, emerald paddy fields, traditional Ayurveda season, and <strong>30%–50% off</strong> standard hotel and cab rates (note: boat race weekend in August briefly spikes Alleppey demand). See month-by-month backwater weather in our <a href="/blog/best-time-to-visit-alleppey-backwaters" class="text-sky-600 font-bold hover:underline">best time to visit Alleppey guide</a>.',
+        ],
+      },
+      {
+        heading: '6 Hidden Costs & Tourist Traps That Quietly Inflate Your Bill',
+        body: [
+          '• <strong>1. Houseboat AC-Hour Restrictions:</strong> Many "budget" houseboats run bedroom AC only from 9:00 PM to 6:00 AM unless you pay ₹1,500–₹2,500 extra for full-day cooling. Confirm exact AC timings in writing.<br/>• <strong>2. Highway "Spice Garden" Markups:</strong> Drivers sometimes pause at private spice parks near Munnar or Thekkady charging ₹200+ entry before steering guests into 3× retail gift shops. Polite refusal saves thousands.<br/>• <strong>3. OTA Commissions Baked Into Room Rates:</strong> Booking portals add 15%–25% commission fees that hosts either pass on to guests or offset with stricter cancellation terms. See our <a href="/blog/top-reasons-to-book-alleppey-homestay-directly" class="text-sky-600 font-bold hover:underline">5 reasons to book your Alleppey homestay directly</a>.<br/>• <strong>4. Unregulated Boat Jetty Touts:</strong> Approaching brokers outside bus stands or boat jetties often tacks 30%–50% onto standard shikara and houseboat rates.<br/>• <strong>5. Extra-Kilometre &amp; Late-Night Cab Fees:</strong> Confirm whether your cab quote includes toll, parking, inter-district permits, and driver night bata—unwritten extras easily add ₹1,500–₹3,000 by day 5.<br/>• <strong>6. Mandatory Festive Gala Dinners:</strong> Larger star resorts frequently mandate ₹2,500–₹6,000/person dinners on Dec 24 and Dec 31, whereas independent homestays almost never charge hidden surcharges.',
+        ],
+      },
+      {
+        heading: 'Where Direct Booking Stretches Your Kerala Budget Furthest',
+        body: [
+          'The smartest way to balance a Kerala trip budget is spending your savings where memories actually live—fresh seafood, scenic mountain stops, and quiet water views—instead of paying resort overheads and third-party commissions.',
+          'On the backwater leg, <a href="/" class="text-sky-600 font-bold hover:underline">Zen Homestay on Punnamada Lake</a> gives you uninterrupted waterfront views for <strong>₹3,000/night direct</strong>—including complimentary private speedboat pickup and drop-off, AC lake-view rooms, strong Wi-Fi, and homemade Kerala breakfast. Host Abhijith can also pair you with verified, commission-free local cab drivers and fair-rate shikara operators across Central Kerala.',
+          'Ready to lock your dates with zero platform markups? Check availability and direct pricing on our <a href="/book" class="text-sky-600 font-bold hover:underline">direct booking page</a>.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How much does a 5-day Kerala trip cost for a couple?',
+        a: 'Excluding flights or trains to Kerala, a comfortable 5-day / 4-night Kerala trip for a couple typically costs ₹33,500 to ₹42,500 when booking homestays and a direct chauffeur cab independently (Kochi → Munnar → Alleppey). Mid-range 3-star packages with an overnight houseboat range from ₹45,000 to ₹68,000, while luxury resort packages often run ₹68,000 to ₹1,02,000+.',
+      },
+      {
+        q: 'Is ₹20,000 enough for a Kerala trip?',
+        a: 'Yes—₹20,000 is comfortable for a solo traveller doing a 5- to 7-day budget trip using KSRTC buses, coastal trains, homestays or hostels, local meals, and shared/public boat rides (excluding long-distance flights from North India). For a couple, ₹20,000 works best for a short 2- to 3-day backwater getaway near Alleppey and Kochi rather than a full multi-city circuit.',
+      },
+      {
+        q: 'How much does a 7-day Kerala family trip cost for 4 people?',
+        a: 'A 7-day / 6-night mid-range family trip for 4 (covering Kochi, Munnar, Thekkady, Alleppey, and Varkala) typically costs ₹98,000 to ₹1,54,000 on the ground—roughly ₹24,500 to ₹38,500 per person—covering two rooms or a family suite, a private Innova Crysta cab, meals, and standard sightseeing tickets, excluding flights.',
+      },
+      {
+        q: 'What is the cheapest month to visit Kerala?',
+        a: 'June through September (monsoon season) is the cheapest window to visit Kerala, with hotel, resort, and homestay tariffs dropping 30% to 50% compared to winter peak rates—except during the brief Nehru Trophy Boat Race weekend in Alleppey each August. March to May is the second-best value period for coastal backwaters.',
+      },
+      {
+        q: 'How much does a private cab cost per day in Kerala?',
+        a: 'In 2027, an air-conditioned sedan (Dzire or Etios) typically costs ₹2,800 to ₹3,500 per day, while a larger SUV (Ertiga or Innova Crysta) costs ₹4,200 to ₹5,500 per day, generally covering fuel, tolls, parking, and driver allowance within standard daily km limits. Always confirm inclusions in writing before booking.',
+      },
+      {
+        q: 'Is a Kerala tour package cheaper than booking independently?',
+        a: 'Usually booking independently is 25% to 45% cheaper than buying a pre-packaged agency tour. Independent bookings avoid layered commissions on hotels, houseboats, and cabs, let you stay at direct-rate lakefront homestays, and give you complete flexibility over restaurants and departure timings.',
+      },
+    ],
+    cta: {
+      heading: 'Stretch Your Kerala Budget on the Punnamada Lakefront',
+      body: 'Skip 20% OTA commissions and overpriced houseboat markups. Stay directly on Punnamada Lake at Zen Homestay from ₹3,000/night—with free speedboat arrival transfer, homemade Kerala breakfast, and honest local driver connections.',
+      whatsappText:
+        "Hi Abhijith, I read your 2027 Kerala trip cost guide and I'd like to check direct room rates and availability at Zen Homestay.",
     },
   },
 ];
