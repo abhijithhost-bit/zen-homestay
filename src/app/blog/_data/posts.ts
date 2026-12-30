@@ -452,7 +452,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 5 — Kayaking ─────────────────────────────────────────────────────
+  // ─── Post 7 — Kayaking ─────────────────────────────────────────────────────
   {
     slug: 'kayaking-in-alleppey-backwaters-complete-guide',
     title: 'Kayaking in Alleppey Backwaters — Your Complete 2026 Guide',
@@ -541,7 +541,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 6 — Speedboat Rides ──────────────────────────────────────────────
+  // ─── Post 8 — Speedboat Rides ──────────────────────────────────────────────
   {
     slug: 'speedboat-rides-alleppey-punnamada-lake-guide',
     title: 'Speedboat Rides in Alleppey — Prices, Routes & What to Expect in 2026',
@@ -631,7 +631,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 7 — How to Choose a Homestay in Alleppey ──────────────────────────
+  // ─── Post 9 — How to Choose a Homestay in Alleppey ──────────────────────────
   {
     slug: 'best-homestay-in-alleppey-why-zen-homestay-stands-out',
     title: 'How to Choose the Best Homestay in Alleppey — A Local\'s Honest Guide',
@@ -729,7 +729,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 8 — Ultimate Alleppey Package ────────────────────────────────────
+  // ─── Post 10 — Ultimate Alleppey Package ────────────────────────────────────
   {
     slug: 'ultimate-alleppey-package-homestay-kayaking-speedboat',
     title: 'The Ultimate Alleppey Package: Homestay + Kayaking + Speedboat in One Stay',
@@ -818,7 +818,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 9 — Kerala Food Guide Alleppey ───────────────────────────────────
+  // ─── Post 11 — Kerala Food Guide Alleppey ───────────────────────────────────
   {
     slug: 'what-to-eat-in-alleppey-kerala-food-guide',
     title: 'What to Eat in Alleppey — The Complete Kerala Food Guide for Visitors',
@@ -1027,7 +1027,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 14 ───────────────────────────────────────────────────────────────
+  // ─── Post 13 ───────────────────────────────────────────────────────────────
   {
     slug: 'alleppey-houseboat-vs-homestay',
     title: 'Alleppey Houseboat vs Homestay — Which is Better for Your Trip?',
@@ -1083,7 +1083,7 @@ export const blogPosts: BlogPost[] = [
       whatsappText: "Hi Abhijith, I read your houseboat vs homestay guide and decided a lakefront homestay is perfect for us. Can you check availability?",
     },
   },
-  // ─── Post 15 ───────────────────────────────────────────────────────────────
+  // ─── Post 14 ───────────────────────────────────────────────────────────────
   {
     slug: 'alleppey-workation-guide',
     title: 'Alleppey Workation Guide: Working Remotely from the Backwaters',
@@ -1447,7 +1447,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 19 ────────────────────────────────────────────────────────────────
+  // ─── Post 18 ────────────────────────────────────────────────────────────────
   {
     slug: 'solo-female-travel-alleppey-guide',
     title: 'Solo Female Travel in Alleppey — A Honest, Practical Guide',
@@ -1535,7 +1535,7 @@ export const blogPosts: BlogPost[] = [
         "Hi Abhijith, I'm planning a solo trip to Alleppey and read your guide for solo female travellers. I'd like to check availability at Zen Homestay.",
     },
   },
-  // ─── Post 20 — Marari Beach vs Alleppey Backwaters ────────────────────────
+  // ─── Post 19 — Marari Beach vs Alleppey Backwaters ────────────────────────
   {
     slug: 'marari-beach-vs-alleppey-backwaters',
     title: 'Marari Beach vs Alleppey Backwaters — Why a Lakefront Base Beats Overpriced Beach Resorts',
@@ -2486,7 +2486,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 27: Places to Visit in Alleppey ──────────────────────────────────
+  // ─── Post 29: Places to Visit in Alleppey ──────────────────────────────────
   {
     slug: 'places-to-visit-in-alleppey-sightseeing-guide',
     title: '12 Best Places to Visit in Alleppey — The Complete Sightseeing & Attractions Guide (2026)',
@@ -2574,7 +2574,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 29: Alleppey Houseboat Day Cruise Guide ──────────────────────────
+  // ─── Post 30: Alleppey Houseboat Day Cruise Guide ──────────────────────────
   {
     slug: 'alleppey-houseboat-day-cruise-guide',
     title: 'Alleppey Houseboat Day Cruise Guide — 2026 Rates, Timings, Routes & Booking Tips',
@@ -3499,7 +3499,7 @@ export const blogPosts: BlogPost[] = [
     },
   },
 
-  // ─── Post 34 ───────────────────────────────────────────────────────────────
+  // ─── Post 38 ───────────────────────────────────────────────────────────────
   {
     slug: 'lake-view-vs-regular-homestay-alleppey',
     title: 'Lake View vs Regular Homestay in Alleppey — Which Should You Book? (2026)',
@@ -5216,7 +5216,7 @@ export const blogPosts: BlogPost[] = [
         "Hi Abhijith, I read your guide on Alleppey houseboat safety for women and I'd love to check room dates + safe daytime boat ride options at Zen Homestay.",
     },
   },
-  // ─── Post 51 ───────────────────────────────────────────────────────────────
+  // ─── Post 53 ───────────────────────────────────────────────────────────────
   {
     slug: 'best-time-to-visit-kerala-month-by-month-guide',
     title: 'Best Time to Visit Kerala (2027): Month-by-Month Season, Weather & Crowd Guide',
@@ -5351,6 +5351,7 @@ export const blogPosts: BlogPost[] = [
         "Hi Abhijith, I read your Best Time to Visit Kerala (2027) guide and I'd love to check availability and seasonal recommendations for my dates at Zen Homestay.",
     },
   },
+  // ─── Post 54 ───────────────────────────────────────────────────────────────
   {
     slug: 'best-honeymoon-places-in-kerala-couples-guide',
     title: 'Best Honeymoon Places in Kerala (2027): 10 Most Romantic Destinations & Couple Routes',
