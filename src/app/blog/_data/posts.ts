@@ -5597,6 +5597,119 @@ export const blogPosts: BlogPost[] = [
         "Hi Abhijith, I read your Things to Do in Kerala (2027) guide and I'd love to check room availability and backwater experiences at Zen Homestay.",
     },
   },
+  {
+    slug: 'kerala-travel-tips-things-to-know-before-visiting',
+    title: 'Kerala Travel Tips (2027): 18 Essential Things to Know Before Your First Trip',
+    metaTitle: 'Kerala Travel Tips (2027): 18 Things to Know Before Going',
+    description:
+      'Planning your first Kerala trip? Read 18 honest Kerala travel tips for 2027—temple dress codes, UPI vs cash, dry days, drive times, food, safety & packing.',
+    publishedDate: '2027-01-02',
+    readTime: '11 min read',
+    category: 'Travel Guide',
+    keywords: [
+      'kerala travel tips',
+      'things to know before visiting kerala',
+      'first time in kerala',
+      'kerala dos and don\'ts',
+      'kerala dress code',
+      'kerala etiquette for tourists',
+      'kerala dry days rule',
+      'is kerala safe for tourists',
+      'kerala travel checklist 2027',
+      'local tips for kerala trip',
+    ],
+    excerpt:
+      'Kerala is easy to love—and even easier to enjoy once you know how things actually work on the ground. From temple dress codes and first-of-month dry days to realistic drive times, UPI vs cash, and avoiding jetty touts, here are 18 honest Kerala travel tips for 2027.',
+    heroImage: '/kerala_travel_tips_first_time_hero.webp',
+    heroImageAlt:
+      'Morning light at a peaceful Kerala backwater dock with a woven sun hat, canvas daypack, warm tea glass, and traditional wooden boat drifting across emerald water',
+    sections: [
+      {
+        heading: 'Why Practical Local Tips Matter on Your First Kerala Trip',
+        body: [
+          'Kerala feels remarkably calm, green, and welcoming compared with many busy Indian tourist circuits—yet it runs on its own distinct local rhythm. Knowing a few real-world rules before landing saves hours of frustration, awkward temple entry moments, surprise dry-day closures, and avoidable tourist markups.',
+          'These <strong>18 practical Kerala travel tips for 2027</strong> are written from a local host’s perspective so you can pack smart, respect local customs, move smoothly between hills and backwaters, and spend your energy actually enjoying the state.',
+        ],
+      },
+      {
+        heading: 'Cultural Etiquette, Dress Codes & Temple Rules (Tips 1–4)',
+        body: [
+          '<strong>1. Dress comfortably but modestly outside beach strips:</strong> Kerala is warm and humid year-round, so loose cotton or linen wins. Outside resort pools and beach towns like Varkala or Kovalam, covering shoulders and knees makes walking through villages, ferries, markets, and town centres effortless and respectful.',
+          '<strong>2. Know strict temple dress codes before you go:</strong> Major traditional temples in Kerala—including Sree Padmanabhaswamy Temple (Thiruvananthapuram) and Guruvayur—strictly enforce traditional attire: <em>mundu/dhoti</em> with bare chest (or angavastram) for men, and <em>saree, half-saree, or salwar/churidar</em> for women. Some shrines also restrict inner-sanctum entry by faith, and leather belts, bags, or phones are often banned inside. Quick check: wear easily removable sandals.',
+          '<strong>3. Ask before photographing locals &amp; turn off cameras in shrines:</strong> Inside temple courtyards and sanctums, photography is routinely prohibited unless marked otherwise. Along backwater canals and fishing villages, a quick smile and nod before snapping portraits goes a long way.',
+          '<strong>4. Match the calm pace of residential villages:</strong> Unlike loud party hubs, most Kerala backwater islands and village canals are quiet family neighbourhoods. Keep music and late-evening voices low—especially after 10:00 PM—so you blend right into the peaceful rhythm everyone comes here to enjoy.',
+        ],
+      },
+      {
+        heading: 'Money, Dry Days, Language & Connectivity (Tips 5–8)',
+        body: [
+          '<strong>5. UPI works almost everywhere—still carry ₹2,000–₹4,000 in small cash:</strong> From Fort Kochi cafés to roadside tea stalls, digital UPI payments (GPay, PhonePe, Paytm) are widely accepted across Kerala. However, keep crisp ₹100, ₹200, and ₹500 notes handy for rural village ferries, local toddy shops, auto rides, small boat tips, and temple offerings. International travellers who lack UPI should withdraw INR at airport ATMs upon arrival.',
+          '<strong>6. Watch out for the 1st-of-the-month Dry Day rule:</strong> Kerala observes a statewide <strong>dry day on the 1st of every month</strong> (plus select religious and national holidays), when state-run BEVCO liquor outlets and bars close. On regular days, alcohol is mainly sold through government BEVCO/Consumerfed shops or served inside licensed bars and 3–5 star hotels. Always verify rules before assuming a shop will be open.',
+          '<strong>7. English works widely—two Malayalam words earn big smiles:</strong> Kerala boasts India’s highest literacy rate, so signage, menus, and everyday conversations in English (and often Hindi or Tamil) are straightforward across tourist towns. Still, learning <em>“Namaskaram”</em> (hello) and <em>“Nanni”</em> (thank you) immediately warms every interaction.',
+          '<strong>8. Expect strong 4G/5G in towns, patchier pockets in deep hills:</strong> Kochi, Alleppey, Trivandrum, and coastal towns offer fast mobile data. Along winding drives through Munnar’s remote tea valleys, Wayanad forest corridors, or Thekkady ridges, download offline Google Maps and save homestay phone numbers ahead of time.',
+        ],
+      },
+      {
+        heading: 'Transport, Drive Times & Avoiding Tourist Traps (Tips 9–13)',
+        body: [
+          '<strong>9. Measure Kerala drives in hours, never kilometres:</strong> A 130 km route between Kochi and Munnar looks short on paper, yet winding ghat curves, misty viewpoints, and town traffic push it closer to <strong>4–4.5 hours</strong>. Similarly, NH66 widening stretches and coastal town junctions mean Alleppey to Kochi Airport comfortably takes <strong>1.5–2 hours</strong>. Build realistic buffers so you never rush sunset or miss a flight.',
+          '<strong>10. Walk past commission touts at boat jetties and stations:</strong> Around Alleppey’s main bus stand, railway station, and finishing-point jetty, friendly strangers often offer “government-approved cheap houseboats” or “special boat rates.” Many add quiet middleman commissions. Always book rides directly with verified boat operators or through your homestay host.',
+          '<strong>11. Prioritize quiet lakefront stays over rushed overnight houseboats:</strong> First-time visitors often assume an overnight houseboat is the only way to experience the backwaters, only to realize boats must anchor by evening with crew onboard. Anchoring your trip at a private, boat-access lakefront stay such as <a href="/" class="text-sky-600 font-bold hover:underline">Zen Homestay on Punnamada Lake</a> gives you genuine stillness, full-time AC, homemade Kerala breakfast, and complimentary speedboat transfers—while letting you add a relaxed sunset shikara or kayaking session at your own pace.',
+          '<strong>12. Start early every single day:</strong> Mornings between <strong>6:00 AM and 9:30 AM</strong> are pure gold across Kerala—cool misty tea ridges in Munnar, mirror-flat backwater canals in Alleppey, empty temple courtyards, and soft light for photography. Starting early also beats midday coastal heat and typical late-afternoon monsoon showers.',
+          '<strong>13. Confirm auto fares &amp; boat drop-off times upfront:</strong> In smaller towns where ride-hailing apps aren’t always active, agree on the exact rupee fare before hopping into an auto-rickshaw. If staying across a lake or island, note your host’s standard boat transfer window so late evening returns stay stress-free.',
+        ],
+      },
+      {
+        heading: 'Food, Health, Safety & Smart Packing (Tips 14–18)',
+        body: [
+          '<strong>14. Enjoy local flavours—and ask for mild spice if needed:</strong> Kerala cooking leans warmly on black pepper, curry leaves, coconut milk, and coconut oil rather than fiery chilli heat, making it approachable for most palates. Vegetarian travellers are well looked after (try a traditional banana-leaf <em>Sadya</em>), while seafood fans shouldn’t miss fresh <em>karimeen</em> (pearl spot fish) or prawn curry. Always drink filtered or sealed bottled water.',
+          '<strong>15. Pack mosquito repellent for dusk by the water:</strong> Tropical greenery and calm lagoons mean mosquitoes naturally show up around sunset. Bring a light DEET/picaridin spray or natural roll-on, and keep balcony doors latched after switching on indoor lights at dusk.',
+          '<strong>16. Respect Arabian Sea currents &amp; red flags:</strong> Kerala beaches like Varkala, Kovalam, and Marari look inviting, yet undercurrents can turn powerful—especially from May through September. Swim only within lifeguard-monitored zones and strictly respect red warning flags.',
+          '<strong>17. Follow simple smart-travel habits (Kerala is very safe):</strong> Kerala consistently ranks among India’s safest and most hospitable states for families, couples, and solo female travellers. Still, apply the same common-sense instincts you’d use anywhere: avoid isolated unlit stretches late at night, share live cab details with your host, and keep emergency numbers saved (Police: 100 / Emergency: 112).',
+          '<strong>18. Pack for surprise tropical rain even outside monsoon:</strong> Brief passing afternoon showers happen even in shoulder months like October and November. Slip a compact foldable umbrella, quick-dry slip-on sandals, breathable cotton clothes, sunscreen, and a waterproof phone pouch into your daypack.',
+        ],
+      },
+      {
+        heading: 'Quick Pre-Trip Checklist Before You Leave Home',
+        body: [
+          'Run through this 60-second checklist 48 hours before departure so your first day in Kerala feels effortless:',
+          '• <strong>Valid photo ID (Aadhaar / Passport / Driving Licence):</strong> Required for every adult guest at check-in across Kerala hotels and homestays.<br/>• <strong>Offline maps &amp; saved host numbers:</strong> Essential for hill-station curves and late-evening arrivals.<br/>• <strong>Small cash reserve (₹2,000–₹4,000):</strong> Covers ferries, autos, local markets, and small eateries.<br/>• <strong>Temple-appropriate outfit + light shawl:</strong> Saves last-minute garment rentals outside major shrines.<br/>• <strong>Mosquito repellent, sunscreen &amp; compact umbrella:</strong> Covers dusk backwaters and sudden tropical showers.<br/>• <strong>Direct stay confirmation:</strong> Booking directly with a trusted local host—like <a href="/" class="text-sky-600 font-bold hover:underline">Zen Homestay</a> in Alleppey—cuts out OTA commissions and gives you real WhatsApp local guidance before you even land.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What should I know before visiting Kerala for the first time?',
+        a: 'Plan realistic drive times (hours, not kilometres), dress modestly outside beach strips, keep small cash alongside UPI for ferries and autos, watch for first-of-month dry days, start excursions early to beat heat and rain, and book boats or stays directly to avoid jetty middlemen.',
+      },
+      {
+        q: 'Are there alcohol dry days in Kerala?',
+        a: 'Yes. The 1st day of every calendar month is a statewide dry day in Kerala, along with select national and religious holidays. On normal days, packaged alcohol is sold through state-run BEVCO/Consumerfed outlets, and drinks are served at licensed bars and classified hotels.',
+      },
+      {
+        q: 'Do I need to carry cash in Kerala or does UPI work everywhere?',
+        a: 'UPI works widely across cities, cafés, hotels, and even many roadside stalls. Still, carry ₹2,000 to ₹4,000 in small notes (₹100–₹500) for rural ferries, auto-rickshaws, toddy shops, and small tips. Foreign visitors without UPI should withdraw cash at the airport or use international-enabled cards at established venues.',
+      },
+      {
+        q: 'What is the dress code for Kerala temples and beaches?',
+        a: 'At major traditional Kerala temples, men are typically required to wear a mundu/dhoti (often bare-chested above the waist) and women must wear a saree, half-saree, or salwar/churidar. Swimwear is fine on resort pools and tourist beach zones like Varkala or Kovalam, but cover shoulders and knees when stepping into nearby towns and villages.',
+      },
+      {
+        q: 'Why do short drives in Kerala take longer than expected?',
+        a: 'Winding Western Ghats hill roads, narrow town junctions, occasional railway crossings, and coastal highway upgrades mean average speeds stay closer to 30–40 km/h outside express sections. Plan Kochi to Munnar as 4–4.5 hours and Kochi Airport to Alleppey as 1.5–2 hours.',
+      },
+      {
+        q: 'Is Kerala safe for first-time domestic and international travelers?',
+        a: 'Yes. Kerala is widely regarded as one of India’s safest and most welcoming states, with high literacy, widespread English, and helpful locals. Stick to standard precautions such as avoiding unlit deserted roads late at night, confirming fares upfront, and obeying lifeguard flags on beaches.',
+      },
+    ],
+    cta: {
+      heading: 'Arrive Calm & Stress-Free on Punnamada Lake',
+      body: 'Skip jetty touts and hidden booking commissions. Stay directly on the quiet side of Punnamada Lake from ₹3,000/night with complimentary speedboat pickup, full-time AC rooms, authentic Kerala breakfast, and direct local travel guidance from host Abhijith.',
+      whatsappText:
+        "Hi Abhijith, I read your Kerala Travel Tips (2027) guide and I'd love to check room availability and local tips for my upcoming trip at Zen Homestay.",
+    },
+  },
 ];
 
 // Helper — get post by slug
