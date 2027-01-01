@@ -93,7 +93,9 @@ export interface BookingContextType {
   nights: number;
   totalPrice: number;
   nightlyRate: number;
-  extraPersonFeePerNight: number; // ₹1,000 × extra adults, per night
+  room1NightlyRate: number;
+  wholeFloorNightlyRate: number;
+  extraPersonFeePerNight: number; // ₹500 × extra adults, per night
   extraPersonFeeTotal: number;    // extraPersonFeePerNight × nights
   formattedCheckIn: string;
   formattedCheckOut: string;
@@ -165,14 +167,7 @@ function MobileBottomBar() {
   // Use currentTier from context — it carries the live dashboard maxGuests override
   const { totalPrice, nights, hasSelectedDates, currentTier, guests, setShowCalendar, isCurrentSelectionAvailable } = useBooking();
 
-  // Hide for 5 seconds on mobile, then slide up into view
-  const [initialDelayPassed, setInitialDelayPassed] = useState(false);
   const [isWidgetInView, setIsWidgetInView] = useState(false);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setInitialDelayPassed(true), 5000);
-    return () => clearTimeout(timer);
-  }, []);
 
   // Hide the sticky footer when the mobile booking widget is in view (>= 25% visible)
   useEffect(() => {
@@ -192,7 +187,7 @@ function MobileBottomBar() {
     return () => observer.disconnect();
   }, []);
 
-  const isVisible = initialDelayPassed && !isWidgetInView;
+  const isVisible = !isWidgetInView;
 
   return (
     <div
@@ -208,9 +203,12 @@ function MobileBottomBar() {
       >
         <div className="flex items-baseline gap-1">
           {!hasSelectedDates ? (
-            <span className="text-base font-black text-slate-900">
-              Check Availability
-            </span>
+            <div className="flex items-baseline gap-1">
+              <span className="text-base font-black text-slate-900">
+                From ₹{currentTier.basePrice.toLocaleString('en-IN')}
+              </span>
+              <span className="text-[11px] font-bold text-slate-500">/ night</span>
+            </div>
           ) : (
             <>
               <span suppressHydrationWarning className="text-lg font-black text-slate-900">
@@ -516,6 +514,44 @@ export function BookingProvider({ children }: { children: ReactNode }) {
 
   const nightlyRate = Math.round(totalPrice / Math.max(1, nights));
 
+  // Dynamic average nightly base rate (excluding extra guest fee) for each tier card
+  const getTierBaseNightlyRate = useCallback((targetTier: '1-room' | 'whole-floor'): number => {
+    const fallback = (TIERS[targetTier] || TIERS['1-room']).basePrice;
+    if (!hasSelectedDates || nights <= 0) return fallback;
+
+    const room1Available = isRangeAvailable(checkIn, checkOut, 'lakefront-room-1');
+    const room2Available = isRangeAvailable(checkIn, checkOut, 'lakefront-room-2');
+    const useRoom2 = targetTier === '1-room' && !room1Available && room2Available;
+
+    let sum = 0;
+    try {
+      const [y1, m1, d1] = checkIn.split('-').map(Number);
+      const curr = new Date(y1, m1 - 1, d1);
+      for (let i = 0; i < nights; i++) {
+        const curStr = `${curr.getFullYear()}-${padDate(curr.getMonth() + 1)}-${padDate(curr.getDate())}`;
+        const dayData = availability[curStr];
+        if (dayData) {
+          if (targetTier === 'whole-floor') {
+            sum += Math.round(dayData.whole_floor_price_paise / 100);
+          } else if (useRoom2) {
+            sum += Math.round(dayData.room_2_price_paise / 100);
+          } else {
+            sum += Math.round(dayData.room_1_price_paise / 100);
+          }
+        } else {
+          sum += fallback;
+        }
+        curr.setDate(curr.getDate() + 1);
+      }
+      return Math.round(sum / nights);
+    } catch {
+      return fallback;
+    }
+  }, [hasSelectedDates, nights, checkIn, checkOut, availability, isRangeAvailable]);
+
+  const room1NightlyRate = useMemo(() => getTierBaseNightlyRate('1-room'), [getTierBaseNightlyRate]);
+  const wholeFloorNightlyRate = useMemo(() => getTierBaseNightlyRate('whole-floor'), [getTierBaseNightlyRate]);
+
   // Extra person fee breakdown (for display)
   const extraPersonFeePerNight = Math.max(0, guests - rooms * BASE_ADULTS_PER_ROOM) * EXTRA_PERSON_CHARGE;
   const extraPersonFeeTotal = extraPersonFeePerNight * nights;
@@ -746,6 +782,8 @@ These dates appear unavailable online. Please let me know if there are any openi
     nights,
     totalPrice,
     nightlyRate,
+    room1NightlyRate,
+    wholeFloorNightlyRate,
     extraPersonFeePerNight,
     extraPersonFeeTotal,
     formattedCheckIn,
@@ -775,6 +813,7 @@ These dates appear unavailable online. Please let me know if there are any openi
     tier, handleSetTier, currentTier, assignedRoom, isCurrentSelectionAvailable,
     is1RoomAvailable, isWholeFloorAvailable, rooms, guests, kids,
     checkIn, checkOut, hasSelectedDates, nights, totalPrice, nightlyRate,
+    room1NightlyRate, wholeFloorNightlyRate,
     extraPersonFeePerNight, extraPersonFeeTotal,
     formattedCheckIn, formattedCheckOut, whatsappBookingUrl,
     showCalendar, activeDateStep, calendarMonth, availability,

@@ -3,57 +3,84 @@
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { MessageCircle, Phone } from 'lucide-react';
+import { Calendar, MessageCircle } from 'lucide-react';
 
 export default function StickyHeader() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 60);
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled(prev => (prev ? y > 40 : y > 80));
+    };
+    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  return (
-    <header
-      className="sticky top-0 z-50 w-full transition-all duration-500 ease-in-out"
-      style={scrolled ? { padding: '10px 16px' } : {}}
-    >
-      {/* Ultra-thin accent line */}
-      <div
-        className="h-[3px] bg-gradient-to-r from-sky-500 via-orange-400 to-sky-500 transition-all duration-500"
-        style={scrolled ? { height: 0 } : {}}
-      />
+  const handleBookDirectClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (typeof window === 'undefined') return;
+    const isHome = window.location.pathname === '/';
+    if (!isHome) return;
+    const targetId = window.innerWidth >= 1024 ? 'booking' : 'booking-section';
+    const el = document.getElementById(targetId);
+    if (el) {
+      e.preventDefault();
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
 
-      <div
-        className="transition-all duration-500 ease-in-out"
-        style={scrolled
-          ? {
-            background: 'rgba(255,255,255,0.97)',
-            backdropFilter: 'blur(20px)',
-            WebkitBackdropFilter: 'blur(20px)',
-            borderRadius: '9999px',
-            boxShadow: '0 8px 40px -8px rgba(0,0,0,0.15)',
-            border: '1px solid rgba(203,213,225,0.7)',
-            maxWidth: '1050px',
-            margin: '0 auto',
-          }
-          : {
-            background: 'rgba(255,255,255,0.92)',
-            backdropFilter: 'blur(20px)',
-            WebkitBackdropFilter: 'blur(20px)',
-            borderBottom: '1px solid rgba(203,213,225,0.7)',
-            boxShadow: '0 4px 30px -5px rgba(0,0,0,0.08)',
-          }
-        }
+  return (
+    <>
+      {/* Fixed spacer keeps document flow completely stable — zero layout shift or bounce */}
+      <div className="h-[75px] shrink-0" aria-hidden="true" />
+
+      <header
+        className="fixed top-0 left-0 right-0 z-50 w-full pointer-events-none"
+        style={{
+          padding: scrolled ? '10px 16px' : '0px',
+          transition: 'padding 0.35s cubic-bezier(0.22, 1, 0.36, 1)',
+        }}
       >
+        {/* Ultra-thin accent line */}
         <div
-          className="transition-all duration-500 ease-in-out flex items-center justify-between"
-          style={scrolled
-            ? { padding: '6px 18px', gap: '10px' }
-            : { maxWidth: '80rem', margin: '0 auto', padding: '0 1rem', height: '72px', gap: '16px' }
-          }
+          className="h-[3px] bg-gradient-to-r from-sky-500 via-orange-400 to-sky-500"
+          style={{
+            height: scrolled ? '0px' : '3px',
+            opacity: scrolled ? 0 : 1,
+            transition: 'height 0.3s ease, opacity 0.2s ease',
+          }}
+        />
+
+        <div
+          className="pointer-events-auto mx-auto"
+          style={{
+            background: scrolled ? 'rgba(255,255,255,0.97)' : 'rgba(255,255,255,0.95)',
+            backdropFilter: 'blur(20px)',
+            WebkitBackdropFilter: 'blur(20px)',
+            borderRadius: scrolled ? '9999px' : '0px',
+            boxShadow: scrolled
+              ? '0 8px 40px -8px rgba(0,0,0,0.15)'
+              : '0 4px 30px -5px rgba(0,0,0,0.08)',
+            borderStyle: 'solid',
+            borderWidth: '1px',
+            borderColor: scrolled
+              ? 'rgba(203,213,225,0.75)'
+              : 'transparent transparent rgba(203,213,225,0.7) transparent',
+            maxWidth: scrolled ? '1160px' : '100%',
+            transition: 'all 0.35s cubic-bezier(0.22, 1, 0.36, 1)',
+          }}
         >
+          <div
+            className="flex items-center justify-between mx-auto"
+            style={{
+              maxWidth: '80rem',
+              padding: scrolled ? '0 18px' : '0 16px',
+              height: scrolled ? '56px' : '72px',
+              gap: scrolled ? '10px' : '16px',
+              transition: 'height 0.35s cubic-bezier(0.22, 1, 0.36, 1), padding 0.35s cubic-bezier(0.22, 1, 0.36, 1), gap 0.35s ease',
+            }}
+          >
           {/* Brand Logo */}
           <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group shrink min-w-0">
             <div className="relative shrink-0">
@@ -135,7 +162,7 @@ export default function StickyHeader() {
               style={{ background: 'rgb(203,213,225)' }}
             />
             <div
-              className="flex items-center gap-1.5 px-3 py-0.5 text-[11px] font-extrabold"
+              className="flex items-center gap-1.5 px-3 py-0.5 text-[11px] font-extrabold whitespace-nowrap shrink-0"
               style={{ color: 'rgb(234,88,12)' }}
             >
               <span className="relative flex w-2 h-2">
@@ -178,21 +205,23 @@ export default function StickyHeader() {
               />
             </a>
 
-            {/* Contact */}
+            {/* Book Direct */}
             <Link
-              href="/contact"
-              className="bg-orange-500 hover:bg-orange-600 text-white text-xs font-extrabold px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full transition-all duration-200 shadow-md active:scale-95 flex items-center gap-1.5"
+              href="/#booking-section"
+              onClick={handleBookDirectClick}
+              className="bg-orange-500 hover:bg-orange-600 text-white text-xs font-extrabold px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full transition-all duration-200 shadow-md active:scale-95 flex items-center gap-1.5 whitespace-nowrap"
               style={scrolled
                 ? { boxShadow: '0 4px 20px rgba(249,115,22,0.4)' }
                 : { boxShadow: '0 4px 12px rgba(249,115,22,0.25)' }
               }
             >
-              <Phone className="w-3.5 h-3.5 hidden sm:block" />
-              <span>Contact</span>
+              <Calendar className="w-3.5 h-3.5 hidden sm:block" />
+              <span>Book Direct</span>
             </Link>
           </div>
         </div>
       </div>
     </header>
+    </>
   );
 }

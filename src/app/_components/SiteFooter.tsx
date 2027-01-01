@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Anchor, ShieldCheck, Coffee, MessageCircle, MapPin } from 'lucide-react';
-import GoogleIcon from './GoogleIcon';
+import { Anchor, MessageCircle, MapPin } from 'lucide-react';
 
 const StarRow = () => (
   <>{[1, 2, 3, 4, 5].map((s) => (
@@ -55,24 +54,6 @@ export default function SiteFooter() {
             <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
               An exclusive waterfront sanctuary on Punnamada Lake — accessible only by our complimentary 5-minute speedboat. Zero road noise, authentic Kerala cuisine, and attentive 5-star host care.
             </p>
-
-            <div className="flex flex-wrap gap-2">
-              <span className="bg-slate-900 text-sky-400 border border-slate-800 px-3 py-1.5 rounded-xl text-[11px] font-bold flex items-center gap-1.5">
-                <Anchor className="w-3 h-3" /> 5-Min Boat Pickup
-              </span>
-              <span className="bg-slate-900 text-slate-100 border border-slate-800 px-3 py-1.5 rounded-xl text-[11px] font-bold flex items-center gap-1.5">
-                <GoogleIcon className="w-3 h-3 shrink-0" />
-                <span>
-                  Google Rated <span className="text-[#FBBC05]">4.9★</span>
-                </span>
-              </span>
-              <span className="bg-slate-900 text-emerald-400 border border-slate-800 px-3 py-1.5 rounded-xl text-[11px] font-bold flex items-center gap-1.5">
-                <ShieldCheck className="w-3 h-3" /> 0% Commission
-              </span>
-              <span className="bg-slate-900 text-amber-400 border border-slate-800 px-3 py-1.5 rounded-xl text-[11px] font-bold flex items-center gap-1.5">
-                <Coffee className="w-3 h-3" /> Breakfast Included
-              </span>
-            </div>
           </div>
 
           {/* Quick Links */}

@@ -208,7 +208,7 @@ export default async function BlogPostPage(
             </p>
 
             {/* Hero image */}
-            <div className="relative aspect-video rounded-3xl overflow-hidden mb-10 shadow-lg">
+            <div className="relative aspect-video rounded-3xl overflow-hidden mb-6 lg:mb-10 shadow-lg">
               <Image
                 src={post.heroImage}
                 alt={post.heroImageAlt}
@@ -217,6 +217,27 @@ export default async function BlogPostPage(
                 sizes="(max-width: 768px) 100vw, 65vw"
                 className="object-cover"
               />
+            </div>
+
+            {/* Mobile-only inline booking strip right after hero image */}
+            <div className="lg:hidden mb-8 rounded-2xl border border-emerald-200 bg-white p-4 shadow-sm flex items-center justify-between gap-3">
+              <div className="min-w-0">
+                <p className="text-xs font-extrabold text-slate-900 leading-tight">
+                  Zen Homestay · <span className="text-emerald-700">From ₹3,000/night</span>
+                </p>
+                <p className="text-[11px] text-slate-500 font-medium mt-0.5 truncate">
+                  Free speedboat &amp; breakfast · 4.9★ on Punnamada Lake
+                </p>
+              </div>
+              <a
+                href={`https://wa.me/917012761588?text=${encodeURIComponent(post.cta.whatsappText)}`}
+                target="_blank"
+                rel="noreferrer"
+                className="shrink-0 inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs px-3.5 py-2.5 rounded-xl shadow-sm active:scale-95 transition-all whitespace-nowrap"
+              >
+                <MessageCircle className="w-3.5 h-3.5 fill-current" />
+                WhatsApp
+              </a>
             </div>
 
             {/* Sections */}

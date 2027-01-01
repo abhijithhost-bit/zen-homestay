@@ -1,15 +1,15 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import {
-  ShieldCheck, Wifi, Wind, Utensils, Waves, Coffee,
-  Anchor, MessageCircle, Sparkles, Droplets,
-  Clock, BedDouble, Compass, Sun, ArrowRight, Calendar
+  ShieldCheck, Wifi, Wind, Waves, Coffee,
+  Anchor, Sparkles, Droplets,
+  Clock, BedDouble, Compass
 } from 'lucide-react';
 import { BookingProvider } from './_components/BookingProvider';
 import BookingWidget from './_components/BookingWidget';
 import StickyHeader from './_components/StickyHeader';
 import GallerySection from './_components/GallerySection';
 import FaqAccordion from './_components/FaqAccordion';
-import PhotoCarousel from './_components/PhotoCarousel';
 import SiteFooter from './_components/SiteFooter';
 import GoogleIcon from './_components/GoogleIcon';
 import ReviewsCarousel from './_components/ReviewsCarousel';
@@ -201,21 +201,35 @@ export default function Home() {
 
           {/* Listing Title Header */}
           <div className="mb-6">
-            <div className="flex flex-wrap items-center gap-2 mb-2">
-              <span className="text-xs font-bold text-sky-700 bg-sky-50 px-3 py-1 rounded-full border border-sky-100">
-                Top 1% Waterfront Stay in Alleppey
-              </span>
-            </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
               Homestay in Alleppey on Punnamada Lake — Zen Homestay
             </h1>
             <p className="text-sm sm:text-base text-slate-600 font-medium mt-2 leading-relaxed">
-              Wake up to direct views of Punnamada Lake at this exclusive waterfront homestay in Alleppey — with complimentary speedboat transfer &amp; authentic Kerala breakfast included.
+              Direct lakefront rooms opposite the Nehru Trophy Finishing Point, with complimentary speedboat transfer and authentic Kerala breakfast.
             </p>
+            <div className="flex flex-wrap items-center gap-2 mt-4 text-xs font-bold">
+              <span className="inline-flex items-center gap-1 bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1 rounded-full">
+                ★ 4.9 · 48 Google Reviews
+              </span>
+              <span className="inline-flex items-center gap-1 bg-sky-50 text-sky-800 border border-sky-200 px-3 py-1 rounded-full">
+                <Anchor className="w-3.5 h-3.5 text-sky-600" /> Free Speedboat
+              </span>
+              <span className="inline-flex items-center gap-1 bg-orange-50 text-orange-800 border border-orange-200 px-3 py-1 rounded-full">
+                <Coffee className="w-3.5 h-3.5 text-orange-500" /> Kerala Breakfast
+              </span>
+              <span className="inline-flex items-center gap-1 bg-emerald-50 text-emerald-800 border border-emerald-200 px-3 py-1 rounded-full">
+                From ₹3,000/night · 0% Commission
+              </span>
+            </div>
           </div>
 
           {/* Gallery (client island) */}
           <GallerySection images={images} />
+
+          {/* Mobile Booking Widget — placed right below gallery for faster conversion */}
+          <div id="booking-section" className="lg:hidden mb-8 scroll-mt-24">
+            <BookingWidget />
+          </div>
 
           {/* 2-Column Layout */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
@@ -224,65 +238,41 @@ export default function Home() {
             <div className="lg:col-span-2 space-y-8">
 
               {/* Core Highlights */}
-              <div className="space-y-6 pb-8 border-b border-slate-200 bg-white p-8 rounded-3xl border shadow-sm">
-                <div className="flex items-start gap-4">
-                  <div className="p-2.5 rounded-xl bg-sky-50 text-sky-600 shrink-0"><Anchor className="w-6 h-6" /></div>
-                  <div><p className="font-bold text-slate-900 text-base">Complimentary Speedboat — Both Pickup &amp; Drop-off</p><p className="text-sm text-slate-600 mt-0.5 leading-relaxed">We pick you up from the Nehru Trophy Finishing Point by speedboat when you arrive, and drop you back the same way when you leave — all complimentary.</p></div>
+              <div className="space-y-4 bg-white p-6 rounded-3xl border border-slate-200 shadow-sm">
+                <div className="flex items-start gap-3.5">
+                  <div className="p-2 rounded-xl bg-sky-50 text-sky-600 shrink-0"><Anchor className="w-5 h-5" /></div>
+                  <div><p className="font-bold text-slate-900 text-sm sm:text-base">Free Speedboat Pickup &amp; Drop-off</p><p className="text-xs sm:text-sm text-slate-600 mt-0.5">Complimentary 5-minute crossing from Nehru Trophy Finishing Point at check-in and checkout.</p></div>
                 </div>
-                <div className="flex items-start gap-4">
-                  <div className="p-2.5 rounded-xl bg-orange-50 text-orange-600 shrink-0"><Waves className="w-6 h-6" /></div>
-                  <div><p className="font-bold text-slate-900 text-base">Direct Punnamada Lake Frontage</p><p className="text-sm text-slate-700 mt-0.5 leading-relaxed font-semibold">Wake up to beautiful, direct views of Punnamada Lake right from the room.</p></div>
+                <div className="flex items-start gap-3.5">
+                  <div className="p-2 rounded-xl bg-orange-50 text-orange-600 shrink-0"><Waves className="w-5 h-5" /></div>
+                  <div><p className="font-bold text-slate-900 text-sm sm:text-base">Direct Punnamada Lake Views</p><p className="text-xs sm:text-sm text-slate-600 mt-0.5">Modern lakefront rooms directly opposite the iconic boat race finishing point — zero road noise.</p></div>
                 </div>
-                <div className="flex items-start gap-4">
-                  <div className="p-2.5 rounded-xl bg-sky-50 text-sky-600 shrink-0"><Compass className="w-6 h-6" /></div>
-                  <div><p className="font-bold text-slate-900 text-base">Opposite the Famous Nehru Trophy Finishing Point</p><p className="text-sm text-slate-600 mt-0.5 leading-relaxed">Located directly across Punnamada Lake from the Nehru Trophy Boat Race finishing point — you can see it from the homestay!</p></div>
+                <div className="flex items-start gap-3.5">
+                  <div className="p-2 rounded-xl bg-emerald-50 text-emerald-600 shrink-0"><ShieldCheck className="w-5 h-5" /></div>
+                  <div><p className="font-bold text-slate-900 text-sm sm:text-base">Entire Private 2nd Floor for Guests</p><p className="text-xs sm:text-sm text-slate-600 mt-0.5">Host family lives on the ground floor; guests get 2 private AC rooms with attached bathrooms.</p></div>
                 </div>
-                <div className="flex items-start gap-4">
-                  <div className="p-2.5 rounded-xl bg-orange-50 text-orange-600 shrink-0"><Clock className="w-6 h-6" /></div>
-                  <div><p className="font-bold text-slate-900 text-base">Fast Host Communication</p><p className="text-sm text-slate-600 mt-0.5 leading-relaxed">Abhijith responds directly on WhatsApp and phone within 5 minutes.</p></div>
-                </div>
-                <div className="flex items-start gap-4 pt-2 mt-2 border-t border-slate-100">
-                  <div className="p-2.5 rounded-xl bg-emerald-50 text-emerald-600 shrink-0"><ShieldCheck className="w-6 h-6" /></div>
-                  <div>
-                    <p className="font-bold text-slate-900 text-base flex items-center gap-2">
-                      Modern Home — Entire Private 2nd Floor for Guests
-                      <span className="text-[10px] bg-emerald-100 text-emerald-700 font-black px-2 py-0.5 rounded-full uppercase tracking-wide">Safe Stay</span>
-                    </p>
-                    <p className="text-sm text-slate-600 mt-0.5 leading-relaxed">Abhijith and his family live on the ground floor — guests enjoy the entire 2nd floor privately, with 2 AC rooms and attached bathrooms. You get home warmth without sacrificing privacy.</p>
-                  </div>
+                <div className="flex items-start gap-3.5">
+                  <div className="p-2 rounded-xl bg-orange-50 text-orange-600 shrink-0"><Clock className="w-5 h-5" /></div>
+                  <div><p className="font-bold text-slate-900 text-sm sm:text-base">Fast Direct Host Support</p><p className="text-xs sm:text-sm text-slate-600 mt-0.5">Abhijith replies on WhatsApp or phone in under 5 minutes — zero OTA commission.</p></div>
                 </div>
               </div>
 
-              {/* Arrival Experience */}
+              {/* Compact 3-Step Speedboat Strip */}
               <div id="arrival" className="pb-8 border-b border-slate-200 scroll-mt-24">
-                <span className="text-xs font-extrabold tracking-wider text-orange-600 uppercase bg-orange-50 px-3 py-1 rounded-full border border-orange-200">Unique Selling Point</span>
-                <h2 className="text-2xl font-extrabold text-slate-900 mt-3 mb-4">The Speedboat Experience</h2>
-                <div className="bg-sky-50/70 rounded-3xl p-6 sm:p-8 border border-sky-100 mb-6">
-                  <div className="space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
-                    <p>Zen Homestay is located on the far bank of <strong>Punnamada Lake</strong>, directly across the water from the iconic <strong>Nehru Trophy Boat Race Finishing Point</strong>. You can actually see the finishing point from the homestay!</p>
-                    <p>Your journey begins the moment you board your <strong className="text-sky-950">complimentary private speedboat</strong>. And when it&apos;s time to leave, we drop you right back the same way.</p>
+                <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-3">How Speedboat Arrival Works</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div className="p-4 rounded-2xl border border-slate-200 bg-white shadow-sm flex items-start gap-3">
+                    <span className="w-7 h-7 rounded-lg bg-sky-500 text-white font-black text-xs flex items-center justify-center shrink-0">1</span>
+                    <div><h3 className="font-bold text-slate-900 text-sm">Arrive at Finishing Point</h3><p className="text-xs text-slate-500 mt-0.5">Come by car or cab to Nehru Trophy Finishing Point.</p></div>
                   </div>
-                </div>
-                <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Arrival — Check-in Route</p>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-                  <div className="p-5 rounded-2xl border border-slate-200 bg-white shadow-sm"><div className="w-8 h-8 rounded-xl bg-sky-500 text-white font-black text-xs flex items-center justify-center mb-3">1</div><h3 className="font-bold text-slate-900 text-sm">Arrive at Finishing Point</h3><p className="text-xs text-slate-500 mt-1 leading-relaxed">Come by car or cab to the Nehru Trophy Boat Race Finishing Point in Alleppey — a well-known landmark.</p></div>
-                  <div className="p-5 rounded-2xl border border-orange-200 bg-orange-50/60 shadow-sm"><div className="w-8 h-8 rounded-xl bg-orange-500 text-white font-black text-xs flex items-center justify-center mb-3">2</div><h3 className="font-bold text-slate-900 text-sm">Abhijith Picks You Up</h3><p className="text-xs text-slate-700 mt-1 leading-relaxed font-medium">Your host comes to the finishing point in our private speedboat. Luggage assistance included.</p></div>
-                  <div className="p-5 rounded-2xl border border-slate-200 bg-white shadow-sm"><div className="w-8 h-8 rounded-xl bg-sky-500 text-white font-black text-xs flex items-center justify-center mb-3">3</div><h3 className="font-bold text-slate-900 text-sm">5-Min Lake Crossing</h3><p className="text-xs text-slate-500 mt-1 leading-relaxed">Glide across Punnamada Lake in under 5 minutes — arriving in style right at our lakefront door.</p></div>
-                </div>
-                <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Departure — Check-out Route</p>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  <div className="p-5 rounded-2xl border border-slate-200 bg-white shadow-sm"><div className="w-8 h-8 rounded-xl bg-emerald-500 text-white font-black text-xs flex items-center justify-center mb-3">1</div><h3 className="font-bold text-slate-900 text-sm">Check Out by 11 AM</h3><p className="text-xs text-slate-500 mt-1 leading-relaxed">Checkout is at 11 AM. Flexible timing available on request via WhatsApp.</p></div>
-                  <div className="p-5 rounded-2xl border border-emerald-200 bg-emerald-50/60 shadow-sm"><div className="w-8 h-8 rounded-xl bg-emerald-600 text-white font-black text-xs flex items-center justify-center mb-3">2</div><h3 className="font-bold text-slate-900 text-sm">Speedboat Drop-off</h3><p className="text-xs text-slate-700 mt-1 leading-relaxed font-medium">We drop you back across the lake by speedboat — complimentary, just like the pickup.</p></div>
-                  <div className="p-5 rounded-2xl border border-slate-200 bg-white shadow-sm"><div className="w-8 h-8 rounded-xl bg-emerald-500 text-white font-black text-xs flex items-center justify-center mb-3">3</div><h3 className="font-bold text-slate-900 text-sm">Back at Finishing Point</h3><p className="text-xs text-slate-500 mt-1 leading-relaxed">You&apos;re dropped back at the iconic Nehru Trophy Finishing Point, ready to continue your journey.</p></div>
-                </div>
-                <div className="mt-5 p-3.5 rounded-2xl bg-sky-50/60 border border-sky-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-slate-700">
-                  <div className="flex items-center gap-2">
-                    <span className="font-bold text-sky-800">Complimentary Transfers:</span>
-                    <span>Speedboat pickup (check-in) and drop-off (checkout) are fully included with every stay.</span>
+                  <div className="p-4 rounded-2xl border border-orange-200 bg-orange-50/60 shadow-sm flex items-start gap-3">
+                    <span className="w-7 h-7 rounded-lg bg-orange-500 text-white font-black text-xs flex items-center justify-center shrink-0">2</span>
+                    <div><h3 className="font-bold text-slate-900 text-sm">5-Min Free Speedboat</h3><p className="text-xs text-slate-600 mt-0.5">Abhijith picks you up with luggage help to our dock.</p></div>
                   </div>
-                  <span className="text-slate-500 font-medium text-[11px] sm:text-xs shrink-0">
-                    Additional town trips arranged anytime at ₹300/trip.
-                  </span>
+                  <div className="p-4 rounded-2xl border border-emerald-200 bg-emerald-50/60 shadow-sm flex items-start gap-3">
+                    <span className="w-7 h-7 rounded-lg bg-emerald-600 text-white font-black text-xs flex items-center justify-center shrink-0">3</span>
+                    <div><h3 className="font-bold text-slate-900 text-sm">Free Check-out Drop-off</h3><p className="text-xs text-slate-600 mt-0.5">Returned the same way by 11 AM. Extra town trips: ₹300.</p></div>
+                  </div>
                 </div>
               </div>
 
@@ -296,18 +286,19 @@ export default function Home() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   {[1, 2].map(n => (
                     <div key={n} className="p-6 rounded-3xl border border-slate-200 hover:border-sky-400 transition-all bg-white shadow-sm hover:shadow-md">
-                      <div className="flex items-center gap-2 mb-3"><BedDouble className="w-5 h-5 text-sky-500" /><span className="font-bold text-xs text-slate-500 uppercase tracking-wider">Bedroom {n}</span></div>
+                      <div className="flex items-center justify-between gap-2 mb-3">
+                        <div className="flex items-center gap-2"><BedDouble className="w-5 h-5 text-sky-500" /><span className="font-bold text-xs text-slate-500 uppercase tracking-wider">Bedroom {n}</span></div>
+                        <span className="text-[11px] font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">From ₹3,000/night</span>
+                      </div>
                       <h3 className="font-extrabold text-lg text-slate-900 mb-1">Lake View Premium Room</h3>
                       <p className="text-sm text-slate-600 mb-4 leading-relaxed">Modern, comfortable king bed room with direct panoramic Punnamada Lake views, split air conditioning, and private en-suite bathroom.</p>
                       <div className="text-xs font-bold text-sky-700 bg-sky-50 border border-sky-100 px-3 py-1.5 rounded-xl inline-block">1 King Bed · Extra Mattress on Request · Direct Lake View · AC</div>
                     </div>
                   ))}
                 </div>
-              </div>
-
-              {/* Mobile Booking Widget */}
-              <div id="booking-section" className="lg:hidden my-6 scroll-mt-24">
-                <BookingWidget />
+                <p className="text-xs font-semibold text-slate-600 mt-4">
+                  Book both bedrooms together for the entire private 2nd floor from <strong className="text-slate-900">₹6,000/night</strong> (extra adult above 5 yrs: ₹500/night).
+                </p>
               </div>
 
               {/* Amenities */}
@@ -336,108 +327,52 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Why Book Direct */}
+              {/* Why Book Direct (short 5-row table) */}
               <div className="pb-8 border-b border-slate-200">
-                <span className="text-xs font-extrabold tracking-wider text-emerald-700 uppercase bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">Why Book Direct?</span>
-                <h2 className="text-2xl font-extrabold text-slate-900 mt-3 mb-2">Save 20–25% vs Booking Platforms</h2>
-                <p className="text-sm text-slate-600 mb-6 font-medium">OTA platforms add 15–25% commission on top of the room rate. Booking directly with Abhijith means you pay less and get more.</p>
+                <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-2">Save 20–25% Booking Direct</h2>
+                <p className="text-sm text-slate-600 mb-4 font-medium">Skip OTA commissions — deal directly with host Abhijith.</p>
                 <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
                   <table className="w-full text-sm text-left">
                     <thead>
                       <tr className="bg-slate-900 text-white text-xs">
-                        <th className="px-4 py-3 font-bold rounded-tl-xl">What you get</th>
-                        <th className="px-4 py-3 font-bold text-center"><span className="inline-flex items-center gap-1"><span className="text-sky-400">✦</span> Zen Homestay Direct</span></th>
-                        <th className="px-4 py-3 font-bold text-center text-slate-400 rounded-tr-xl">Airbnb / MakeMyTrip</th>
+                        <th className="px-4 py-3 font-bold rounded-tl-xl">Benefit</th>
+                        <th className="px-4 py-3 font-bold text-center text-sky-300">Zen Direct</th>
+                        <th className="px-4 py-3 font-bold text-center text-slate-400 rounded-tr-xl">Airbnb / MMT</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100">
                       {[
-                        ['Room rate (Direct vs OTA)', 'Direct Host Rate (Zero Commission)', '+15% to 25% Platform Markup'],
-                        ['Platform service fee', '₹0', '₹400–₹800'],
-                        ['Speedboat transfer', '✅ Free (Check-in & Out)', '❌ Not included'],
+                        ['Room rate', 'Direct Host Rate', '+15–25% markup'],
+                        ['Service fee', '₹0', '₹400–₹800'],
+                        ['Speedboat transfer', '✅ Free', '❌ Not included'],
                         ['Kerala breakfast', '✅ Included', '❌ Extra cost'],
-                        ['Host response time', '< 5 mins', '24–48 hrs'],
-                        ['Cancellation flexibility', '✅ Direct negotiation', '⚠️ Platform policy'],
-                        ['Total effective saving', 'Save 20%–25% direct', '—'],
+                        ['Host response', '< 5 mins', '24–48 hrs'],
                       ].map(([feature, direct, ota], i) => (
                         <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50/60'}>
-                          <td className="px-4 py-3 font-medium text-slate-700">{feature}</td>
-                          <td className="px-4 py-3 text-center font-bold text-emerald-700 bg-emerald-50/60">{direct}</td>
-                          <td className="px-4 py-3 text-center text-slate-500">{ota}</td>
+                          <td className="px-4 py-2.5 font-medium text-slate-700">{feature}</td>
+                          <td className="px-4 py-2.5 text-center font-bold text-emerald-700 bg-emerald-50/60">{direct}</td>
+                          <td className="px-4 py-2.5 text-center text-slate-500">{ota}</td>
                         </tr>
                       ))}
                     </tbody>
                   </table>
                 </div>
-                <div className="mt-4 flex items-center gap-2 bg-emerald-50 border border-emerald-200 rounded-2xl px-4 py-3">
-                  <span className="text-emerald-600 text-lg">💸</span>
-                  <p className="text-sm font-bold text-emerald-800">Most guests save <span className="text-emerald-600">20%–25% per stay</span> by booking directly with Abhijith.</p>
-                </div>
-              </div>
-
-
-              {/* How To Book */}
-              <div id="how-to-book" className="pb-8 border-b border-slate-200 scroll-mt-24">
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <span className="text-xs font-extrabold tracking-wider text-orange-600 uppercase bg-orange-50 px-3 py-1 rounded-full border border-orange-200 inline-flex items-center gap-1.5"><Sparkles className="w-3.5 h-3.5" />Simple 4-Step Booking</span>
-                  <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 flex items-center gap-1"><ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />Zero Commission · Direct Host Rates</span>
-                </div>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 mb-2">How to Book Your Room</h2>
-                <p className="text-sm sm:text-base text-slate-600 mb-8 leading-relaxed">Reserve your lakefront stay directly with host Abhijith in under 2 minutes. Enjoy 100% transparent pricing with zero middleman commissions, instant confirmation, and complimentary speedboat transfer.</p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
-                  <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-sky-300 transition-all flex flex-col justify-between group">
-                    <div><div className="flex items-center justify-between mb-4"><div className="w-10 h-10 rounded-2xl bg-sky-500 text-white font-black text-sm flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">01</div><div className="p-2.5 rounded-xl bg-sky-50 text-sky-600"><Calendar className="w-5 h-5" /></div></div><h3 className="font-extrabold text-slate-900 text-base mb-1.5">1. Select Dates &amp; Guests</h3><p className="text-xs sm:text-sm text-slate-600 leading-relaxed">Choose your check-in &amp; check-out dates and guest count using our interactive reservation widget. Select 1 or 2 identical lakefront rooms (flexible setup with extra mattress on request).</p></div>
-                    <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs"><span className="font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">Direct Host Rates</span><a href="#booking-section" className="text-sky-600 font-bold hover:text-sky-700 inline-flex items-center gap-1 hover:underline"><span>Select dates</span><ArrowRight className="w-3.5 h-3.5" /></a></div>
-                  </div>
-                  <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-orange-300 transition-all flex flex-col justify-between group">
-                    <div><div className="flex items-center justify-between mb-4"><div className="w-10 h-10 rounded-2xl bg-orange-500 text-white font-black text-sm flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">02</div><div className="p-2.5 rounded-xl bg-orange-50 text-orange-600"><MessageCircle className="w-5 h-5" /></div></div><h3 className="font-extrabold text-slate-900 text-base mb-1.5">2. Connect Directly with Host</h3><p className="text-xs sm:text-sm text-slate-600 leading-relaxed">Tap <strong>Reserve via WhatsApp</strong> or call host Abhijith at <strong>+91 7012 761 588</strong>. Your requested dates, guests, and calculated direct pricing are pre-filled automatically.</p></div>
-                    <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs"><span className="font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200 flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />Host replies in &lt; 5 mins</span><a href="https://wa.me/917012761588" target="_blank" rel="noreferrer" className="text-orange-600 font-bold hover:text-orange-700 inline-flex items-center gap-1 hover:underline"><span>Chat now</span><ArrowRight className="w-3.5 h-3.5" /></a></div>
-                  </div>
-                  <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-emerald-300 transition-all flex flex-col justify-between group">
-                    <div><div className="flex items-center justify-between mb-4"><div className="w-10 h-10 rounded-2xl bg-emerald-600 text-white font-black text-sm flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">03</div><div className="p-2.5 rounded-xl bg-emerald-50 text-emerald-600"><ShieldCheck className="w-5 h-5" /></div></div><h3 className="font-extrabold text-slate-900 text-base mb-1.5">3. Instant Confirmation &amp; 0% Fee</h3><p className="text-xs sm:text-sm text-slate-600 leading-relaxed">Abhijith checks live availability and confirms your reservation immediately. Enjoy direct host transparent pricing with no OTA markups, service taxes, or hidden extras.</p></div>
-                    <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs"><span className="font-bold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg">Direct Host Guarantee</span><span className="font-bold text-emerald-600">No Hidden Costs</span></div>
-                  </div>
-                  <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md hover:border-sky-300 transition-all flex flex-col justify-between group">
-                    <div><div className="flex items-center justify-between mb-4"><div className="w-10 h-10 rounded-2xl bg-sky-600 text-white font-black text-sm flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">04</div><div className="p-2.5 rounded-xl bg-sky-50 text-sky-600"><Anchor className="w-5 h-5" /></div></div><h3 className="font-extrabold text-slate-900 text-base mb-1.5">4. Free Boat Pickup &amp; Check-In</h3><p className="text-xs sm:text-sm text-slate-600 leading-relaxed">Arrive at the Nehru Trophy Boat Race Finishing Point in Alleppey. Our team meets you with your complimentary private speed boat for a scenic 5-minute transfer right to our docks.</p></div>
-                    <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs"><span className="font-bold text-sky-700 bg-sky-50 px-2.5 py-1 rounded-lg border border-sky-100">Free Speedboat Transfer</span><span className="font-bold text-slate-500">Check-in: 2:00 PM</span></div>
-                  </div>
-                </div>
-
-              </div>
-
-              {/* Backwater Lifestyle */}
-              <div className="pb-8 border-b border-slate-200">
-                <span className="text-xs font-bold tracking-wider text-sky-700 uppercase bg-sky-50 px-3 py-1 rounded-full border border-sky-100">Authentic Kerala Living</span>
-                <h2 className="text-2xl font-extrabold text-slate-900 mt-3 mb-4">Why Guests Choose This Alleppey Homestay</h2>
-                <div className="space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
-                  <p>Finding the right <strong>alleppey homestay</strong> makes all the difference. Zen Homestay sits on Punnamada Lake, directly across the water from the famous <strong>Nehru Trophy Boat Race Finishing Point</strong> — you can see it from your room. The moment you board our complimentary speedboat at the finishing point, you know this is unlike any other stay in Alleppey.</p>
-                  <p>Watch the sun dip below the horizon over Punnamada Lake from your room or balcony. See local fishermen glide past in the early morning fog. Hear the silence of the backwaters and wake up to birdsong and the gentle ripple of the lake.</p>
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
-                  <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm"><Sun className="w-6 h-6 text-orange-500 mb-3" /><h3 className="font-bold text-slate-900 text-sm mb-1">Sunset &amp; Lake Views</h3><p className="text-xs text-slate-600 leading-relaxed">Watch spectacular sunsets over Punnamada Lake from your room — with the finishing point visible across the water.</p></div>
-                  <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm"><Utensils className="w-6 h-6 text-sky-500 mb-3" /><h3 className="font-bold text-slate-900 text-sm mb-1">Authentic Kerala Flavors</h3><p className="text-xs text-slate-600 leading-relaxed">Start your day with morning tea and authentic Kerala breakfast — prepared with love by the host family.</p></div>
-                  <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm"><Compass className="w-6 h-6 text-orange-500 mb-3" /><h3 className="font-bold text-slate-900 text-sm mb-1">Front Row to History</h3><p className="text-xs text-slate-600 leading-relaxed">Directly opposite the world-famous Nehru Trophy Boat Race Finishing Point — a truly iconic location.</p></div>
-                </div>
               </div>
 
               {/* Things to Know */}
               <div className="pb-8 border-b border-slate-200">
-                <h2 className="text-2xl font-extrabold text-slate-900 mb-4">Things to Know</h2>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-xs text-slate-600">
-                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Check-in &amp; Checkout</h3><p className="leading-relaxed font-bold text-slate-900">Check-in: 2:00 PM</p><p className="leading-relaxed font-bold text-slate-900">Checkout: 11:00 AM</p><p className="leading-relaxed text-slate-500 mt-1">Flexible timing available — just ask Abhijith via WhatsApp.</p></div>
-                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Speedboat Pickup &amp; Drop</h3><p className="leading-relaxed font-medium text-emerald-700">Free for check-in &amp; check-out</p><p className="leading-relaxed">One trip each way, complimentary</p><p className="leading-relaxed text-slate-500 mt-1">Extra town trips: <span className="font-bold text-slate-700">₹300/trip</span></p></div>
-                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Ideal Guests</h3><p className="leading-relaxed font-medium">Couples &amp; honeymooners</p><p className="leading-relaxed">Small families welcome</p><p className="leading-relaxed text-slate-500 mt-1">We maintain a peaceful, respectful environment for all guests.</p></div>
+                <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-4">Things to Know</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs text-slate-600">
+                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Check-in &amp; Checkout</h3><p className="leading-relaxed font-bold text-slate-900">Check-in: 2:00 PM</p><p className="leading-relaxed font-bold text-slate-900">Checkout: 11:00 AM</p><p className="leading-relaxed text-slate-500 mt-1">Flexible timing on request.</p></div>
+                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Speedboat Transfer</h3><p className="leading-relaxed font-medium text-emerald-700">Free check-in &amp; check-out</p><p className="leading-relaxed text-slate-500 mt-1">Extra town trips: <span className="font-bold text-slate-700">₹300/trip</span></p></div>
+                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Guest Policy</h3><p className="leading-relaxed font-medium text-slate-800">Couples, families, solo &amp; women&apos;s groups</p><p className="leading-relaxed text-amber-700 font-semibold mt-1">No bachelor or all-male groups.</p></div>
+                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Advance &amp; Refunds</h3><p className="leading-relaxed font-bold text-slate-900">25% advance to confirm</p><p className="leading-relaxed text-emerald-700 font-semibold mt-1">100% refund: 15+ days</p><p className="leading-relaxed text-slate-600">50% refund: 7–14 days</p><Link href="/terms-and-conditions" className="inline-block text-sky-600 font-bold hover:underline mt-1.5">Full policy →</Link></div>
                 </div>
-              </div>
-
-              {/* Premium photo carousel — dark cinematic section */}
-              <div className="border-b border-slate-200 pb-0">
-                <PhotoCarousel images={images.map(({ src, alt, tag }) => ({ src, alt, tag }))} />
               </div>
 
               {/* Google Reviews */}
               <div className="pb-8 border-b border-slate-200">
-                <div className="flex items-center justify-between mb-5">
+                <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-2">
                     <GoogleIcon />
                     <span className="text-lg font-extrabold text-slate-900">Google Reviews</span>
@@ -481,7 +416,7 @@ export default function Home() {
 
             {/* RIGHT COLUMN: Sticky Booking Widget */}
             <div id="booking" className="hidden lg:block lg:col-span-1 h-full scroll-mt-24">
-              <div className="sticky top-24 z-30">
+              <div className="sticky top-20 z-30">
                 <BookingWidget />
               </div>
             </div>
