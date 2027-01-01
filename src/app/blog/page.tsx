@@ -7,15 +7,29 @@ import HomestayPromoCard from '../_components/HomestayPromoCard';
 import SiteFooter from '../_components/SiteFooter';
 
 export const metadata: Metadata = {
-  title: 'Alleppey Travel Blog — Backwater Tips, Guides & Local Insights | Zen Homestay',
-  description: 'Discover Alleppey through our travel blog — the best time to visit, things to do beyond the houseboat, how to reach Alleppey, honeymoon guide, Nehru Trophy Boat Race, and more.',
+  title: 'Alleppey Travel Blog & Backwater Guides | Zen Homestay',
+  description: 'Explore Alleppey backwater guides, best time to visit, things to do beyond houseboats, honeymoon tips, and local insights from Punnamada Lake.',
   keywords: ['alleppey travel blog', 'alleppey travel tips', 'kerala backwater guide', 'alleppey homestay blog', 'punnamada lake guide'],
   alternates: { canonical: 'https://zenhomestay.in/blog' },
   openGraph: {
     title: 'Alleppey Travel Blog | Zen Homestay',
     description: 'Backwater tips, seasonal guides, honeymoon advice, and local insights from a homestay directly on Punnamada Lake.',
     url: 'https://zenhomestay.in/blog',
-    images: [{ url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp', width: 1200, height: 630 }],
+    siteName: 'Zen Homestay Alleppey',
+    locale: 'en_IN',
+    type: 'website',
+    images: [{
+      url: 'https://zenhomestay.in/og-zen-homestay.jpg',
+      width: 1200,
+      height: 630,
+      alt: 'Zen Homestay Alleppey Travel Blog — Punnamada Lake & Kerala Backwaters',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Alleppey Travel Blog | Zen Homestay',
+    description: 'Backwater tips, seasonal guides, honeymoon advice, and local insights from a homestay directly on Punnamada Lake.',
+    images: ['https://zenhomestay.in/og-zen-homestay.jpg'],
   },
 };
 
@@ -47,15 +61,18 @@ const categoryColors: Record<string, string> = {
   'Things To Do': 'bg-orange-50 text-orange-700 border-orange-200',
   'Honeymoon': 'bg-rose-50 text-rose-700 border-rose-200',
   'Events': 'bg-amber-50 text-amber-700 border-amber-200',
+  'Family Travel': 'bg-emerald-50 text-emerald-700 border-emerald-200',
   'Stay & Experience': 'bg-teal-50 text-teal-700 border-teal-200',
 };
 
 export default function BlogPage() {
-  const [featured, ...rest] = [...blogPosts].reverse();
+  const [featured, ...rest] = [...blogPosts].sort(
+    (a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime()
+  );
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 font-sans antialiased">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPageJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPageJsonLd).replace(/</g, '\\u003c') }} />
       {/* Header */}
       <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">

@@ -22,6 +22,20 @@ export const metadata: Metadata = {
     description: "Privacy policy, data protection, and guest confidentiality guidelines for Zen Homestay Alleppey.",
     url: "https://zenhomestay.in/privacy-policy",
     siteName: "Zen Homestay Alleppey",
+    locale: "en_IN",
+    type: "website",
+    images: [{
+      url: "https://zenhomestay.in/og-zen-homestay.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Zen Homestay Alleppey — Privacy Policy",
+    }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | Zen Homestay Alleppey",
+    description: "Privacy policy, data protection, and guest confidentiality guidelines for Zen Homestay Alleppey.",
+    images: ["https://zenhomestay.in/og-zen-homestay.jpg"],
   },
 };
 

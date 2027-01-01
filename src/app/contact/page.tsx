@@ -13,8 +13,8 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Contact Zen Homestay Alleppey | Book Direct with Host Abhijith',
-  description: 'Contact Zen Homestay Alleppey directly — call or WhatsApp host Abhijith at +91 7012 761 588 for availability, rates, and direct booking on Punnamada Lake. Zero commission.',
+  title: 'Contact Zen Homestay Alleppey | Book Direct',
+  description: 'Contact Zen Homestay Alleppey — call or WhatsApp host Abhijith at +91 7012 761 588 for rates and direct booking on Punnamada Lake.',
   keywords: [
     'contact zen homestay alleppey', 'book alleppey homestay direct',
     'alleppey homestay phone number', 'abhijith zen homestay',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     type: 'website',
     images: [{
-      url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp',
+      url: 'https://zenhomestay.in/og-zen-homestay.jpg',
       width: 1200, height: 630,
       alt: 'Zen Homestay Alleppey — Contact Host Abhijith on Punnamada Lake',
     }],
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Contact Zen Homestay Alleppey | Book Direct',
     description: 'Call or WhatsApp host Abhijith at +91 7012 761 588. Lake-view homestay on Punnamada Lake, Alleppey. Zero commission.',
-    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp'],
+    images: ['https://zenhomestay.in/og-zen-homestay.jpg'],
   },
 };
 
@@ -79,7 +79,7 @@ const contactJsonLd = {
         'postalCode': '688006',
         'addressCountry': 'IN',
       },
-      'geo': { '@type': 'GeoCoordinates', 'latitude': 9.502023969622542, 'longitude': 76.35757685613443 },
+      'geo': { '@type': 'GeoCoordinates', 'latitude': 9.5016131229736, 'longitude': 76.35738157806414 },
       'openingHoursSpecification': [
         { '@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], 'opens': '07:00', 'closes': '22:00' },
       ],
@@ -93,7 +93,7 @@ const contactJsonLd = {
 export default function Contact() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 font-sans antialiased selection:bg-orange-100 selection:text-orange-900">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactJsonLd).replace(/</g, '\\u003c') }} />
       
       {/* Modern Luxury Glassmorphic Navigation Header */}
       <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-slate-200/70 shadow-[0_4px_25px_-5px_rgba(0,0,0,0.05)] transition-all w-full">

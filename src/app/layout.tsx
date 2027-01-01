@@ -27,7 +27,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://zenhomestay.in'),
   title: "Homestay in Alleppey | Zen Homestay – Punnamada Lake",
-  description: "Homestay in Alleppey on Punnamada Lake — direct lake views, complimentary speedboat pickup & authentic Kerala breakfast. Book direct with host Abhijith. Zero commission.",
+  description: "Homestay in Alleppey on Punnamada Lake — direct lake views, free speedboat pickup & authentic Kerala breakfast. Book direct with host Abhijith.",
   keywords: [
     "homestay in alleppey",
     "waterfront homestay alleppey",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "Zen Homestay Alleppey",
     images: [
       {
-        url: "https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp",
+        url: "https://zenhomestay.in/og-zen-homestay.jpg",
         width: 1200,
         height: 630,
         alt: "Zen Homestay – Homestay in Alleppey on Punnamada Lake",
@@ -58,18 +58,18 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Homestay in Alleppey | Zen Homestay on Punnamada Lake",
     description: "Top-rated homestay in Alleppey — direct Punnamada Lake views, speedboat pickup & authentic Kerala breakfast. Zero commission booking with host Abhijith.",
-    images: ["/kerala_backwaters_hero_1786702183985.webp"],
-  },
-  alternates: {
-    canonical: "https://zenhomestay.in",
+    images: ["/og-zen-homestay.jpg"],
   },
   icons: {
     icon: [
-      { url: '/favicon.ico' },
-      { url: '/zen-homestay-logo.webp' },
+      { url: '/favicon.ico', sizes: '16x16 32x32 48x48', type: 'image/x-icon' },
+      { url: '/icon-48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
     ],
     shortcut: '/favicon.ico',
-    apple: '/zen-homestay-logo.webp',
+    apple: [
+      { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
+    ],
   },
   verification: {
     google: "WujqYXq12BW06BfB0dpJMO2R1KppwB3JzYDMKk4FXEA",
@@ -82,9 +82,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  // React 19 resource preconnect hints
-  preconnect('https://fonts.googleapis.com');
-  preconnect('https://fonts.gstatic.com', { crossOrigin: 'anonymous' });
+  // React 19 resource preconnect hint (fonts are self-hosted via next/font)
   preconnect('https://maps.googleapis.com');
 
   return (

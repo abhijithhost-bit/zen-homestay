@@ -33,7 +33,8 @@ export async function generateMetadata(
       description: post.description,
       url: `https://zenhomestay.in/blog/${post.slug}`,
       siteName: 'Zen Homestay Alleppey',
-      images: [{ url: `https://zenhomestay.in${post.heroImage}`, width: 1200, height: 630, alt: post.heroImageAlt }],
+      locale: 'en_IN',
+      images: [{ url: 'https://zenhomestay.in/og-zen-homestay.jpg', width: 1200, height: 630, alt: post.heroImageAlt }],
       type: 'article',
       publishedTime: post.publishedDate,
       modifiedTime: post.updatedDate ?? post.publishedDate,
@@ -43,7 +44,7 @@ export async function generateMetadata(
       card: 'summary_large_image',
       title: post.metaTitle,
       description: post.description,
-      images: [`https://zenhomestay.in${post.heroImage}`],
+      images: ['https://zenhomestay.in/og-zen-homestay.jpg'],
     },
   };
 }
@@ -72,12 +73,15 @@ export default async function BlogPostPage(
       url: 'https://zenhomestay.in/about#host',
     },
     publisher: {
-      '@type': 'Organization',
+      '@type': 'LodgingBusiness',
+      '@id': 'https://zenhomestay.in/#lodging',
       name: 'Zen Homestay',
       url: 'https://zenhomestay.in',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://zenhomestay.in/zen-homestay-logo.webp',
+        url: 'https://zenhomestay.in/icon-512.png',
+        width: 512,
+        height: 512,
       },
     },
     mainEntityOfPage: {
@@ -129,16 +133,16 @@ export default async function BlogPostPage(
       {/* JSON-LD */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c') }}
       />
       {faqJsonLd && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
         />
       )}
 

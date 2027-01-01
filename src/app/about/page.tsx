@@ -21,9 +21,9 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'About Zen Homestay Alleppey | Meet Host Abhijith on Punnamada Lake',
+  title: 'About Zen Homestay Alleppey | Meet Host Abhijith',
   description:
-    'Meet Abhijith, your host at Zen Homestay on Punnamada Lake, Alleppey. Learn about our family-run waterfront stay, 5-min speedboat arrival, and 0% commission direct booking.',
+    'Meet Abhijith, your host at Zen Homestay on Punnamada Lake, Alleppey. Family-run waterfront stay with free speedboat pickup and 0% commission.',
   keywords: [
     'about zen homestay alleppey',
     'zen homestay host abhijith',
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp',
+        url: 'https://zenhomestay.in/og-zen-homestay.jpg',
         width: 1200,
         height: 630,
         alt: 'Zen Homestay on Punnamada Lake, Alleppey — Hosted by Abhijith',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: 'About Zen Homestay Alleppey | Meet Host Abhijith',
     description:
       'Family-run waterfront homestay on Punnamada Lake, Alleppey. Complimentary speedboat pickup, Kerala breakfast & direct host rates.',
-    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp'],
+    images: ['https://zenhomestay.in/og-zen-homestay.jpg'],
   },
 };
 

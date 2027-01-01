@@ -12,7 +12,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Terms & Conditions | Zen Homestay Alleppey",
-  description: "Terms and conditions, guest eligibility, property rules, cancellation & refund policy, and speedboat transfer details for Zen Homestay on Punnamada Lake, Alleppey.",
+  description: "Terms, guest eligibility, property rules, cancellation policy, and speedboat transfer details for Zen Homestay on Punnamada Lake, Alleppey.",
   alternates: {
     canonical: "https://zenhomestay.in/terms-and-conditions",
   },
@@ -21,6 +21,20 @@ export const metadata: Metadata = {
     description: "Terms and conditions, guest rules, cancellation policy, and speedboat transfer details for Zen Homestay Alleppey.",
     url: "https://zenhomestay.in/terms-and-conditions",
     siteName: "Zen Homestay Alleppey",
+    locale: "en_IN",
+    type: "website",
+    images: [{
+      url: "https://zenhomestay.in/og-zen-homestay.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Zen Homestay Alleppey — Terms & Conditions",
+    }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms & Conditions | Zen Homestay Alleppey",
+    description: "Terms and conditions, guest rules, cancellation policy, and speedboat transfer details for Zen Homestay Alleppey.",
+    images: ["https://zenhomestay.in/og-zen-homestay.jpg"],
   },
 };
 

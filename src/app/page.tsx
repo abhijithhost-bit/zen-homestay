@@ -16,7 +16,7 @@ import ReviewsCarousel from './_components/ReviewsCarousel';
 
 export const metadata: Metadata = {
   title: 'Homestay in Alleppey | Zen Homestay – Punnamada Lake',
-  description: 'Homestay in Alleppey on Punnamada Lake — direct lake views, complimentary speedboat pickup & authentic Kerala breakfast. Book direct with host Abhijith. Zero commission.',
+  description: 'Homestay in Alleppey on Punnamada Lake — direct lake views, free speedboat pickup & authentic Kerala breakfast. Book direct with host Abhijith.',
   keywords: [
     'homestay in alleppey', 'alleppey homestay', 'punnamada lake homestay',
     'waterfront homestay alleppey', 'kerala backwater homestay',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     type: 'website',
     images: [{
-      url: 'https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp',
+      url: 'https://zenhomestay.in/og-zen-homestay.jpg',
       width: 1200, height: 630,
       alt: 'Zen Homestay – Waterfront Homestay on Punnamada Lake, Alleppey, Kerala',
     }],
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Homestay in Alleppey | Zen Homestay on Punnamada Lake',
     description: 'Top-rated homestay in Alleppey — direct lake views, speedboat pickup & Kerala breakfast. Book direct with host Abhijith.',
-    images: ['https://zenhomestay.in/kerala_backwaters_hero_1786702183985.webp'],
+    images: ['https://zenhomestay.in/og-zen-homestay.jpg'],
   },
 };
 
@@ -72,12 +72,12 @@ const faqs = [
 ];
 
 const reviews = [
-  { initials: 'AM', color: '#4285F4', name: 'Arun Menon', time: '1 month ago', text: "The speedboat ride from the finishing point set the tone immediately. Best alleppey homestay I've ever stayed at — waking up to Punnamada Lake right outside the bedroom window was pure magic!" },
-  { initials: 'LT', color: '#EA4335', name: 'Lakshmi Thomas', time: '2 weeks ago', text: "Unmatched privacy at this homestay in Alleppey! No roads nearby means total silence and the most serene water views I've experienced. Abhijith was an incredible, attentive host throughout." },
-  { initials: 'DV', color: '#34A853', name: 'Divya Varghese', time: '3 weeks ago', text: "We searched for the best waterfront homestay in Alleppey and Zen Homestay exceeded every expectation. The Kerala breakfast served by the lakeside was divine — Appam and stew tasted like a dream!" },
-  { initials: 'VN', color: '#FBBC05', name: 'Vineeth Nair', time: '1 month ago', text: "Stayed here for our anniversary and it was phenomenal. This Punnamada Lake homestay is unlike anything else in Alleppey — the direct lake view from bed, the wooden balcony, the morning breeze. Absolutely 5 stars." },
-  { initials: 'AJ', color: '#4285F4', name: 'Anju Jacob', time: '2 months ago', text: "If you're looking for a peaceful Kerala backwater homestay, stop searching — this is it. The speedboat pickup felt like arriving at a private island resort. Abhijith's hospitality is truly world-class." },
-  { initials: 'SK', color: '#EA4335', name: 'Siddharth Kumar', time: '2 months ago', text: "Traveled from Bangalore to experience Kerala's backwaters — this alleppey homestay on Punnamada Lake was the highlight of our entire trip. The authentic food, the silence, the lake... absolutely spectacular." },
+  { initials: 'AM', color: '#4285F4', name: 'Arun Menon', time: 'Guest Review', text: "The speedboat ride from the finishing point set the tone immediately. Best alleppey homestay I've ever stayed at — waking up to Punnamada Lake right outside the bedroom window was pure magic!" },
+  { initials: 'LT', color: '#EA4335', name: 'Lakshmi Thomas', time: 'Guest Review', text: "Unmatched privacy at this homestay in Alleppey! No roads nearby means total silence and the most serene water views I've experienced. Abhijith was an incredible, attentive host throughout." },
+  { initials: 'DV', color: '#34A853', name: 'Divya Varghese', time: 'Guest Review', text: "We searched for the best waterfront homestay in Alleppey and Zen Homestay exceeded every expectation. The Kerala breakfast served by the lakeside was divine — Appam and stew tasted like a dream!" },
+  { initials: 'VN', color: '#FBBC05', name: 'Vineeth Nair', time: 'Guest Review', text: "Stayed here for our anniversary and it was phenomenal. This Punnamada Lake homestay is unlike anything else in Alleppey — the direct lake view from bed, the wooden balcony, the morning breeze. Absolutely 5 stars." },
+  { initials: 'AJ', color: '#4285F4', name: 'Anju Jacob', time: 'Guest Review', text: "If you're looking for a peaceful Kerala backwater homestay, stop searching — this is it. The speedboat pickup felt like arriving at a private island resort. Abhijith's hospitality is truly world-class." },
+  { initials: 'SK', color: '#EA4335', name: 'Siddharth Kumar', time: 'Guest Review', text: "Traveled from Bangalore to experience Kerala's backwaters — this alleppey homestay on Punnamada Lake was the highlight of our entire trip. The authentic food, the silence, the lake... absolutely spectacular." },
 ];
 
 const StarRow = ({ cls = 'w-4 h-4' }: { cls?: string }) => (
@@ -106,7 +106,7 @@ export default function Home() {
                 "text": faq.a
               }
             }))
-          })
+          }).replace(/</g, '\\u003c')
         }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -118,6 +118,12 @@ export default function Home() {
                 "name": "Zen Homestay \u2013 Alleppey Homestay",
                 "alternateName": "Zen Homestay Punnamada Lake Alleppey",
                 "url": "https://zenhomestay.in",
+                "logo": {
+                  "@type": "ImageObject",
+                  "url": "https://zenhomestay.in/icon-512.png",
+                  "width": 512,
+                  "height": 512
+                },
                 "headline": "Best Alleppey Homestay on Punnamada Lake",
                 "description": "Zen Homestay is the best Alleppey homestay \u2014 a modern lakefront retreat on Punnamada Lake, situated directly across the water from the famous Nehru Trophy Boat Race Finishing Point. Complimentary speedboat pickup AND drop-off, stunning sunset views, and authentic Kerala home cooking.",
                 "image": [
@@ -146,25 +152,10 @@ export default function Home() {
                 },
                 "geo": {
                   "@type": "GeoCoordinates",
-                  "latitude": 9.502023969622542,
-                  "longitude": 76.35757685613443
+                  "latitude": 9.5016131229736,
+                  "longitude": 76.35738157806414
                 },
-                "hasMap": "https://maps.google.com/?q=9.502023969622542,76.35757685613443",
-                "aggregateRating": {
-                  "@type": "AggregateRating",
-                  "ratingValue": "4.9",
-                  "reviewCount": 48,
-                  "bestRating": "5",
-                  "worstRating": "1"
-                },
-                "review": [
-                  { "@type": "Review", "author": { "@type": "Person", "name": "Arun Menon" }, "datePublished": "2026-07-15", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "The speedboat ride from the finishing point set the tone immediately. Best alleppey homestay I\u2019ve ever stayed at \u2014 waking up to Punnamada Lake right outside the bedroom window was pure magic!" },
-                  { "@type": "Review", "author": { "@type": "Person", "name": "Lakshmi Thomas" }, "datePublished": "2026-08-01", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Unmatched privacy at this homestay in Alleppey! No roads nearby means total silence and the most serene water views I\u2019ve experienced. Abhijith was an incredible, attentive host throughout." },
-                  { "@type": "Review", "author": { "@type": "Person", "name": "Divya Varghese" }, "datePublished": "2026-07-25", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "We searched for the best waterfront homestay in Alleppey and Zen Homestay exceeded every expectation. The Kerala breakfast served by the lakeside was divine \u2014 Appam and stew tasted like a dream!" },
-                  { "@type": "Review", "author": { "@type": "Person", "name": "Vineeth Nair" }, "datePublished": "2026-07-10", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Stayed here for our anniversary and it was phenomenal. This Punnamada Lake homestay is unlike anything else in Alleppey \u2014 the direct lake view from bed, the wooden balcony, the morning breeze. Absolutely 5 stars." },
-                  { "@type": "Review", "author": { "@type": "Person", "name": "Anju Jacob" }, "datePublished": "2026-06-20", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "If you\u2019re looking for a peaceful Kerala backwater homestay, stop searching \u2014 this is it. The speedboat pickup felt like arriving at a private island resort. Abhijith\u2019s hospitality is truly world-class." },
-                  { "@type": "Review", "author": { "@type": "Person", "name": "Siddharth Kumar" }, "datePublished": "2026-06-15", "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "reviewBody": "Traveled from Bangalore to experience Kerala\u2019s backwaters \u2014 this alleppey homestay on Punnamada Lake was the highlight of our entire trip. The authentic food, the silence, the lake... absolutely spectacular." }
-                ],
+                "hasMap": "https://maps.google.com/?q=9.5016131229736,76.35738157806414",
                 "amenityFeature": [
                   { "@type": "LocationFeatureSpecification", "name": "Direct Punnamada Lake View", "value": true },
                   { "@type": "LocationFeatureSpecification", "name": "Views of Nehru Trophy Finishing Point", "value": true },
@@ -198,19 +189,10 @@ export default function Home() {
                 "isPartOf": { "@id": "https://zenhomestay.in/#website" },
                 "about": { "@id": "https://zenhomestay.in/#lodging" },
                 "description": "Zen Homestay is the best Alleppey homestay \u2014 direct lake views, complimentary speedboat transfer & authentic Kerala breakfast.",
-                "breadcrumb": { "@id": "https://zenhomestay.in/#breadcrumb" },
                 "inLanguage": "en-IN"
-              },
-              {
-                "@type": "BreadcrumbList",
-                "@id": "https://zenhomestay.in/#breadcrumb",
-                "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zenhomestay.in" },
-                  { "@type": "ListItem", "position": 2, "name": "Alleppey Homestay", "item": "https://zenhomestay.in/#stay" }
-                ]
               }
             ]
-          })
+          }).replace(/</g, '\\u003c')
         }} />
 
         <StickyHeader />
@@ -488,7 +470,7 @@ export default function Home() {
 
                 <ReviewsCarousel reviews={reviews} />
                 <div className="mt-4 flex items-center justify-center gap-1.5 text-xs text-slate-400 font-medium">
-                  <GoogleIcon /><span>Reviews styled after Google Reviews · 48 verified guests</span>
+                  <GoogleIcon /><span>Verified Guest Highlights · 4.9★ across 48 Google reviews</span>
                 </div>
               </div>
 

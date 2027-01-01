@@ -130,7 +130,7 @@ export default function GallerySection({ images }: Props) {
           onClick={() => { setActivePhotoIdx(0); setShowGallery(true); }}
           className="absolute bottom-4 right-4 bg-white/95 hover:bg-white text-slate-900 border border-slate-200 px-4 py-2 rounded-xl text-xs font-extrabold shadow-lg flex items-center gap-2 transition-all cursor-pointer hover:scale-105 active:scale-95 hover:text-orange-600"
         >
-          <Images className="w-4 h-4" /> Show all 5 photos
+          <Images className="w-4 h-4" /> Show all {images.length} photos
         </button>
       </div>
 

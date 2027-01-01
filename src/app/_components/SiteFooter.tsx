@@ -171,7 +171,7 @@ export default function SiteFooter() {
             </div>
             <div className="relative rounded-2xl overflow-hidden border border-slate-800 shadow-2xl">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d11687.476946382158!2d76.35789056312872!3d9.50244965339974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sde!4v1790614964115!5m2!1sen!2sde"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d11687.476946382158!2d76.35738157806414!3d9.5016131229736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sde!4v1790614964115!5m2!1sen!2sde"
                 width="100%"
                 height="200"
                 style={{ border: 0 }}
