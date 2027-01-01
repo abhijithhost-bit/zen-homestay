@@ -2,6 +2,7 @@
 
 import { Star, MessageCircle, Phone, Calendar, Minus, Plus, Home, BedDouble } from 'lucide-react';
 import { useBooking } from './BookingProvider';
+import { PRICING, formatINR } from '@/lib/pricing';
 
 export default function BookingWidget() {
   const {
@@ -269,7 +270,7 @@ export default function BookingWidget() {
             ) : (
               <>
                 <span className="text-sky-700 font-semibold">
-                  Extra guest · ₹500/nt <span className="text-[10px] font-normal text-sky-500">({extraPersonFeePerNight / 500})</span>
+                  Extra guest · {formatINR(PRICING.extraAdultNight)}/nt <span className="text-[10px] font-normal text-sky-500">({extraPersonFeePerNight / PRICING.extraAdultNight})</span>
                 </span>
                 <span className="font-black text-orange-600">+₹{extraPersonFeeTotal.toLocaleString('en-IN')}</span>
               </>

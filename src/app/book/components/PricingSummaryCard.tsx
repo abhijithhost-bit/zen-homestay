@@ -5,6 +5,7 @@ import { Star, Anchor, Coffee, ShieldCheck, Waves } from 'lucide-react';
 import type { BookingParams, PaymentOption } from '../lib/bookingTypes';
 import { TIERS_CONFIG, computePriceBreakdown, formatINR } from '../lib/pricingUtils';
 import type { DayAvailability } from '@/lib/supabase';
+import { PRICING } from '@/lib/pricing';
 
 interface PricingSummaryCardProps {
   params: BookingParams;
@@ -90,7 +91,7 @@ export default function PricingSummaryCard({
           <div className="flex items-center justify-between text-slate-600 font-semibold pt-1">
             <div>
               <span>
-                Extra guests ({breakdown.extraGuests} × ₹500 × {breakdown.nights}n)
+                Extra guests ({breakdown.extraGuests} × {formatINR(PRICING.extraAdultNight)} × {breakdown.nights}n)
               </span>
               <span className="text-[10px] text-slate-400 block font-normal">
                 Above standard 2 adults per room

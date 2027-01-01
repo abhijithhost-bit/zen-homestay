@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Anchor, Coffee, ShieldCheck, Award, MessageCircle, Calendar } from 'lucide-react';
+import { PRICING, formatINR } from '@/lib/pricing';
 
 /**
  * HomestayPromoCard — shared component shown on all secondary pages.
@@ -33,7 +34,7 @@ export default function HomestayPromoCard() {
               <Award className="w-3 h-3 text-orange-500" /> Direct Host · 4.9★
             </span>
             <span className="inline-flex items-center text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
-              From ₹3,000/night
+              From {formatINR(PRICING.room1Night)}/night
             </span>
           </div>
           <p className="text-sm text-slate-600 font-medium leading-relaxed">

@@ -4,6 +4,7 @@ import { createContext, useContext, useState, useEffect, useCallback, useMemo, u
 import { Star } from 'lucide-react';
 import CalendarModal from './CalendarModal';
 import { supabase, isSupabaseConfigured, DayAvailability } from '@/lib/supabase';
+import { PRICING } from '@/lib/pricing';
 
 // --- Tier Definitions --------------------------------------------------------
 
@@ -31,7 +32,7 @@ export const TIERS: Record<string, TierInfo> = {
     description: 'Direct Punnamada Lake view · Attached bathroom · King bed',
     maxGuests: 3,
     rooms: 1,
-    basePrice: 3000,
+    basePrice: PRICING.room1Night,
   },
   'whole-floor': {
     id: 'whole-floor',
@@ -41,7 +42,7 @@ export const TIERS: Record<string, TierInfo> = {
     description: 'Both Lakefront Bedrooms · 2 King beds · Exclusive private floor',
     maxGuests: 6,
     rooms: 2,
-    basePrice: 6000,
+    basePrice: PRICING.wholeFloorNight,
   },
   // Legacy aliases for total backward compatibility
   'lakefront-room-1': {
@@ -52,7 +53,7 @@ export const TIERS: Record<string, TierInfo> = {
     description: 'Direct Punnamada Lake view · Attached bathroom · King bed',
     maxGuests: 3,
     rooms: 1,
-    basePrice: 3000,
+    basePrice: PRICING.room1Night,
   },
   'lakefront-room-2': {
     id: '1-room',
@@ -62,7 +63,7 @@ export const TIERS: Record<string, TierInfo> = {
     description: 'Direct Punnamada Lake view · Attached bathroom · King bed',
     maxGuests: 3,
     rooms: 1,
-    basePrice: 3000,
+    basePrice: PRICING.room1Night,
   },
 };
 
@@ -70,9 +71,9 @@ export const TIERS: Record<string, TierInfo> = {
 // 4 persons total per room (adults + kids), 2 kids max per room
 const TOTAL_CAP_PER_ROOM = 4;
 const MAX_KIDS_PER_ROOM = 2;
-// Extra adult charge: 2 adults included in base rate; ₹500/night for each additional adult (above 5 yrs)
+// Extra adult charge: 2 adults included in base rate; per extra adult (above 5 yrs)
 const BASE_ADULTS_PER_ROOM = 2;
-const EXTRA_PERSON_CHARGE = 500; // ₹ per extra adult per night
+const EXTRA_PERSON_CHARGE = PRICING.extraAdultNight; // ₹ per extra adult per night
 
 // --- Context Types -----------------------------------------------------------
 
@@ -476,7 +477,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   // 5. Dynamic Pricing Calculation from RPC rates
   const totalPrice = useMemo(() => {
     if (!hasSelectedDates) return 0;
-    // Extra person charge: ₹1,000 per night per adult above the base (2 per room)
+    // Extra person charge per night per adult above the base (2 per room)
     const extraGuests = Math.max(0, guests - rooms * BASE_ADULTS_PER_ROOM);
     const extraFeePerNight = extraGuests * EXTRA_PERSON_CHARGE;
 

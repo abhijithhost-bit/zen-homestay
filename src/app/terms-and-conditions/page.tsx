@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import SiteFooter from '../_components/SiteFooter';
 import Image from 'next/image';
+import { PRICING, formatINR } from '@/lib/pricing';
 import {
   ShieldCheck,
   Clock,
@@ -125,7 +126,7 @@ export default function Terms() {
                 <strong>Complimentary 1-Time Transfer:</strong> Free speed boat pickup upon check-in (from Nehru Trophy Finishing Point to the homestay) and free drop-off upon checkout (from homestay back to the Finishing Point) is included with your stay.
               </li>
               <li>
-                <strong>Additional Town Trips:</strong> If you need extra speedboat trips to town during your stay — for shopping or dining — these are available at <strong>₹300 per trip</strong>. Please note this covers town transfers only and does not include sightseeing or leisure cruises.
+                <strong>Additional Town Trips:</strong> If you need extra speedboat trips to town during your stay — for shopping or dining — these are available at <strong>{formatINR(PRICING.extraBoatTrip)} per trip</strong>. Please note this covers town transfers only and does not include sightseeing or leisure cruises.
               </li>
               <li>
                 <strong>Notice for Coordination:</strong> Please inform our on-site team or host at least 30 minutes in advance if you require boat transfers to town so the boat and pilot can be prepared.

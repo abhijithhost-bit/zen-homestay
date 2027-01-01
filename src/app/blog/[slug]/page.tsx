@@ -6,6 +6,7 @@ import { getPostBySlug, getAllSlugs, getRelatedPosts } from '../_data/posts';
 import { Clock, ArrowRight, MessageCircle, Phone, ChevronLeft, BookOpen } from 'lucide-react';
 import HomestayPromoCard from '../../_components/HomestayPromoCard';
 import SiteFooter from '../../_components/SiteFooter';
+import { PRICING, formatINR } from '@/lib/pricing';
 
 // ─── Static Generation ────────────────────────────────────────────────────────
 
@@ -223,7 +224,7 @@ export default async function BlogPostPage(
             <div className="lg:hidden mb-8 rounded-2xl border border-emerald-200 bg-white p-4 shadow-sm flex items-center justify-between gap-3">
               <div className="min-w-0">
                 <p className="text-xs font-extrabold text-slate-900 leading-tight">
-                  Zen Homestay · <span className="text-emerald-700">From ₹3,000/night</span>
+                  Zen Homestay · <span className="text-emerald-700">From {formatINR(PRICING.room1Night)}/night</span>
                 </p>
                 <p className="text-[11px] text-slate-500 font-medium mt-0.5 truncate">
                   Free speedboat &amp; breakfast · 4.9★ on Punnamada Lake
@@ -321,7 +322,7 @@ export default async function BlogPostPage(
                 </div>
                 <h3 className="font-extrabold text-slate-900 text-base mb-1">Stay on Punnamada Lake</h3>
                 <p className="text-slate-500 text-xs leading-relaxed mb-4">
-                  Direct lake views · Speedboat pickup · Kerala breakfast · ₹3,000/night
+                  Direct lake views · Speedboat pickup · Kerala breakfast · {formatINR(PRICING.room1Night)}/night
                 </p>
                 <a
                   href={`https://wa.me/917012761588?text=${encodeURIComponent(post.cta.whatsappText)}`}

@@ -1,5 +1,6 @@
 import type { BookingParams, BookingTierKey, TierConfig, SpeedboatPackageKey, KayakPackageKey } from './bookingTypes';
 import type { DayAvailability } from '@/lib/supabase';
+import { PRICING } from '@/lib/pricing';
 
 export const TIERS_CONFIG: Record<BookingTierKey, TierConfig> = {
   '1-room': {
@@ -10,7 +11,7 @@ export const TIERS_CONFIG: Record<BookingTierKey, TierConfig> = {
     description: 'Direct Punnamada Lake view · Attached bathroom · King bed',
     maxGuests: 3,
     rooms: 1,
-    basePrice: 3000,
+    basePrice: PRICING.room1Night,
     image: '/kerala_lakeview_bedroom.webp',
   },
   'whole-floor': {
@@ -21,13 +22,13 @@ export const TIERS_CONFIG: Record<BookingTierKey, TierConfig> = {
     description: 'Both Lakefront Bedrooms · 2 King beds · Exclusive private floor',
     maxGuests: 6,
     rooms: 2,
-    basePrice: 6000,
+    basePrice: PRICING.wholeFloorNight,
     image: '/kerala_heritage_room_1786702263227.webp',
   },
 };
 
 export const BASE_ADULTS_PER_ROOM = 2;
-export const EXTRA_PERSON_CHARGE = 500; // ₹ per extra adult per night
+export const EXTRA_PERSON_CHARGE = PRICING.extraAdultNight; // ₹ per extra adult per night
 
 export interface SpeedboatPackageInfo {
   id: SpeedboatPackageKey;

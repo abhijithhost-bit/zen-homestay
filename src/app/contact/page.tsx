@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import HomestayPromoCard from '../_components/HomestayPromoCard';
 import SiteFooter from '../_components/SiteFooter';
+import { PRICE_RANGE_TEXT } from '@/lib/pricing';
 import { 
   MessageCircle, 
   Phone, 
@@ -70,7 +71,7 @@ const contactJsonLd = {
       'url': 'https://zenhomestay.in',
       'telephone': '+91-7012-761-588',
       'email': 'hello@zenhomestay.in',
-      'priceRange': '₹3,000 - ₹6,000',
+      'priceRange': PRICE_RANGE_TEXT,
       'address': {
         '@type': 'PostalAddress',
         'streetAddress': 'Near Nehru Trophy Boat Race Finishing Point, Punnamada Lake',
