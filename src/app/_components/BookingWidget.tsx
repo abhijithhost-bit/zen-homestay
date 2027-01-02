@@ -12,7 +12,7 @@ export default function BookingWidget() {
     room1NightlyRate, wholeFloorNightlyRate,
     extraPersonFeePerNight, extraPersonFeeTotal,
     formattedCheckIn, formattedCheckOut, whatsappBookingUrl,
-    handleGuestChange, handleKidsChange, applyPreset,
+    handleGuestChange, handleKidsChange,
     setActiveDateStep, setShowCalendar,
     availabilityLoading,
     isCurrentSelectionAvailable,
@@ -95,7 +95,7 @@ export default function BookingWidget() {
                     <span className="text-[9.5px] font-bold text-rose-700 bg-rose-50 px-1.5 py-0.5 rounded border border-rose-200">Sold Out</span>
                   )}
                 </div>
-                <p className="text-[10.5px] text-slate-500 mt-0.5 truncate">Direct lake view · Extra bed on request</p>
+                <p className="text-[10.5px] text-slate-500 mt-0.5 truncate">Lake view · Extra bed available</p>
               </div>
             </div>
             <span suppressHydrationWarning className="text-[13px] font-black text-slate-900 shrink-0 pl-2">
@@ -127,7 +127,7 @@ export default function BookingWidget() {
                     <span className="text-[9.5px] font-bold text-rose-700 bg-rose-50 px-1.5 py-0.5 rounded border border-rose-200">Sold Out</span>
                   )}
                 </div>
-                <p className="text-[10.5px] text-slate-500 mt-0.5 truncate">Both lakefront rooms · Private 2nd floor</p>
+                <p className="text-[10.5px] text-slate-500 mt-0.5 truncate">Both rooms · Private 2nd floor</p>
               </div>
             </div>
             <span suppressHydrationWarning className="text-[13px] font-black text-slate-900 shrink-0 pl-2">
@@ -162,45 +162,17 @@ export default function BookingWidget() {
           >
             <div className="flex items-center justify-between mb-0.5 pointer-events-none">
               <span className="font-extrabold uppercase text-[9.5px] text-slate-500 tracking-wider">Checkout</span>
-              {hasSelectedDates && (
+              {hasSelectedDates ? (
                 <span suppressHydrationWarning className="text-[9.5px] font-black text-orange-600 bg-orange-50 px-1.5 py-0.5 rounded border border-orange-200">
                   {nights}N
                 </span>
+              ) : (
+                <Calendar className="w-3.5 h-3.5 text-sky-600 group-hover:scale-110 transition-transform" />
               )}
             </div>
             <div suppressHydrationWarning className="text-slate-900 font-black text-xs sm:text-[13px] truncate pointer-events-none">{formattedCheckOut || 'Select Date'}</div>
             <span className="text-[9.5px] text-slate-400 font-semibold block pointer-events-none">11:00 AM</span>
           </button>
-        </div>
-
-        {/* Quick Stay Presets & Calendar Trigger */}
-        <div className="px-2.5 py-2 bg-slate-50/80 flex items-center justify-between gap-1.5 text-[11px] font-bold">
-          <span className="text-[9.5px] font-extrabold uppercase text-slate-400 shrink-0">Stay:</span>
-          <div className="flex items-center gap-1.5 flex-wrap justify-end">
-            {[1, 2, 3].map(n => (
-              <button
-                key={n}
-                type="button"
-                aria-label={`${n} ${n === 1 ? 'Night' : 'Nights'}`}
-                onClick={() => applyPreset(n, 0)}
-                className={`px-2.5 sm:px-2 py-1.5 sm:py-0.5 rounded-lg border transition-all cursor-pointer touch-manipulation whitespace-nowrap ${
-                  nights === n 
-                    ? 'bg-orange-500 text-white border-orange-500 shadow-sm font-extrabold' 
-                    : 'bg-white text-slate-700 border-slate-200 hover:bg-orange-50'
-                }`}
-              >
-                {n}N
-              </button>
-            ))}
-            <button
-              type="button"
-              onClick={() => { setActiveDateStep('checkIn'); setShowCalendar(true); }}
-              className="px-2.5 sm:px-2 py-1.5 sm:py-0.5 rounded-lg bg-sky-50 text-sky-700 border border-sky-200 font-extrabold hover:bg-sky-100 transition-all cursor-pointer touch-manipulation inline-flex items-center gap-1 whitespace-nowrap"
-            >
-              <Calendar className="w-3 h-3 shrink-0" />
-              <span>Calendar</span>
-            </button>
-          </div>
         </div>
 
         {/* Compact Side-by-Side Guests & Children Row */}
@@ -310,7 +282,7 @@ export default function BookingWidget() {
           Free speedboat · Kerala breakfast · Replies in &lt; 5 mins
         </p>
         <p className="text-[10.5px] text-emerald-700 font-bold">
-          25% advance · 100% refund 15+ days prior
+          25% advance · Balance at check-in · 100% refund 15+ days
         </p>
       </div>
 

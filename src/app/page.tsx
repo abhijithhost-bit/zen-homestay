@@ -63,7 +63,7 @@ const images = [
 ];
 
 const faqs = [
-  { q: "What makes Zen Homestay the best alleppey homestay?", a: "Zen Homestay is located on Punnamada Lake — directly across the water from the iconic Nehru Trophy Boat Race Finishing Point, which you can actually see from the homestay. Guests enjoy direct lake views, stunning sunsets over the water, complimentary speedboat pickup AND drop-off, authentic home-cooked Kerala cuisine, and personalized host care from Abhijith — all at direct-host rates with no booking commissions." },
+  { q: "What makes Zen Homestay the best Alleppey homestay?", a: "Zen Homestay is located on Punnamada Lake — directly across the water from the iconic Nehru Trophy Boat Race Finishing Point, which you can actually see from the homestay. Guests enjoy direct lake views, stunning sunsets over the water, complimentary speedboat pickup AND drop-off, authentic home-cooked Kerala cuisine, and personalized host care from Abhijith — all at direct-host rates with no booking commissions." },
   { q: "How does the complimentary speedboat pickup and drop-off work?", a: `When you arrive in Alleppey, simply head to the Nehru Trophy Boat Race Finishing Point. Host Abhijith greets you there and brings you across Punnamada Lake by private speedboat in about 5 minutes — your complimentary check-in transfer. When you check out, we drop you back to the finishing point by speedboat as well, also complimentary. Please note: the complimentary speedboat is for check-in pickup and check-out drop-off only (one trip each way). If you would like additional trips to town during your stay — for shopping, dining, or sightseeing — these are available at ${formatINR(PRICING.extraBoatTrip)} per trip.` },
   { q: "Can I see the Nehru Trophy Boat Race Finishing Point from the homestay?", a: "Yes! Zen Homestay is situated directly opposite the famous Nehru Trophy Boat Race Finishing Point on the other side of Punnamada Lake. You can see the finishing point from the homestay, and during the boat race season it is a front-row view of all the action from across the water." },
   { q: "What meals are included with the stay?", a: "Every booking includes a freshly prepared, authentic Kerala morning breakfast featuring classic favorites like hot Appam with stew, Puttu, fresh tropical fruits, and freshly brewed local tea or coffee. Morning tea is also included as part of your stay." },
@@ -272,7 +272,7 @@ export default function Home() {
                   </div>
                   <div className="p-4 rounded-2xl border border-emerald-200 bg-emerald-50/60 shadow-sm flex items-start gap-3">
                     <span className="w-7 h-7 rounded-lg bg-emerald-600 text-white font-black text-xs flex items-center justify-center shrink-0">3</span>
-                    <div><h3 className="font-bold text-slate-900 text-sm">Free Check-out Drop-off</h3><p className="text-xs text-slate-600 mt-0.5">Returned the same way by 11 AM. Extra town trips: {formatINR(PRICING.extraBoatTrip)}.</p></div>
+                    <div><h3 className="font-bold text-slate-900 text-sm">Free Checkout Drop-off</h3><p className="text-xs text-slate-600 mt-0.5">Returned the same way by 11&nbsp;AM. Extra town trips: {formatINR(PRICING.extraBoatTrip)}.</p></div>
                   </div>
                 </div>
               </div>
@@ -293,7 +293,7 @@ export default function Home() {
                       </div>
                       <h3 className="font-extrabold text-lg text-slate-900 mb-1">Lake View Premium Room</h3>
                       <p className="text-sm text-slate-600 mb-4 leading-relaxed">Modern, comfortable king bed room with direct panoramic Punnamada Lake views, split air conditioning, and private en-suite bathroom.</p>
-                      <div className="text-xs font-bold text-sky-700 bg-sky-50 border border-sky-100 px-3 py-1.5 rounded-xl inline-block">1 King Bed · Extra Mattress on Request · Direct Lake View · AC</div>
+                      <div className="text-xs font-bold text-sky-700 bg-sky-50 border border-sky-100 px-3 py-1.5 rounded-xl inline-block">King Bed · Lake View · AC · Extra Mattress</div>
                     </div>
                   ))}
                 </div>
@@ -365,9 +365,9 @@ export default function Home() {
                 <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-4">Things to Know</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs text-slate-600">
                   <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Check-in &amp; Checkout</h3><p className="leading-relaxed font-bold text-slate-900">Check-in: 2:00 PM</p><p className="leading-relaxed font-bold text-slate-900">Checkout: 11:00 AM</p><p className="leading-relaxed text-slate-500 mt-1">Flexible timing on request.</p></div>
-                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Speedboat Transfer</h3><p className="leading-relaxed font-medium text-emerald-700">Free check-in &amp; check-out</p><p className="leading-relaxed text-slate-500 mt-1">Extra town trips: <span className="font-bold text-slate-700">{formatINR(PRICING.extraBoatTrip)}/trip</span></p></div>
+                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Speedboat Transfer</h3><p className="leading-relaxed font-medium text-emerald-700">Free pickup &amp; drop-off</p><p className="leading-relaxed text-slate-500 mt-1">Extra town trips: <span className="font-bold text-slate-700">{formatINR(PRICING.extraBoatTrip)}/trip</span></p></div>
                   <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Guest Policy</h3><p className="leading-relaxed font-medium text-slate-800">Couples, families, solo &amp; women&apos;s groups</p><p className="leading-relaxed text-amber-700 font-semibold mt-1">No bachelor or all-male groups.</p></div>
-                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Advance &amp; Refunds</h3><p className="leading-relaxed font-bold text-slate-900">25% advance to confirm</p><p className="leading-relaxed text-emerald-700 font-semibold mt-1">100% refund: 15+ days</p><p className="leading-relaxed text-slate-600">50% refund: 7–14 days</p><Link href="/terms-and-conditions" className="inline-block text-sky-600 font-bold hover:underline mt-1.5">Full policy →</Link></div>
+                  <div className="bg-white p-5 rounded-2xl border border-slate-200"><h3 className="font-bold text-slate-900 mb-2">Advance &amp; Refunds</h3><p className="leading-relaxed font-bold text-slate-900">25% advance to confirm</p><p className="leading-relaxed text-slate-600">Balance due at check-in</p><p className="leading-relaxed text-emerald-700 font-semibold mt-1">100% refund: 15+ days</p><p className="leading-relaxed text-slate-600">50% refund: 7–14 days</p><Link href="/terms-and-conditions" className="inline-block text-sky-600 font-bold hover:underline mt-1.5">Full policy →</Link></div>
                 </div>
               </div>
 

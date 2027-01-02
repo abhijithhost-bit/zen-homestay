@@ -116,6 +116,7 @@ export default function TermsPolicyContent({ compact = false }: TermsPolicyConte
             </h3>
             <ul className="list-disc list-inside space-y-2 text-slate-600 ml-1">
               <li>A <strong>25% advance payment</strong> is required to confirm your reservation.</li>
+              <li>The <strong>remaining balance must be paid in full at check-in</strong>.</li>
               <li>Payment can be made via UPI, bank transfer, or Razorpay payment link — details will be shared at the time of booking.</li>
               <li>Your booking is confirmed only after the advance payment is received and acknowledged by the host.</li>
             </ul>

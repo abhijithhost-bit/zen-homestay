@@ -42,6 +42,18 @@ export default function StickyHeader() {
           transition: 'padding 0.35s cubic-bezier(0.22, 1, 0.36, 1)',
         }}
       >
+        {/* Subtle top fade mask so scrolled content doesn't peek harshly above the floating pill */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 -z-10"
+          style={{
+            height: scrolled ? '52px' : '0px',
+            background: 'linear-gradient(to bottom, rgba(248,250,252,0.96) 0%, rgba(248,250,252,0.85) 35%, rgba(248,250,252,0) 100%)',
+            opacity: scrolled ? 1 : 0,
+            transition: 'opacity 0.3s ease, height 0.3s ease',
+          }}
+        />
+
         {/* Ultra-thin accent line */}
         <div
           className="h-[3px] bg-gradient-to-r from-sky-500 via-orange-400 to-sky-500"
