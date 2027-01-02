@@ -604,7 +604,7 @@ export default function AdminPage() {
           <div className="w-16 h-16 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center text-orange-500 shadow-xl mb-4">
             <RefreshCw className="w-7 h-7 animate-spin" />
           </div>
-          <h2 className="text-lg font-bold text-white mb-1">Checking Admin Authorization</h2>
+          <p className="text-lg font-bold text-white mb-1">Checking Admin Authorization</p>
           <p className="text-xs text-slate-400">Verifying host credentials with Supabase...</p>
         </main>
       ) : !isAdmin ? (
@@ -623,7 +623,7 @@ export default function AdminPage() {
                 <span className="text-[10px] font-extrabold uppercase tracking-widest text-orange-400 bg-orange-500/10 border border-orange-500/20 px-3 py-1 rounded-full inline-block">
                   Restricted Area
                 </span>
-                <h2 className="text-xl sm:text-2xl font-black text-white">Admin Access Required</h2>
+                <p className="text-xl sm:text-2xl font-black text-white">Admin Access Required</p>
                 <p className="text-xs text-slate-400 leading-relaxed max-w-sm mx-auto">
                   Admin Access Required. Please sign in to view and manage inventory.
                 </p>

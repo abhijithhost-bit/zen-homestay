@@ -42,6 +42,7 @@ export default function GuestInfoStep({ data, errors, onChange }: GuestInfoStepP
               value={data.name}
               onChange={(e) => onChange('name', e.target.value)}
               placeholder="e.g. Rahul Sharma"
+              suppressHydrationWarning
               className={`w-full pl-10 pr-4 py-3 rounded-2xl border text-sm font-semibold transition-all outline-none ${
                 errors.name
                   ? 'border-rose-400 bg-rose-50/30 text-rose-900 focus:ring-2 focus:ring-rose-200'
@@ -68,6 +69,7 @@ export default function GuestInfoStep({ data, errors, onChange }: GuestInfoStepP
               value={data.phone}
               onChange={(e) => onChange('phone', e.target.value)}
               placeholder="+91 98765 43210"
+              suppressHydrationWarning
               className={`w-full pl-10 pr-4 py-3 rounded-2xl border text-sm font-semibold transition-all outline-none ${
                 errors.phone
                   ? 'border-rose-400 bg-rose-50/30 text-rose-900 focus:ring-2 focus:ring-rose-200'
@@ -98,6 +100,7 @@ export default function GuestInfoStep({ data, errors, onChange }: GuestInfoStepP
               value={data.email}
               onChange={(e) => onChange('email', e.target.value)}
               placeholder="rahul.sharma@example.com"
+              suppressHydrationWarning
               className={`w-full pl-10 pr-4 py-3 rounded-2xl border text-sm font-semibold transition-all outline-none ${
                 errors.email
                   ? 'border-rose-400 bg-rose-50/30 text-rose-900 focus:ring-2 focus:ring-rose-200'
@@ -134,6 +137,7 @@ export default function GuestInfoStep({ data, errors, onChange }: GuestInfoStepP
               value={data.arrivalTime}
               onChange={(e) => onChange('arrivalTime', e.target.value)}
               placeholder="e.g. 02:30 PM, around 3 PM, train arrives 1:45 PM"
+              suppressHydrationWarning
               className={`w-full pl-10 pr-4 py-3 rounded-2xl border text-sm font-semibold transition-all outline-none ${
                 errors.arrivalTime
                   ? 'border-rose-400 bg-rose-50/30 text-rose-900 focus:ring-2 focus:ring-rose-200'
@@ -167,6 +171,7 @@ export default function GuestInfoStep({ data, errors, onChange }: GuestInfoStepP
               value={data.specialRequests}
               onChange={(e) => onChange('specialRequests', e.target.value)}
               placeholder="e.g. arrange extra bed, breakfast preferences..."
+              suppressHydrationWarning
               className="w-full pl-10 pr-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/50 text-slate-900 text-sm font-medium transition-all outline-none focus:border-orange-500 focus:bg-white focus:ring-2 focus:ring-orange-100 placeholder:text-slate-400 resize-none"
             />
           </div>

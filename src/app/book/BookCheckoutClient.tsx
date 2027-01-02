@@ -35,6 +35,7 @@ import PaymentPreferenceStep from './components/PaymentPreferenceStep';
 import PaymentMethodBadge from './components/PaymentMethodBadge';
 import PricingSummaryCard from './components/PricingSummaryCard';
 import EditStayModal from './components/EditStayModal';
+import TermsModal from './components/TermsModal';
 import BookingConfirmation from './components/BookingConfirmation';
 
 interface BookCheckoutClientProps {
@@ -97,6 +98,7 @@ export default function BookCheckoutClient({ initialSearchParams }: BookCheckout
   const [termsAccepted, setTermsAccepted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isEditModalOpen, setIsEditModalOpen] = useState(false);
+  const [isTermsModalOpen, setIsTermsModalOpen] = useState(false);
   const [calendarActiveStep, setCalendarActiveStep] = useState<'checkIn' | 'checkOut'>('checkIn');
   const [availability, setAvailability] = useState<Record<string, DayAvailability>>({});
   const [submission, setSubmission] = useState<BookingSubmission | null>(null);
@@ -417,8 +419,12 @@ export default function BookCheckoutClient({ initialSearchParams }: BookCheckout
                     I agree to the{' '}
                     <a
                       href="/terms-and-conditions"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      onClick={(e) => {
+                        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                        e.preventDefault();
+                        e.stopPropagation();
+                        setIsTermsModalOpen(true);
+                      }}
                       className="font-extrabold text-orange-600 hover:text-orange-700 underline underline-offset-2"
                     >
                       Terms &amp; Refund Policy
@@ -488,6 +494,12 @@ export default function BookCheckoutClient({ initialSearchParams }: BookCheckout
           onSave={(updated) => setParams(updated)}
         />
       )}
+      {/* Terms & Refund Policy Modal (preserves checkout form state) */}
+      <TermsModal
+        isOpen={isTermsModalOpen}
+        onClose={() => setIsTermsModalOpen(false)}
+        onAgree={() => setTermsAccepted(true)}
+      />
     </div>
   );
 }

@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { Star, Anchor, Coffee, ShieldCheck, Waves } from 'lucide-react';
 import type { BookingParams, PaymentOption } from '../lib/bookingTypes';
-import { TIERS_CONFIG, computePriceBreakdown, formatINR } from '../lib/pricingUtils';
+import { ADDON_RATES, TIERS_CONFIG, computePriceBreakdown, formatINR } from '../lib/pricingUtils';
 import type { DayAvailability } from '@/lib/supabase';
 import { PRICING } from '@/lib/pricing';
 
@@ -47,7 +47,7 @@ export default function PricingSummaryCard({
           </div>
 
           {/* Rating */}
-          <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white">
+          <div className="absolute bottom-3 left-3 right-3 flex items-center text-white">
             <div className="flex items-center gap-1.5 text-xs font-bold">
               <span className="flex items-center gap-1 bg-slate-900/80 px-2 py-0.5 rounded-md backdrop-blur-xs">
                 <Star className="w-3.5 h-3.5 fill-orange-400 text-orange-400" />
@@ -55,9 +55,6 @@ export default function PricingSummaryCard({
                 <span className="text-slate-300 font-normal text-[10px]">(48 reviews)</span>
               </span>
             </div>
-            <span className="text-[10px] font-black uppercase tracking-wider bg-orange-500/90 px-2 py-0.5 rounded-md">
-              Top 1% in Alleppey
-            </span>
           </div>
         </div>
 
@@ -126,7 +123,7 @@ export default function PricingSummaryCard({
                   </div>
                 )}
                 {breakdown.addonsBreakdown.shikara.count > 0 && (
-                  <div>• Shikara Boating ({breakdown.addonsBreakdown.shikara.count} {breakdown.addonsBreakdown.shikara.count === 1 ? 'hour' : 'hours'} × ₹1,000)</div>
+                  <div>• Shikara Boating ({breakdown.addonsBreakdown.shikara.count} {breakdown.addonsBreakdown.shikara.count === 1 ? 'hour' : 'hours'} × {formatINR(ADDON_RATES.SHIKARA_PER_HOUR)})</div>
                 )}
               </div>
             </div>

@@ -170,7 +170,7 @@ export default function StayAddonsStep({
                       </>
                     ) : (
                       <span className="text-[11px] font-black text-orange-600 bg-orange-50 border border-orange-200/80 px-2 py-0.5 rounded-md">
-                        From ₹1,300
+                        From {formatINR(calculateSpeedboatPrice('10-min', 1))}
                       </span>
                     )}
                   </div>
@@ -208,10 +208,10 @@ export default function StayAddonsStep({
                           10-Minute Fun Ride — {formatINR(calculateSpeedboatPrice('10-min', partyGuests))}
                         </option>
                         <option value="30-min">
-                          30-Minute Lake Ride — ₹3,000
+                          30-Minute Lake Ride — {formatINR(calculateSpeedboatPrice('30-min', partyGuests))}
                         </option>
                         <option value="1-hour">
-                          1-Hour Village Cruise — ₹6,000
+                          1-Hour Village Cruise — {formatINR(calculateSpeedboatPrice('1-hour', partyGuests))}
                         </option>
                       </select>
                       <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-500">
@@ -271,7 +271,7 @@ export default function StayAddonsStep({
                       </>
                     ) : (
                       <span className="text-[11px] font-black text-orange-600 bg-orange-50 border border-orange-200/80 px-2 py-0.5 rounded-md">
-                        From ₹500 / person
+                        From {formatINR(KAYAK_PACKAGES['1-hour'].ratePerPerson)} / person
                       </span>
                     )}
                   </div>
@@ -303,10 +303,10 @@ export default function StayAddonsStep({
                         className="w-full text-xs font-bold text-slate-900 bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 pr-9 shadow-2xs focus:outline-hidden focus:ring-2 focus:ring-orange-500/30 focus:border-orange-500 cursor-pointer appearance-none"
                       >
                         <option value="1-hour">
-                          1-Hour Kayaking — {formatINR(maxPartySize * 500)}
+                          1-Hour Kayaking — {formatINR(calculateKayakPrice('1-hour', maxPartySize))}
                         </option>
                         <option value="2-hour">
-                          2-Hour Narrow Canal Exploration — {formatINR(maxPartySize * 650)}
+                          2-Hour Narrow Canal Exploration — {formatINR(calculateKayakPrice('2-hour', maxPartySize))}
                         </option>
                       </select>
                       <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-500">
